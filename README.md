@@ -4,6 +4,8 @@
 
 THEORICA studies whether an AI scientist can **invent quantitative theories, choose informative interventions, and eventually survive contact with a real laboratory**.
 
+**Author:** Sushanth Dasari · **[Portfolio case study](https://sushxnthd.github.io/portfolio/work/theorica/)**
+
 The project is being developed under a hard constraint:
 
 > **Zero personal spend.** No paid API, compute subscription, hardware purchase, domain, publication fee, or competition fee is required from the author. Paid resources may only enter through a grant, sponsor, collaborator, institution, or genuinely free tier.
