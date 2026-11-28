@@ -1,0 +1,205 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\title{Complement-Fixed Orbits in Hierarchical Query Families:\\Exact Wreath Recurrences and Executable Policy Quotients}
+\author{THEORICA research program}
+\date{Draft v0.1 --- 29 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study families of leaves in complete rooted trees under tree
+automorphisms, motivated by exact query-policy reuse in complete hierarchical
+prefix systems with a distinct outside response.  We separate classical
+machinery from the application: Burnside counting, P\'olya cycle indices,
+rooted-tree wreath products, and the even-cycle test for complement-twisted
+fixed subsets are prior art.  Our bounded contribution is an exact recursive
+evaluator for the complete-tree specialization, its integration with a proved
+suffix-trie policy quotient, and prospectively frozen checks on two unseen
+families.  The evaluator predicts 380 complement-fixed classes for binary
+height five and 6 for quaternary height two.  An independent canonical-shape
+enumerator obtains the same answers without constructing group cycles.  The
+result gives an executable impossibility test and determines exactly when a
+family's complement remains in its query-policy class under the stated model.
+\end{abstract}
+
+\section{Model and claim boundary}
+Let $T_{q,h}$ be the complete rooted $q$-ary tree of height $h$, with leaf
+set $U_{q,h}$ of size $q^h$, and let $W_{q,h}=\Aut(T_{q,h})$ act on subsets
+$A\subseteq U_{q,h}$.  Complement is $C(A)=U_{q,h}\setminus A$.
+
+The combinatorial results below concern this finite action.  Their query-policy
+corollary additionally assumes the earlier THEORICA model: a binary-cube base,
+a common added leading symbol, the complete prefix-query library, a response
+token distinct from all in-alphabet symbols, and positive costs depending only
+on query level.  We make no claim for incomplete libraries, aliased outside
+responses, non-level costs, or cross-branch DAG sharing.
+
+\section{Suffix tries as the exact policy quotient}
+A subset of leaves has a recursively unordered rooted shape: at every internal
+node, sort the multiset of its child shapes.  Two leaf families have the same
+shape exactly when a rooted-tree automorphism maps one to the other.  In the
+query model above, such an automorphism preserves completions, same-level
+prefix queries, response cells, and costs.  It therefore conjugates the finite
+Bellman game and transports every optimal policy.
+
+For a shape $S$ with $m$ occupied child shapes and multiplicities $a_i$, the
+number of labelled embeddings obeys
+\[
+ E_q(S)=\frac{(q)_m}{\prod_i a_i!}\prod_{B\text{ child of }S} E_q(B).
+\]
+Thus one policy per shape suffices; the issue addressed here is when complement
+fixes a shape and hence admits an internal policy transport.
+
+\section{Complement duality and transporters}
+Complement commutes with every $g\in W_{q,h}$, so it induces an involution on
+shape classes and pairs the $k$-leaf and $(q^h-k)$-leaf layers.  A fixed class
+can occur only at half density.  If $\tau A=A^c$, then all complement
+transporters form the coset
+\[
+ \{g:gA=A^c\}=\tau\operatorname{Stab}(A),
+\]
+and hence have cardinality $|\operatorname{Stab}(A)|$.  Combined with
+orbit--stabilizer, each fixed orbit contributes exactly $|W_{q,h}|$ pairs
+$(g,A)$ satisfying $gA=A^c$.
+
+\begin{theorem}[Twisted Burnside specialization]
+Let $G$ be any finite permutation group on $U$ commuting with complement.
+The number $F$ of $G$-orbits fixed by complement is
+\[
+ F=\frac1{|G|}\sum_{g\in G}|\Fix(Cg)|.
+\]
+If the leaf cycles of $g$ include an odd cycle, then $|\Fix(Cg)|=0$.
+If all cycles are even, then $|\Fix(Cg)|=2^{c(g)}$.
+\end{theorem}
+\begin{proof}
+Double-count pairs $(g,A)$ with $gA=A^c$.  The transporter-coset identity and
+orbit--stabilizer show that each complement-fixed orbit contributes $|G|$
+pairs.  On a cycle of $g$, membership in $A$ must alternate.  This is
+inconsistent around an odd cycle and has two choices around an even cycle;
+distinct cycles are independent.
+\end{proof}
+
+This theorem is classical in substance.  Dover's Proposition 3.3 gives the
+same even-cycle and $2^{o(g)}$ criterion for complement-extended subset orbits
+arising in Andr\'e-plane enumeration \cite{dover2021andre}.  General subset
+cycle-index formulas also appear in \cite{feinsilver2017zeons}.  We therefore
+do not claim novelty for this identity.
+
+\section{Complete-tree cycle-index recurrence}
+Write $c_j(g)$ for the number of $j$-cycles of $g$ on leaves and define
+\[
+ Z_{q,h}(p_1,p_2,\ldots)=\frac1{|W_{q,h}|}
+ \sum_{g\in W_{q,h}}\prod_{j\ge1}p_j^{c_j(g)}.
+\]
+
+\begin{theorem}[Exact recursive evaluator]
+With $Z(S_q)$ the cycle index of the symmetric group,
+\[
+ Z_{q,0}=p_1,
+\qquad
+ Z_{q,h+1}=Z(S_q)\left[
+ Z_{q,h}(p_j),Z_{q,h}(p_{2j}),\ldots,Z_{q,h}(p_{qj})
+ \right].
+\]
+Consequently,
+\[
+ F_{q,h}=Z_{q,h}\bigl(p_j=0\text{ for odd }j,
+                         p_j=2\text{ for even }j\bigr).
+\]
+\end{theorem}
+\begin{proof}
+Use $W_{q,h+1}=W_{q,h}^{q}\rtimes S_q$.  For a root permutation cycle of
+length $r$, the product of the $r$ child automorphisms determines the leaf
+cycles traversing those branches, and every such child product has exactly
+$|W_{q,h}|^{r-1}$ factorizations.  A child cycle of length $s$ becomes one
+leaf cycle of length $rs$.  Multiplication across root cycles is precisely the
+displayed plethysm.  The final specialization is the preceding theorem.
+\end{proof}
+
+The recurrence aggregates by cycle type.  It avoids enumerating either the
+group, whose order is $(q!)^{(q^h-1)/(q-1)}$, or the labelled power set.
+
+\section{Prospective tests}
+The protocol committed two holdouts before their fixed counts, even-cycle
+masses, twisted weights, or cycle distributions were opened.  The primary
+implementation propagated exact cycle-type multiplicities.  The audit shared
+no cycle code: it enumerated canonical unordered child-shape multisets,
+propagated complement, and counted fixed half-density shapes.
+
+\begin{table}[h]
+\centering
+\caption{Exact cycle-recurrence results.}
+\begin{tabular}{lrrrrr}
+\toprule
+Family & $|W|$ & types & all-even & twisted weight & $F$\\
+\midrule
+$q=2,h=4$ regression & 32,768 & 36 & 24,305 & 753,664 & 23\\
+$q=2,h=5$ holdout & 2,147,483,648 & 202 & 1,664,474,849 & 816,043,786,240 & 380\\
+$q=4,h=2$ holdout & 7,962,624 & 109 & 3,645,729 & 47,775,744 & 6\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Independent canonical-shape audit.}
+\begin{tabular}{lrrr}
+\toprule
+Family & all shapes & half-density & complement-fixed\\
+\midrule
+$q=2,h=4$ & 231 & 35 & 23\\
+$q=2,h=5$ & 26,796 & 2,682 & 380\\
+$q=4,h=2$ & 70 & 8 & 6\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Both unopened quotients matched the independent fixed-shape counts exactly.
+The binary height-five calculation compresses a group of more than two billion
+elements to 202 cycle types; the quaternary case tests a new arity rather than
+only extrapolating depth.
+
+\section{Executable consequence}
+The parity test fails closed: a proposed complement transporter containing an
+odd leaf cycle cannot work for any family.  The recurrence counts all
+complement-fixed policy classes before synthesis.  For a fixed class, the
+suffix-trie isomorphism constructs the completion/query/response transport, so
+an optimal policy can be transported within the class.  For a non-fixed pair,
+the theorem supplies no equality of minimax values and no cross-class policy
+transport.
+
+\section{Novelty audit and limitations}
+P\'olya enumeration, Burnside averaging, and automorphism groups of rooted
+trees as wreath products are classical; related recursive tree automorphism
+descriptions are used, for example, in tanglegram enumeration
+\cite{billey2015tanglegrams}.  The exact complement-cycle criterion is also
+not new \cite{dover2021andre}.  The defensible contribution is narrower: an
+integrated complete-tree evaluator tied to an exact hierarchical query-policy
+quotient, two prospectively frozen cross-family predictions, and an independent
+shape-level audit.
+
+The present evidence is exact but finite.  It does not establish asymptotic
+runtime bounds for arbitrary group representations, empirical advantages on
+real decision problems, robustness to noisy or missing queries, or novelty of
+the underlying group theory.  External mathematical review and a broader
+prior-art search remain completion gates.
+
+\section*{Reproducibility}
+Run
+\begin{verbatim}
+python scripts/verify_qary_recursive_cycle_index_complement.py
+python scripts/audit_qary_recursive_cycle_index_complement.py
+pytest -q tests/test_qary_recursive_cycle_index_complement.py
+\end{verbatim}
+The result and audit JSON files contain deterministic SHA-256 commitments.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

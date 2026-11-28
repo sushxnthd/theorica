@@ -1,0 +1,27 @@
+{
+  "schema": "theorica.suffix-trie-complement-manuscript-evidence/1",
+  "version": "v0.1-draft",
+  "date_utc": "2026-11-29",
+  "frozen_protocol_commit": "28b7d80fdbfa105202a2630f4d1e2631bffc875c",
+  "prior_theorem_chain_head": "0fe697c7224e00d39634dada5e56b4e2e6a8e6b4",
+  "artifacts": {
+    "docs/QARY_RECURSIVE_CYCLE_INDEX_COMPLEMENT_RESULT.md": "6cf29ab6cb67ec1320d6be643d84d0351e405e00ec5c90c1fa3bb98d83a7026e",
+    "scripts/verify_qary_recursive_cycle_index_complement.py": "558ec501b5b4f52b99ca230c1da599d37c855a264d61d309dcdea470872c7cef",
+    "scripts/audit_qary_recursive_cycle_index_complement.py": "f3ccbd7bb72af555cb21a5bf70ee1d42e7f078e919aa11fb3e268c68614c8360",
+    "tests/test_qary_recursive_cycle_index_complement.py": "be0f56590063bf969eb9609511654c23c01e0f3bacc1790b4475ee63d346e0ef",
+    "results/qary_recursive_cycle_index_complement/results.json": "55425d5f72decac69aef29fea0735920a974ff95f6cee51236a758b5507f418a",
+    "results/qary_recursive_cycle_index_complement/audit.json": "0f67bdd3ec3dafe6210d923dc091658831c6e69540b751a0b54008188d3540a4",
+    "paper/suffix_trie_complement_orbits/main.tex": "34db220873e92c5aa8f9ffad23c490eb52d556817bcd7802eda901df8558031a",
+    "paper/suffix_trie_complement_orbits/references.bib": "c08cb9eb77180b3b39e80cc71384de063800bb5d77fabe55d12b3b8b1e368464",
+    "paper/suffix_trie_complement_orbits/MANUSCRIPT_LEDGER.md": "6fa70f0c20c638ddadb610e8b0f6f85fea502b3c1b97df20ecd5c94515887816",
+    "paper/suffix_trie_complement_orbits/REPRODUCIBILITY.md": "4868c57b4838d49964020b6f8830f580b627ba8d8eb61d7a15ce85be50520421",
+    "paper/suffix_trie_complement_orbits/REMAINING_BLOCKERS.md": "4023359da8ad198f03c5093ef7320d20ada788cc7bcd154a573ee48711f9135d"
+  },
+  "claims": {
+    "q2_h5_complement_fixed_orbits": 380,
+    "q4_h2_complement_fixed_orbits": 6,
+    "independent_shape_audit_matches": true,
+    "pdf_compiled": false,
+    "externally_submitted": false
+  }
+}

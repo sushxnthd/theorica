@@ -1,0 +1,17 @@
+# Remaining completion blockers
+
+- External mathematical review of the suffix-trie/query-system equivalence and
+  the wreath plethysm proof.
+- Broader novelty audit beyond the cited subset-orbit, rooted-tree, and
+  complement-enumeration literature.
+- Exact-head hosted CI for the complete repository, not only the targeted
+  scripts and test.
+- PDF compilation in a complete TeX environment.  The current runner exposes
+  `pdflatex` without its format bundle; Tectonic attempted to fetch its bundle
+  but the network policy returned HTTP 403.  No compiled PDF is claimed.
+- Editorial integration with, or explicit separation from, the omnibus
+  `paper/PREPRINT.md` research-program document.
+- Author approval before any external submission.
+
+The manuscript is a bounded internal draft, not submission-ready and not
+submitted.
