@@ -13,6 +13,9 @@
 - External review of the central-multiplicity stratification and its bounded
   policy-synthesis consequence; the beta-binomial and geometric laws are
   explicitly treated as classical.
+- External review of the child-type support law and its resource interpretation;
+  positive-composition counts, binomial symmetry, and indicator moments are
+  explicitly treated as classical.
 - Exact-head hosted CI for the complete repository, not only the targeted
   scripts and test.
 - PDF compilation in a complete TeX environment.  The current runner exposes

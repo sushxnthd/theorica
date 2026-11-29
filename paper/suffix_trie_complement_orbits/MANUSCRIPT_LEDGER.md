@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v0.5 draft, 2026-11-29 UTC.
+Version: v0.6 draft, 2026-11-29 UTC.
 
 ## Central bounded claim
 
@@ -24,6 +24,13 @@ into exact strata of size `C(2m-t-1,m-1)`, with exact tail
 `C(2m-t,m)/C(2m,m)` and a geometric `2^(-t-1)` limit. Independent primary
 and zero-import implementations reconstructed all 246,246 fixed classes at
 `q=16,18,20`, matching every stratum stream, global image, and exact moment.
+The exact child-type support law now partitions every reusable class by the
+number `D` of instantiated child types. Its distribution is symmetric with
+mean `(q+1)/2`, so exactly half the classes satisfy `D<=q/2`. A factorized
+support/positive-composition index gives direct uniform sampling under any
+hard budget. Primary and zero-import implementations independently rebuilt
+all 13,810,188 unseen classes at `q=22,24,26` and matched every frozen
+histogram, budget prefix, and stream commitment.
 
 ## Evidence lineage
 
@@ -32,6 +39,7 @@ and zero-import implementations reconstructed all 246,246 fixed classes at
 - Height-two closed-form protocol commit: `794efc52d4babe622283d09572c927af7a22cff1`.
 - Constructive-indexing protocol commit: `043c9f23de9252679255742f87c968b3300fc3e3`.
 - Stratified-indexing protocol commit: `b9e4447eaae7a7484604199f3ec129b35d7896ec`.
+- Support-budget protocol commit: `8817fffdf8b177168a0e71475c26d3d8894be3a9`.
 - Prior theorem chain head: `0fe697c7224e00d39634dada5e56b4e2e6a8e6b4`.
 - Primary result SHA-256: `55425d5f72decac69aef29fea0735920a974ff95f6cee51236a758b5507f418a`.
 - Independent audit SHA-256: `0f67bdd3ec3dafe6210d923dc091658831c6e69540b751a0b54008188d3540a4`.
@@ -41,6 +49,8 @@ and zero-import implementations reconstructed all 246,246 fixed classes at
 - Constructive-indexing audit SHA-256: `e614fce09f52f55ebd1fffc63938433264f08bed7fef2ac98ad38bc19ffc85aa`.
 - Stratified result SHA-256: `4f948572d610ca50fd0db11ca48c6aabf7e6fa1309dbfefeff65a9bd9293335d`.
 - Stratified audit SHA-256: `0d41b7fde659e1f5e05ad38b265012e4c3fcc505a6a0c7ec6cdd8ed6e3004e27`.
+- Support result SHA-256: `42f373922952b003e3dbe09fd98e5df0172b20f8027d28152d87e940235dd8bf`.
+- Support audit SHA-256: `2a5f95ab3fb767b6ad80ac703934602133c8263122dfb3bb46c250757322fc1b`.
 - The exact result commit is recorded here after publication; no acceptance or
   external submission is claimed.
 
@@ -64,3 +74,7 @@ query-policy quotient and the prospectively falsified executable catalogue.
 The beta-binomial marginal and geometric limit of a uniform weak composition
 are also treated as classical; the claim is the stratified executable policy
 catalogue and its frozen independent validation.
+Positive-composition support counts, binomial symmetry, and indicator moments
+are likewise classical. The manuscript claims only the exact child-type
+resource boundary and direct budgeted synthesis inside the proved policy
+quotient, with prospectively sealed large-family validation.

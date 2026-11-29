@@ -13,11 +13,14 @@ python scripts/verify_qary_height_two_complement_fixed_indexing.py
 python scripts/audit_qary_height_two_complement_fixed_indexing.py
 python scripts/verify_qary_height_two_complement_fixed_stratified.py
 python scripts/audit_qary_height_two_complement_fixed_stratified.py
+python scripts/verify_qary_height_two_complement_fixed_support.py
+python scripts/audit_qary_height_two_complement_fixed_support.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
 pytest -q tests/test_qary_height_two_complement_fixed_indexing.py
 pytest -q tests/test_qary_height_two_complement_fixed_stratified.py
+pytest -q tests/test_qary_height_two_complement_fixed_support.py
 cd paper/suffix_trie_complement_orbits
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 bibtex main
@@ -52,8 +55,14 @@ enumerates all corresponding combinations independently, and matches every
 local stream plus the canonical global image and exact moments at
 `q=16,18,20` (246,246 fixed classes in total).
 
-On the 2026-11-29 runner, the ten manuscript scripts, Python compilation, the
-new targeted test, and all 351 repository tests passed after the v0.5
+The support-budget verifier factorizes every child-type support cell into an
+active-coordinate subset and a positive composition, then ranks the Cartesian
+cell directly. Its zero-production-import audit starts from raw bar placements
+and independently rebuilds the support histograms and budget streams. Both
+paths reconstruct all 13,810,188 fixed classes at `q=22,24,26`.
+
+On the 2026-11-29 runner, the manuscript scripts, Python compilation, the
+new targeted test, and the repository test suite passed after the v0.6
 integration. Targeted Ruff checks passed. Exact-head hosted CI remains a
 separate gate.
 Targeted Ruff checks passed; a whole-repository Ruff scan still reports
