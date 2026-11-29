@@ -8,7 +8,7 @@
 \newcommand{\Fix}{\operatorname{Fix}}
 \title{Complement-Fixed Orbits in Hierarchical Query Families:\\Exact Wreath Recurrences and Executable Policy Quotients}
 \author{THEORICA research program}
-\date{Draft v0.4 --- 29 November 2026}
+\date{Draft v0.5 --- 29 November 2026}
 
 \begin{document}
 \maketitle
@@ -32,7 +32,10 @@ explicit-shape audits agree, including exhaustive sealed tests through
 $q=12$.  A constructive stars-and-bars bijection additionally ranks and
 unranks every reusable height-two class without rejection; an independent
 audit exhausts 3,409,588 unseen ambient classes and round-trips all 3,432
-classes at $q=14$.  The result gives an executable impossibility test and
+classes at $q=14$.  Conditioning the bijection on central multiplicity gives
+an exact stratified index and a geometric limiting law; a zero-import audit
+regenerates all 246,246 fixed classes at $q=16,18,20$.  The result gives an
+executable impossibility test and
 determines exactly when a family's complement remains in its query-policy
 class under the stated model.
 \end{abstract}
@@ -238,6 +241,35 @@ Unlike rejection sampling from all $\binom{2q}{q}$ shapes, this construction
 enumerates or samples only the $\binom{q}{q/2}$ reusable classes.  It is an
 executable policy-synthesis front end rather than only a cardinality formula.
 
+\begin{theorem}[Central-multiplicity stratification]
+Let $q=2m$, choose a complement-fixed height-two shape uniformly, and let
+$C=2T$ be the multiplicity of the central child type.  Then, for
+$0\le t\le m$,
+\[
+ \#\{T=t\}=\binom{2m-t-1}{m-1},\qquad
+ \Pr(T\ge t)=\frac{\binom{2m-t}{m}}{\binom{2m}{m}}.
+\]
+Moreover
+\[
+ \mathbb E C=\frac{2m}{m+1},\qquad
+ \operatorname{Var}(C)=
+ \frac{4m^2(2m+1)}{(m+1)^2(m+2)},
+\]
+and for fixed $t$, $\Pr(T=t)\to 2^{-t-1}$.  Each stratum has a
+gap-free rank/unrank map obtained from weak compositions of $m-t$ into $m$
+parts.
+\end{theorem}
+\begin{proof}
+In the preceding bijection $T=y_m$.  Fixing $T=t$ leaves a weak composition
+of $m-t$ into the other $m$ parts, giving the first formula.  Requiring
+$T\ge t$ and subtracting $t$ from the last part gives a weak composition of
+$m-t$ into $m+1$ parts, giving the tail.  Symmetry of the uniform weak
+composition, or its beta--binomial marginal, gives the two moments.  The
+factorial ratio in the point-mass formula tends to $2^{-t-1}$ for fixed $t$.
+The usual stars-and-bars combination rank applied after fixing $t$ is the
+claimed local index.
+\end{proof}
+
 \section{Prospective tests}
 Two protocols committed their holdouts before the corresponding counts,
 twisted weights, or cycle distributions were opened.  The first primary
@@ -334,6 +366,26 @@ The independent implementation imported no production code and exhausted
 3,409,588 ambient shapes at $q=11,12$.  It then regenerated all $q=14$
 compositions from combinations and matched the primary rank/shape stream.
 
+\begin{table}[h]
+\centering
+\caption{Sealed central-multiplicity strata.}
+\begin{tabular}{lrrl}
+\toprule
+Arity & fixed classes & strata & independent check\\
+\midrule
+$q=16$ & 12,870 & 9 & all streams and moments\\
+$q=18$ & 48,620 & 10 & all streams and moments\\
+$q=20$ & 184,756 & 11 & exact global-image equality\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The primary and zero-production-import implementations each reconstructed all
+246,246 fixed classes.  At $q=16$ the first two stratum counts were 6,435 and
+3,432; at $q=18$ they were 24,310 and 12,870; and at $q=20$ they were 92,378
+and 48,620.  Every local stream and canonical global shape-set digest
+matched.
+
 \section{Executable consequence}
 The parity test fails closed: a proposed complement transporter containing an
 odd leaf cycle cannot work for any family.  The two-scalar recurrence counts
@@ -350,7 +402,9 @@ the fraction of reusable classes decays as $\sqrt{2}\,2^{-q}$.  For even
 arity, the constructive theorem turns any integer rank into exactly one
 reusable class and recovers the rank from that class.  A uniform integer thus
 samples a uniform reusable class without materializing or rejecting ambient
-classes.
+classes.  The stratified theorem additionally permits direct enumeration or
+uniform sampling conditional on central multiplicity, so rare strata can be
+covered without rejection or bias.
 
 \section{Novelty audit and limitations}
 P\'olya enumeration, Burnside averaging, and automorphism groups of rooted
@@ -361,7 +415,8 @@ not new \cite{dover2021andre}.  Counting fixed multisets under an involution is
 elementary and likely classical.  The height-two hockey-stick identity and
 central-binomial asymptotics are likewise classical and are not claimed as
 standalone contributions.  Stars-and-bars and combinatorial ranking are also
-classical.  The defensible contribution is narrower: an
+classical.  The beta--binomial marginal and geometric limit of a uniform weak
+composition are classical as well.  The defensible contribution is narrower: an
 integrated complete-tree evaluator tied to an exact hierarchical query-policy
 quotient, its two-scalar specialization, prospectively frozen cross-depth and
 cross-arity predictions, a constructive fixed-class index, and independent

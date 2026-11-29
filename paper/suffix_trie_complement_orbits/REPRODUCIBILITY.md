@@ -11,10 +11,13 @@ python scripts/verify_qary_height_two_complement_fixed_closed_form.py
 python scripts/audit_qary_height_two_complement_fixed_closed_form.py
 python scripts/verify_qary_height_two_complement_fixed_indexing.py
 python scripts/audit_qary_height_two_complement_fixed_indexing.py
+python scripts/verify_qary_height_two_complement_fixed_stratified.py
+python scripts/audit_qary_height_two_complement_fixed_stratified.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
 pytest -q tests/test_qary_height_two_complement_fixed_indexing.py
+pytest -q tests/test_qary_height_two_complement_fixed_stratified.py
 cd paper/suffix_trie_complement_orbits
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 bibtex main
@@ -43,8 +46,16 @@ to enumerate only fixed classes. Its audit imports no production module,
 exhaustively checks all 3,409,588 ambient `q=11,12` shapes, requires exact-set
 equality at `q=12`, and independently regenerates the entire `q=14` stream.
 
-On the 2026-11-29 runner, all eight scripts, Python compilation, the targeted
-tests, and all 350 repository tests passed after the v0.4 integration.
+The stratified verifier constructs a separate gap-free combination index for
+every central-multiplicity stratum. Its audit imports no production module,
+enumerates all corresponding combinations independently, and matches every
+local stream plus the canonical global image and exact moments at
+`q=16,18,20` (246,246 fixed classes in total).
+
+On the 2026-11-29 runner, the ten manuscript scripts, Python compilation, the
+new targeted test, and all 351 repository tests passed after the v0.5
+integration. Targeted Ruff checks passed. Exact-head hosted CI remains a
+separate gate.
 Targeted Ruff checks passed; a whole-repository Ruff scan still reports
 pre-existing style debt outside this result's files. PDF compilation was attempted
 earlier, but the local TeX format

@@ -10,6 +10,9 @@
   treated as classical.
 - External review of the constructive rank/unrank bijection and the boundary
   that it applies only at height two; stars-and-bars is explicitly classical.
+- External review of the central-multiplicity stratification and its bounded
+  policy-synthesis consequence; the beta-binomial and geometric laws are
+  explicitly treated as classical.
 - Exact-head hosted CI for the complete repository, not only the targeted
   scripts and test.
 - PDF compilation in a complete TeX environment.  The current runner exposes

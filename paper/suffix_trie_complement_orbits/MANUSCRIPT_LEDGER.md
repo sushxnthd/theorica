@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v0.4 draft, 2026-11-29 UTC.
+Version: v0.5 draft, 2026-11-29 UTC.
 
 ## Central bounded claim
 
@@ -19,6 +19,11 @@ For even `q=2m`, a constructive bijection with weak compositions of `m` into
 audits exhaustively visited all 3,409,588 ambient `q=11,12` shapes, obtained
 the predicted zero and 924 fixed classes, and matched the exact constructive
 set. An independent `q=14` enumeration matched all 3,432 ranks and its digest.
+Conditioning on half the central multiplicity now partitions the fixed classes
+into exact strata of size `C(2m-t-1,m-1)`, with exact tail
+`C(2m-t,m)/C(2m,m)` and a geometric `2^(-t-1)` limit. Independent primary
+and zero-import implementations reconstructed all 246,246 fixed classes at
+`q=16,18,20`, matching every stratum stream, global image, and exact moment.
 
 ## Evidence lineage
 
@@ -26,6 +31,7 @@ set. An independent `q=14` enumeration matched all 3,432 ranks and its digest.
 - Two-scalar protocol commit: `41f8d75a6781a22f48e573ae1831e4964d8cb289`.
 - Height-two closed-form protocol commit: `794efc52d4babe622283d09572c927af7a22cff1`.
 - Constructive-indexing protocol commit: `043c9f23de9252679255742f87c968b3300fc3e3`.
+- Stratified-indexing protocol commit: `b9e4447eaae7a7484604199f3ec129b35d7896ec`.
 - Prior theorem chain head: `0fe697c7224e00d39634dada5e56b4e2e6a8e6b4`.
 - Primary result SHA-256: `55425d5f72decac69aef29fea0735920a974ff95f6cee51236a758b5507f418a`.
 - Independent audit SHA-256: `0f67bdd3ec3dafe6210d923dc091658831c6e69540b751a0b54008188d3540a4`.
@@ -33,6 +39,8 @@ set. An independent `q=14` enumeration matched all 3,432 ranks and its digest.
 - Height-two audit SHA-256: `f8f526b6175791d025f2496c97e3406f08ba901ed68c25e97ec5c9d86b4bd09f`.
 - Constructive-indexing result SHA-256: `b8a6ff82795063c17c4d1ffbd9ad66df502e1fcb1a5b6e3862b7aa5bb4f2c588`.
 - Constructive-indexing audit SHA-256: `e614fce09f52f55ebd1fffc63938433264f08bed7fef2ac98ad38bc19ffc85aa`.
+- Stratified result SHA-256: `4f948572d610ca50fd0db11ca48c6aabf7e6fa1309dbfefeff65a9bd9293335d`.
+- Stratified audit SHA-256: `0d41b7fde659e1f5e05ad38b265012e4c3fcc505a6a0c7ec6cdd8ed6e3004e27`.
 - The exact result commit is recorded here after publication; no acceptance or
   external submission is claimed.
 
@@ -53,3 +61,6 @@ and its prospectively sealed exhaustive validation.
 Stars-and-bars and combination ranking are also classical. The manuscript
 claims only their constructive integration with the complete-tree
 query-policy quotient and the prospectively falsified executable catalogue.
+The beta-binomial marginal and geometric limit of a uniform weak composition
+are also treated as classical; the claim is the stratified executable policy
+catalogue and its frozen independent validation.
