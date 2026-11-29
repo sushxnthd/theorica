@@ -15,12 +15,15 @@ python scripts/verify_qary_height_two_complement_fixed_stratified.py
 python scripts/audit_qary_height_two_complement_fixed_stratified.py
 python scripts/verify_qary_height_two_complement_fixed_support.py
 python scripts/audit_qary_height_two_complement_fixed_support.py
+python scripts/verify_qary_height_two_complement_fixed_joint_frontier.py
+python scripts/audit_qary_height_two_complement_fixed_joint_frontier.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
 pytest -q tests/test_qary_height_two_complement_fixed_indexing.py
 pytest -q tests/test_qary_height_two_complement_fixed_stratified.py
 pytest -q tests/test_qary_height_two_complement_fixed_support.py
+pytest -q tests/test_qary_height_two_complement_fixed_joint_frontier.py
 cd paper/suffix_trie_complement_orbits
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 bibtex main
@@ -61,8 +64,15 @@ cell directly. Its zero-production-import audit starts from raw bar placements
 and independently rebuilds the support histograms and budget streams. Both
 paths reconstruct all 13,810,188 fixed classes at `q=22,24,26`.
 
+The joint-frontier verifier constructs the exact bivariate cell table and
+factorized rank/unrank indices, then concatenates cells under simultaneous
+central-multiplicity and support constraints. Its zero-production-import
+audit uses a coordinate-by-coordinate mass/support dynamic program rather
+than the closed form, matches every sealed cell and conditional moment at
+`q=28,30,32`, and checks direct weak-composition enumeration through `q=12`.
+
 On the 2026-11-29 runner, the manuscript scripts, Python compilation, the
-new targeted test, and the repository test suite passed after the v0.6
+new targeted test, and the repository test suite passed after the v0.7
 integration. Targeted Ruff checks passed. Exact-head hosted CI remains a
 separate gate.
 Targeted Ruff checks passed; a whole-repository Ruff scan still reports

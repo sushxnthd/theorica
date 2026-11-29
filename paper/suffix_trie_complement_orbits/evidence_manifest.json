@@ -1,6 +1,6 @@
 {
   "schema": "theorica.suffix-trie-complement-manuscript-evidence/1",
-  "version": "v0.6-draft",
+  "version": "v0.7-draft",
   "date_utc": "2026-11-29",
   "frozen_protocol_commit": "28b7d80fdbfa105202a2630f4d1e2631bffc875c",
   "prior_theorem_chain_head": "0fe697c7224e00d39634dada5e56b4e2e6a8e6b4",
@@ -44,11 +44,18 @@
     "tests/test_qary_height_two_complement_fixed_support.py": "5c9c0eba868d1c7cc943f6c6f72cb51db5ab7b99825afd5893bedccdfd14e4b2",
     "results/qary_height_two_complement_fixed_support/results.json": "42f373922952b003e3dbe09fd98e5df0172b20f8027d28152d87e940235dd8bf",
     "results/qary_height_two_complement_fixed_support/audit.json": "2a5f95ab3fb767b6ad80ac703934602133c8263122dfb3bb46c250757322fc1b",
-    "paper/suffix_trie_complement_orbits/main.tex": "18309049adc407d9b207f1d3f59e03c1a99a0b08d93394486e404df41b48040e",
+    "docs/QARY_HEIGHT_TWO_COMPLEMENT_FIXED_JOINT_FRONTIER_PROTOCOL.md": "7e3980b43c5b051757de52404752d28363825ad0caa4c8ce3990cd4571930d06",
+    "docs/QARY_HEIGHT_TWO_COMPLEMENT_FIXED_JOINT_FRONTIER_RESULT.md": "1d5c100d449033294f4899964ea3d438893ea43c50d97d0fcb7305ae2d0f967c",
+    "scripts/verify_qary_height_two_complement_fixed_joint_frontier.py": "7399be6799bdbb3f8b3034247394d69fd7266570624d8191cbc737a695056b45",
+    "scripts/audit_qary_height_two_complement_fixed_joint_frontier.py": "1b71007b1f2f6e2302c4682c560794c5051494e7d693c4a3b8af05dd098c8c76",
+    "tests/test_qary_height_two_complement_fixed_joint_frontier.py": "6d91bc86741856bfa519329aeb3b30bd3b03c499080cd73215c5f37b66a9b80c",
+    "results/qary_height_two_complement_fixed_joint_frontier/results.json": "62313c82b41a7bd99fd44989a3851dd6e4839e9523cdf9a92b44f26a4f896843",
+    "results/qary_height_two_complement_fixed_joint_frontier/audit.json": "9621c856b8f574faa7e2f80648d91ce48ab1b85cb8499be526cfec52d07e91aa",
+    "paper/suffix_trie_complement_orbits/main.tex": "0d922fb9e239b24f2a60e48f694a2499ea3f05cf1944e74a13759ccfb33fafdc",
     "paper/suffix_trie_complement_orbits/references.bib": "c08cb9eb77180b3b39e80cc71384de063800bb5d77fabe55d12b3b8b1e368464",
-    "paper/suffix_trie_complement_orbits/MANUSCRIPT_LEDGER.md": "6f3e8ff5b1b40d07ad4589b0cac10896fd13d757c68254fa871afc11b5b4da9c",
-    "paper/suffix_trie_complement_orbits/REPRODUCIBILITY.md": "23182d881ac57e2623c718d71f80cbab931eea066bf150509372dd9d7be67a89",
-    "paper/suffix_trie_complement_orbits/REMAINING_BLOCKERS.md": "e5eeaef2e27b8ac37ff041ae146604ce84bcf28c4b22eeee9bcb3261b30882a4"
+    "paper/suffix_trie_complement_orbits/MANUSCRIPT_LEDGER.md": "59b1b5a607d45c91572627656fc24ebd3d65186439e13fce678b571114f186a8",
+    "paper/suffix_trie_complement_orbits/REPRODUCIBILITY.md": "23889f6598ea664882f21cf6c4afd25e98c1afa4aac52e8335dd5c026e05722c",
+    "paper/suffix_trie_complement_orbits/REMAINING_BLOCKERS.md": "59eed76e1c8e625d927402d960b29c7b5345ce6b9abf39c51fbef92b057dcc2c"
   },
   "claims": {
     "q2_h5_complement_fixed_orbits": 380,
@@ -82,6 +89,12 @@
     "support_budget_histograms_symmetric": true,
     "support_budget_exact_half_boundaries": true,
     "support_budget_independent_audit_matches": true,
+    "joint_frontier_protocol_commit": "0a318bd436cd3ac0db1d920d8d1d96b2dc5022fd",
+    "joint_frontier_q28_counts": [40116600, 106, 16383, 6175, 258126, 289311],
+    "joint_frontier_q30_counts": [155117520, 121, 32767, 8386, 531466, 1012924],
+    "joint_frontier_q32_counts": [601080390, 137, 65535, 11145, 1032213, 3237377],
+    "joint_frontier_all_cells_match": true,
+    "joint_frontier_independent_audit_matches": true,
     "independent_shape_audit_matches": true,
     "pdf_compiled": false,
     "externally_submitted": false

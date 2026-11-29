@@ -8,7 +8,7 @@
 \newcommand{\Fix}{\operatorname{Fix}}
 \title{Complement-Fixed Orbits in Hierarchical Query Families:\\Exact Wreath Recurrences and Executable Policy Quotients}
 \author{THEORICA research program}
-\date{Draft v0.6 --- 29 November 2026}
+\date{Draft v0.7 --- 29 November 2026}
 
 \begin{document}
 \maketitle
@@ -39,7 +39,12 @@ exact child-type resource law as well: the support distribution is symmetric,
 exactly half the reusable classes use at most $q/2$ child types, and a
 factorized index samples directly under any hard support budget.  Independent
 implementations reconstruct and rank all 13,810,188 unseen classes at
-$q=22,24,26$.  The result gives an
+$q=22,24,26$.  Jointly, central multiplicity $C$ and support $D$ obey the
+sharp positive-central frontier $C+D\le q+1$.  Every feasible lattice point
+occurs, the equality frontier has $2^{q/2}-1$ classes, and a direct index
+samples under simultaneous lower and upper resource bounds.  Independent
+algorithms match every sealed cell and dual-budget count at $q=28,30,32$.
+The result gives an
 executable impossibility test and
 determines exactly when a family's complement remains in its query-policy
 class under the stated model.
@@ -305,6 +310,45 @@ the active coordinate subset and the positive composition; concatenating the
 Cartesian cells proves the constructive claim.
 \end{proof}
 
+\begin{theorem}[Joint resource frontier]
+Let $q=2m$, $T=y_m$, $R=|\{i<m:y_i>0\}|$, $C=2T$, and
+$D=2R+\mathbf 1[T>0]$.  For $0\le t<m$ and $1\le r\le m-t$,
+\[
+ \#\{T=t,R=r\}=\binom mr\binom{m-t-1}{r-1}.
+\]
+The terminal cell $(t,r)=(m,0)$ has size one, and every other cell is empty.
+Consequently, when $C>0$, the exact feasible region is
+\[
+ C+D\le q+1,
+\]
+and every odd-support lattice point in that region occurs.  The equality
+frontier contains exactly $2^m-1$ classes.  Conditional on $T=t<m$, put
+$n=m-t$, $p=n/(n+m-1)$, and
+$p_2=n(n-1)/((n+m-1)(n+m-2))$, with $p_2=0$ for $n=1$.  Then
+\[
+ \mathbb E[D\mid T=t]=2mp+\mathbf 1[t>0],
+\]
+\[
+ \operatorname{Var}(D\mid T=t)=
+ 4\{mp(1-p)+m(m-1)(p_2-p^2)\}.
+\]
+At $t=m$, $D=1$ deterministically.  Concatenating the joint-cell indices
+gives a gap-free rank/unrank catalogue under simultaneous constraints
+$C\ge L$ and $D\le B$.
+\end{theorem}
+\begin{proof}
+After fixing $T=t$, choose the $r$ positive noncentral coordinates and then
+positively compose the residual mass $m-t$ among them.  This gives the joint
+cell formula and forces $r\le m-t$, which is equivalent to the displayed
+frontier when $t>0$.  Equality requires $r=m-t$; summing its cell sizes over
+$t=1,\ldots,m$ gives $\sum_{t=1}^m\binom m{m-t}=2^m-1$.
+For the moments, a specified residual coordinate is positive with probability
+$p$, while a specified pair is jointly positive with probability $p_2$.
+The occupancy-indicator variance gives the formulas.  Ranking the active
+subset and positive composition separately, then prefixing feasible cells,
+proves the constructive claim.
+\end{proof}
+
 \section{Prospective tests}
 Two protocols committed their holdouts before the corresponding counts,
 twisted weights, or cycle distributions were opened.  The first primary
@@ -441,6 +485,26 @@ budget-prefix stream matched.  In each family the final column is exactly
 half the complete reusable catalogue, as predicted before either enumerator
 was run.
 
+\begin{table}[h]
+\centering
+\caption{Sealed joint resource frontiers and dual-budget catalogues.}
+\begin{tabular}{lrrrrrr}
+\toprule
+Arity & fixed classes & cells & frontier & $M(4,5)$ & $M(8,9)$ & $M(12,13)$\\
+\midrule
+$q=28$ & 40,116,600 & 106 & 16,383 & 6,175 & 258,126 & 289,311\\
+$q=30$ & 155,117,520 & 121 & 32,767 & 8,386 & 531,466 & 1,012,924\\
+$q=32$ & 601,080,390 & 137 & 65,535 & 11,145 & 1,032,213 & 3,237,377\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Here $M(L,B)$ counts classes satisfying $C\ge L$ and $D\le B$.  A primary
+closed-form implementation and a zero-production-import dynamic program
+matched every joint cell, both marginals, all conditional moments, and every
+sealed count.  Direct weak-composition enumeration supplied a third check
+through $q=12$.  Cell and constrained-catalogue ranks also round-tripped.
+
 \section{Executable consequence}
 The parity test fails closed: a proposed complement transporter containing an
 odd leaf cycle cannot work for any family.  The two-scalar recurrence counts
@@ -465,6 +529,11 @@ synthesis: for any budget $B$, it returns the exact feasible catalogue size
 and samples uniformly from that catalogue without constructing an
 over-budget class.  The exact $q/2$ median boundary is an arity-only memory
 certificate, not an asymptotic approximation.
+The joint theorem answers the stronger two-resource query exactly.  It
+rejects every impossible pair $(C,D)$ before synthesis and directly indexes
+the catalogue satisfying a central-mass floor together with a support cap.
+The frontier $C+D=q+1$ is sharp, and its $2^m-1$ cardinality quantifies the
+complete set of maximally resource-saturating reusable classes.
 
 \section{Novelty audit and limitations}
 P\'olya enumeration, Burnside averaging, and automorphism groups of rooted
@@ -477,12 +546,14 @@ central-binomial asymptotics are likewise classical and are not claimed as
 standalone contributions.  Stars-and-bars and combinatorial ranking are also
 classical.  The beta--binomial marginal and geometric limit of a uniform weak
 composition are classical as well.  Positive-composition support counts,
-binomial symmetry, and their indicator moments are classical too.  The
+binomial symmetry, their indicator moments, and the joint occupancy law are
+classical too.  The
 defensible contribution is narrower: an
 integrated complete-tree evaluator tied to an exact hierarchical query-policy
 quotient, its two-scalar specialization, prospectively frozen cross-depth and
 cross-arity predictions, a constructive fixed-class index, an exact
-child-type resource boundary with direct budgeted synthesis, and independent
+child-type resource boundary, a sharp joint central/support frontier with
+direct dual-budget synthesis, and independent
 cycle- and shape-level audits.
 
 The present evidence is exact but finite.  It does not establish asymptotic
@@ -506,12 +577,15 @@ python scripts/verify_qary_height_two_complement_fixed_stratified.py
 python scripts/audit_qary_height_two_complement_fixed_stratified.py
 python scripts/verify_qary_height_two_complement_fixed_support.py
 python scripts/audit_qary_height_two_complement_fixed_support.py
+python scripts/verify_qary_height_two_complement_fixed_joint_frontier.py
+python scripts/audit_qary_height_two_complement_fixed_joint_frontier.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
 pytest -q tests/test_qary_height_two_complement_fixed_indexing.py
 pytest -q tests/test_qary_height_two_complement_fixed_stratified.py
 pytest -q tests/test_qary_height_two_complement_fixed_support.py
+pytest -q tests/test_qary_height_two_complement_fixed_joint_frontier.py
 \end{verbatim}
 The result and audit JSON files contain deterministic SHA-256 commitments.
 

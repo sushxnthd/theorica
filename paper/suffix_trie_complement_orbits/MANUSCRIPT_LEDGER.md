@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v0.6 draft, 2026-11-29 UTC.
+Version: v0.7 draft, 2026-11-29 UTC.
 
 ## Central bounded claim
 
@@ -31,6 +31,14 @@ support/positive-composition index gives direct uniform sampling under any
 hard budget. Primary and zero-import implementations independently rebuilt
 all 13,810,188 unseen classes at `q=22,24,26` and matched every frozen
 histogram, budget prefix, and stream commitment.
+The joint central-multiplicity/support law now closes the two-resource
+feasibility question: for positive central multiplicity, `C+D<=q+1` is sharp
+at every feasible lattice point, and the equality frontier has `2^(q/2)-1`
+classes. A Cartesian cell index gives direct rank/unrank under simultaneous
+`C>=L` and `D<=B`. The primary closed form and a zero-production-import
+dynamic program matched every joint cell, both marginals, conditional
+moments, all sealed dual-budget counts, and all unseen predictions at
+`q=28,30,32`; direct enumeration supplied a third check through `q=12`.
 
 ## Evidence lineage
 
@@ -40,6 +48,7 @@ histogram, budget prefix, and stream commitment.
 - Constructive-indexing protocol commit: `043c9f23de9252679255742f87c968b3300fc3e3`.
 - Stratified-indexing protocol commit: `b9e4447eaae7a7484604199f3ec129b35d7896ec`.
 - Support-budget protocol commit: `8817fffdf8b177168a0e71475c26d3d8894be3a9`.
+- Joint-frontier protocol commit: `0a318bd436cd3ac0db1d920d8d1d96b2dc5022fd`.
 - Prior theorem chain head: `0fe697c7224e00d39634dada5e56b4e2e6a8e6b4`.
 - Primary result SHA-256: `55425d5f72decac69aef29fea0735920a974ff95f6cee51236a758b5507f418a`.
 - Independent audit SHA-256: `0f67bdd3ec3dafe6210d923dc091658831c6e69540b751a0b54008188d3540a4`.
@@ -51,6 +60,8 @@ histogram, budget prefix, and stream commitment.
 - Stratified audit SHA-256: `0d41b7fde659e1f5e05ad38b265012e4c3fcc505a6a0c7ec6cdd8ed6e3004e27`.
 - Support result SHA-256: `42f373922952b003e3dbe09fd98e5df0172b20f8027d28152d87e940235dd8bf`.
 - Support audit SHA-256: `2a5f95ab3fb767b6ad80ac703934602133c8263122dfb3bb46c250757322fc1b`.
+- Joint-frontier result SHA-256: `62313c82b41a7bd99fd44989a3851dd6e4839e9523cdf9a92b44f26a4f896843`.
+- Joint-frontier audit SHA-256: `9621c856b8f574faa7e2f80648d91ce48ab1b85cb8499be526cfec52d07e91aa`.
 - The exact result commit is recorded here after publication; no acceptance or
   external submission is claimed.
 
@@ -78,3 +89,7 @@ Positive-composition support counts, binomial symmetry, and indicator moments
 are likewise classical. The manuscript claims only the exact child-type
 resource boundary and direct budgeted synthesis inside the proved policy
 quotient, with prospectively sealed large-family validation.
+The joint occupancy law, its moments, and Cartesian ranking ingredients are
+also classical. The manuscript claims only their integration into a sharp
+two-resource boundary and executable dual-budget catalogue for the proved
+policy quotient, with prospectively sealed independent validation.
