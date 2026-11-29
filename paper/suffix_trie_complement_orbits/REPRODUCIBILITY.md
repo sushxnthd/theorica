@@ -7,8 +7,11 @@ python scripts/verify_qary_recursive_cycle_index_complement.py
 python scripts/audit_qary_recursive_cycle_index_complement.py
 python scripts/verify_qary_complement_fixed_shape_recurrence.py
 python scripts/audit_qary_complement_fixed_shape_recurrence.py
+python scripts/verify_qary_height_two_complement_fixed_closed_form.py
+python scripts/audit_qary_height_two_complement_fixed_closed_form.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
+pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
 cd paper/suffix_trie_complement_orbits
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 bibtex main
@@ -26,8 +29,15 @@ production module, independently rebuilds the wreath cycle distribution for
 all three sealed holdouts, and explicitly enumerates all 924 senary height-two
 shapes.
 
-On the 2026-11-29 runner, all four scripts, Python compilation, and the targeted
-tests passed.  PDF compilation was attempted earlier, but the local TeX format
+The height-two verifier evaluates the exact binomial formula and independently
+checks it against the two-scalar fixed-multiset sum. Its audit imports no
+production module and explicitly enumerates all 246,246 unordered shapes in
+the sealed `q=8,9,10` families, preserving per-family all-shape and fixed-shape
+stream hashes.
+
+On the 2026-11-29 runner, all six scripts, Python compilation, the targeted
+tests, and all 349 repository tests passed. PDF compilation was attempted
+earlier, but the local TeX format
 bundle was absent and the network policy blocked Tectonic's bundle download;
 retain the LaTeX source and compile it in hosted CI or another complete TeX
 environment.

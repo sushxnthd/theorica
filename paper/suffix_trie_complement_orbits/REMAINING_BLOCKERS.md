@@ -5,6 +5,9 @@
 - Broader novelty audit beyond the cited subset-orbit, rooted-tree, and
   complement-enumeration literature, including prior use of the fixed-multiset
   involution recurrence in rooted-tree enumeration.
+- External review of the height-two specialization and its claim boundary;
+  the hockey-stick identity and central-binomial asymptotics are explicitly
+  treated as classical.
 - Exact-head hosted CI for the complete repository, not only the targeted
   scripts and test.
 - PDF compilation in a complete TeX environment.  The current runner exposes

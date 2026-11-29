@@ -8,7 +8,7 @@
 \newcommand{\Fix}{\operatorname{Fix}}
 \title{Complement-Fixed Orbits in Hierarchical Query Families:\\Exact Wreath Recurrences and Executable Policy Quotients}
 \author{THEORICA research program}
-\date{Draft v0.2 --- 29 November 2026}
+\date{Draft v0.3 --- 29 November 2026}
 
 \begin{document}
 \maketitle
@@ -23,12 +23,15 @@ fixed subsets are prior art.  Our bounded contribution is an exact recursive
 evaluator for the complete-tree specialization, its integration with a proved
 suffix-trie policy quotient, and a two-scalar closed recurrence that replaces
 both group-cycle and shape enumeration.  Prospectively frozen tests include
-unseen depth, unseen arity, and an odd-arity structural zero.  The recurrence
-predicts 85,598 complement-fixed classes for binary height six, 20 for senary
-height two, and zero for ternary height four.  An independent wreath-cycle
-audit and explicit enumeration of all 924 senary height-two shapes agree.  The
-result gives an executable impossibility test and determines exactly when a
-family's complement remains in its query-policy class under the stated model.
+unseen depth, unseen arity, and an odd-arity structural zero.  At height two
+the recurrence has the sharp closed form $F_{q,2}=0$ for odd $q$ and
+$F_{q,2}=\binom{q}{q/2}$ for even $q$, among
+$N_{q,2}=\binom{2q}{q}$ classes.  Hence the reusable fraction is asymptotic
+to $\sqrt{2}\,2^{-q}$ along even arities.  Independent wreath-cycle and
+explicit-shape audits agree, including exhaustive sealed tests through
+$q=10$.  The result gives an executable impossibility test and determines
+exactly when a family's complement remains in its query-policy class under
+the stated model.
 \end{abstract}
 
 \section{Model and claim boundary}
@@ -174,6 +177,35 @@ big-integer binomial evaluations.  It is therefore an executable
 classification boundary even when the cycle-type distribution or explicit
 shape set is too large to retain.
 
+\begin{corollary}[Sharp height-two law]
+For every $q\ge2$,
+\[
+ N_{q,2}=\binom{2q}{q},\qquad
+ F_{q,2}=\begin{cases}
+ 0,&q\text{ odd},\\
+ \binom{q}{q/2},&q\text{ even}.
+ \end{cases}
+\]
+Consequently the exact complement-reusable fraction is zero for odd $q$ and
+\[
+ \rho_q=\frac{\binom{q}{q/2}}{\binom{2q}{q}}
+ \sim \sqrt{2}\,2^{-q}
+\]
+along the even arities.
+\end{corollary}
+\begin{proof}
+A height-one shape is its occupied-leaf count $k\in\{0,\ldots,q\}$, and
+complement sends $k$ to $q-k$.  Thus height-two shapes are size-$q$ multisets
+from $q+1$ types, giving $N_{q,2}=\binom{2q}{q}$.  If $q=2m$, complement has
+$m$ non-fixed pairs and one fixed singleton.  The fixed-multiset count is
+\[
+ \sum_{r=0}^{m}\binom{m+r-1}{r}=\binom{2m}{m}
+\]
+by the hockey-stick identity.  If $q$ is odd there is no fixed singleton and
+an invariant multiset has even cardinality.  The asymptotic follows from the
+standard central-binomial estimates.
+\end{proof}
+
 \section{Prospective tests}
 Two protocols committed their holdouts before the corresponding counts,
 twisted weights, or cycle distributions were opened.  The first primary
@@ -234,6 +266,24 @@ distinct cycle types.  The senary result was additionally checked by all 924
 explicit unordered shapes.  Thus neither the primary recurrence nor its proof
 code was shared with the falsification path.
 
+\begin{table}[h]
+\centering
+\caption{Sealed exhaustive tests of the height-two closed form.}
+\begin{tabular}{lrrr}
+\toprule
+Arity & all shapes $N$ & predicted $F$ & explicit-audit $F$\\
+\midrule
+$q=8$ & 12,870 & 70 & 70\\
+$q=9$ & 48,620 & 0 & 0\\
+$q=10$ & 184,756 & 252 & 252\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The zero-import audit visited all 246,246 shapes in these three unopened
+families.  It therefore checks both the central-binomial count and the sharp
+odd-arity impossibility boundary without sharing the recurrence code.
+
 \section{Executable consequence}
 The parity test fails closed: a proposed complement transporter containing an
 odd leaf cycle cannot work for any family.  The two-scalar recurrence counts
@@ -244,13 +294,19 @@ an optimal policy can be transported within the class.  For a non-fixed pair,
 the theorem supplies no equality of minimax values and no cross-class policy
 transport.
 
+At height two the corollary reduces this further to a constant-size arity-only
+rule.  It also quantifies the limitation of reuse: even when it is possible,
+the fraction of reusable classes decays as $\sqrt{2}\,2^{-q}$.
+
 \section{Novelty audit and limitations}
 P\'olya enumeration, Burnside averaging, and automorphism groups of rooted
 trees as wreath products are classical; related recursive tree automorphism
 descriptions are used, for example, in tanglegram enumeration
 \cite{billey2015tanglegrams}.  The exact complement-cycle criterion is also
 not new \cite{dover2021andre}.  Counting fixed multisets under an involution is
-elementary and likely classical.  The defensible contribution is narrower: an
+elementary and likely classical.  The height-two hockey-stick identity and
+central-binomial asymptotics are likewise classical and are not claimed as
+standalone contributions.  The defensible contribution is narrower: an
 integrated complete-tree evaluator tied to an exact hierarchical query-policy
 quotient, its two-scalar specialization, prospectively frozen cross-depth and
 cross-arity predictions, and independent cycle- and shape-level audits.
@@ -268,8 +324,11 @@ python scripts/verify_qary_recursive_cycle_index_complement.py
 python scripts/audit_qary_recursive_cycle_index_complement.py
 python scripts/verify_qary_complement_fixed_shape_recurrence.py
 python scripts/audit_qary_complement_fixed_shape_recurrence.py
+python scripts/verify_qary_height_two_complement_fixed_closed_form.py
+python scripts/audit_qary_height_two_complement_fixed_closed_form.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
+pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
 \end{verbatim}
 The result and audit JSON files contain deterministic SHA-256 commitments.
 
