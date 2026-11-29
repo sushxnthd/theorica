@@ -8,6 +8,8 @@
 - External review of the height-two specialization and its claim boundary;
   the hockey-stick identity and central-binomial asymptotics are explicitly
   treated as classical.
+- External review of the constructive rank/unrank bijection and the boundary
+  that it applies only at height two; stars-and-bars is explicitly classical.
 - Exact-head hosted CI for the complete repository, not only the targeted
   scripts and test.
 - PDF compilation in a complete TeX environment.  The current runner exposes

@@ -8,7 +8,7 @@
 \newcommand{\Fix}{\operatorname{Fix}}
 \title{Complement-Fixed Orbits in Hierarchical Query Families:\\Exact Wreath Recurrences and Executable Policy Quotients}
 \author{THEORICA research program}
-\date{Draft v0.3 --- 29 November 2026}
+\date{Draft v0.4 --- 29 November 2026}
 
 \begin{document}
 \maketitle
@@ -29,9 +29,12 @@ $F_{q,2}=\binom{q}{q/2}$ for even $q$, among
 $N_{q,2}=\binom{2q}{q}$ classes.  Hence the reusable fraction is asymptotic
 to $\sqrt{2}\,2^{-q}$ along even arities.  Independent wreath-cycle and
 explicit-shape audits agree, including exhaustive sealed tests through
-$q=10$.  The result gives an executable impossibility test and determines
-exactly when a family's complement remains in its query-policy class under
-the stated model.
+$q=12$.  A constructive stars-and-bars bijection additionally ranks and
+unranks every reusable height-two class without rejection; an independent
+audit exhausts 3,409,588 unseen ambient classes and round-trips all 3,432
+classes at $q=14$.  The result gives an executable impossibility test and
+determines exactly when a family's complement remains in its query-policy
+class under the stated model.
 \end{abstract}
 
 \section{Model and claim boundary}
@@ -206,6 +209,35 @@ an invariant multiset has even cardinality.  The asymptotic follows from the
 standard central-binomial estimates.
 \end{proof}
 
+\begin{theorem}[Constructive height-two indexing]
+Let $q=2m$.  Complement-fixed height-two shapes are in bijection with weak
+compositions
+\[
+ y_0+\cdots+y_m=m,\qquad y_i\ge0.
+\]
+If $a_k$ is the multiplicity of height-one child type $k$, the bijection is
+\[
+ a_i=a_{2m-i}=y_i\quad(0\le i<m),\qquad a_m=2y_m.
+\]
+Encoding a composition by its $m$ bar positions among $2m$ star--bar slots
+gives a gap-free rank and unrank map on
+$\{0,\ldots,\binom{2m}{m}-1\}$.
+\end{theorem}
+\begin{proof}
+Complement sends child type $k$ to $2m-k$.  A fixed multiset must therefore
+have equal multiplicity on every non-central pair.  Its central multiplicity
+is the remaining value
+$2m-2\sum_{i<m}a_i$, hence is even.  Setting $y_i=a_i$ for $i<m$ and
+$y_m=a_m/2$ gives a weak composition of $m$.  The displayed construction is
+its inverse.  The standard stars-and-bars encoding uses $m$ bars and $m$
+stars, so lexicographic combination rank is an explicit bijection with the
+claimed integer interval.
+\end{proof}
+
+Unlike rejection sampling from all $\binom{2q}{q}$ shapes, this construction
+enumerates or samples only the $\binom{q}{q/2}$ reusable classes.  It is an
+executable policy-synthesis front end rather than only a cardinality formula.
+
 \section{Prospective tests}
 Two protocols committed their holdouts before the corresponding counts,
 twisted weights, or cycle distributions were opened.  The first primary
@@ -284,6 +316,24 @@ The zero-import audit visited all 246,246 shapes in these three unopened
 families.  It therefore checks both the central-binomial count and the sharp
 odd-arity impossibility boundary without sharing the recurrence code.
 
+\begin{table}[h]
+\centering
+\caption{Sealed tests of constructive height-two indexing.}
+\begin{tabular}{lrrl}
+\toprule
+Arity & ambient shapes & indexed fixed shapes & independent check\\
+\midrule
+$q=11$ & 705,432 & 0 & exhaustive structural zero\\
+$q=12$ & 2,704,156 & 924 & exhaustive exact-set equality\\
+$q=14$ & 40,116,600 & 3,432 & all-rank digest equality\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The independent implementation imported no production code and exhausted
+3,409,588 ambient shapes at $q=11,12$.  It then regenerated all $q=14$
+compositions from combinations and matched the primary rank/shape stream.
+
 \section{Executable consequence}
 The parity test fails closed: a proposed complement transporter containing an
 odd leaf cycle cannot work for any family.  The two-scalar recurrence counts
@@ -296,7 +346,11 @@ transport.
 
 At height two the corollary reduces this further to a constant-size arity-only
 rule.  It also quantifies the limitation of reuse: even when it is possible,
-the fraction of reusable classes decays as $\sqrt{2}\,2^{-q}$.
+the fraction of reusable classes decays as $\sqrt{2}\,2^{-q}$.  For even
+arity, the constructive theorem turns any integer rank into exactly one
+reusable class and recovers the rank from that class.  A uniform integer thus
+samples a uniform reusable class without materializing or rejecting ambient
+classes.
 
 \section{Novelty audit and limitations}
 P\'olya enumeration, Burnside averaging, and automorphism groups of rooted
@@ -306,10 +360,12 @@ descriptions are used, for example, in tanglegram enumeration
 not new \cite{dover2021andre}.  Counting fixed multisets under an involution is
 elementary and likely classical.  The height-two hockey-stick identity and
 central-binomial asymptotics are likewise classical and are not claimed as
-standalone contributions.  The defensible contribution is narrower: an
+standalone contributions.  Stars-and-bars and combinatorial ranking are also
+classical.  The defensible contribution is narrower: an
 integrated complete-tree evaluator tied to an exact hierarchical query-policy
 quotient, its two-scalar specialization, prospectively frozen cross-depth and
-cross-arity predictions, and independent cycle- and shape-level audits.
+cross-arity predictions, a constructive fixed-class index, and independent
+cycle- and shape-level audits.
 
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on
@@ -326,9 +382,12 @@ python scripts/verify_qary_complement_fixed_shape_recurrence.py
 python scripts/audit_qary_complement_fixed_shape_recurrence.py
 python scripts/verify_qary_height_two_complement_fixed_closed_form.py
 python scripts/audit_qary_height_two_complement_fixed_closed_form.py
+python scripts/verify_qary_height_two_complement_fixed_indexing.py
+python scripts/audit_qary_height_two_complement_fixed_indexing.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
+pytest -q tests/test_qary_height_two_complement_fixed_indexing.py
 \end{verbatim}
 The result and audit JSON files contain deterministic SHA-256 commitments.
 
