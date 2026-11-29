@@ -1,6 +1,6 @@
 {
   "schema": "theorica.suffix-trie-complement-manuscript-evidence/1",
-  "version": "v0.1-draft",
+  "version": "v0.2-draft",
   "date_utc": "2026-11-29",
   "frozen_protocol_commit": "28b7d80fdbfa105202a2630f4d1e2631bffc875c",
   "prior_theorem_chain_head": "0fe697c7224e00d39634dada5e56b4e2e6a8e6b4",
@@ -11,15 +11,25 @@
     "tests/test_qary_recursive_cycle_index_complement.py": "9b2d89a2a1764a68b6b4e3417f6878d4f1c18ed566d4f1f37eab798510727f50",
     "results/qary_recursive_cycle_index_complement/results.json": "55425d5f72decac69aef29fea0735920a974ff95f6cee51236a758b5507f418a",
     "results/qary_recursive_cycle_index_complement/audit.json": "0f67bdd3ec3dafe6210d923dc091658831c6e69540b751a0b54008188d3540a4",
-    "paper/suffix_trie_complement_orbits/main.tex": "34db220873e92c5aa8f9ffad23c490eb52d556817bcd7802eda901df8558031a",
+    "docs/QARY_COMPLEMENT_FIXED_SHAPE_RECURRENCE_RESULT.md": "cc72d5a73bd9016704dc3688d7d4a7aea03688088d2e48ab65771ffbb72bcc1f",
+    "scripts/verify_qary_complement_fixed_shape_recurrence.py": "33a41f96c36a891d862eb685d103ab1cedc99ab662111ec6a95ad897890780b8",
+    "scripts/audit_qary_complement_fixed_shape_recurrence.py": "e886e6bcd5f68fb4a26d814513b533b1e71c863eab3af3161d3ac73e3ef84806",
+    "tests/test_qary_complement_fixed_shape_recurrence.py": "542fe3111b43bf999607d289190b5aab7219bada6e1a7a9b62fa47f95657350f",
+    "results/qary_complement_fixed_shape_recurrence/results.json": "f65dc0ca7d8ddccdd804e4b82eaeae65afb3271f773344718ffdd931ad13442a",
+    "results/qary_complement_fixed_shape_recurrence/audit.json": "5fcaedcb4af510d371dcd0f25f9aa51f5aadc01809a7e1c32a40b4abecc388fa",
+    "paper/suffix_trie_complement_orbits/main.tex": "e6b9430714a2bcc303aed22e41b5fd310578ba96940287e449c49fcab341e18a",
     "paper/suffix_trie_complement_orbits/references.bib": "c08cb9eb77180b3b39e80cc71384de063800bb5d77fabe55d12b3b8b1e368464",
-    "paper/suffix_trie_complement_orbits/MANUSCRIPT_LEDGER.md": "6fa70f0c20c638ddadb610e8b0f6f85fea502b3c1b97df20ecd5c94515887816",
-    "paper/suffix_trie_complement_orbits/REPRODUCIBILITY.md": "4868c57b4838d49964020b6f8830f580b627ba8d8eb61d7a15ce85be50520421",
-    "paper/suffix_trie_complement_orbits/REMAINING_BLOCKERS.md": "4023359da8ad198f03c5093ef7320d20ada788cc7bcd154a573ee48711f9135d"
+    "paper/suffix_trie_complement_orbits/MANUSCRIPT_LEDGER.md": "40f936d1760f8b9974bfd675420a88f2713196cdb21eccb5493c51078b94296c",
+    "paper/suffix_trie_complement_orbits/REPRODUCIBILITY.md": "5603fe3c443c188d1c0f3b77842c1498a38920f42cf196e99078639de21d22f0",
+    "paper/suffix_trie_complement_orbits/REMAINING_BLOCKERS.md": "5f042dec277cc00ca7643c69ebec055d82f5e27f40eab4b12aa980d4b8ae312a"
   },
   "claims": {
     "q2_h5_complement_fixed_orbits": 380,
     "q4_h2_complement_fixed_orbits": 6,
+    "q2_h6_complement_fixed_orbits": 85598,
+    "q6_h2_complement_fixed_orbits": 20,
+    "q3_h4_complement_fixed_orbits": 0,
+    "two_scalar_protocol_commit": "41f8d75a6781a22f48e573ae1831e4964d8cb289",
     "independent_shape_audit_matches": true,
     "pdf_compiled": false,
     "externally_submitted": false

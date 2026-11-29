@@ -1,0 +1,31 @@
+{
+  "method": "independent wreath cycles plus explicit senary height-two shapes",
+  "overall_passed": true,
+  "production_imports": 0,
+  "schema": "theorica.complement-fixed-shape-recurrence-audit/1",
+  "senary_height_two_explicit_shapes": {
+    "complement_fixed_shape_classes": 20,
+    "total_shape_classes": 924
+  },
+  "source_sha256": "f65dc0ca7d8ddccdd804e4b82eaeae65afb3271f773344718ffdd931ad13442a",
+  "wreath_cases": {
+    "binary_height_six": {
+      "complement_fixed_shape_classes": 85598,
+      "distinct_cycle_types": 1828,
+      "group_order": 9223372036854775808,
+      "twisted_weight": 789502199610695099613184
+    },
+    "senary_height_two": {
+      "complement_fixed_shape_classes": 20,
+      "distinct_cycle_types": 5717,
+      "group_order": 100306130042880000000,
+      "twisted_weight": 2006122600857600000000
+    },
+    "ternary_height_four": {
+      "complement_fixed_shape_classes": 0,
+      "distinct_cycle_types": 201763,
+      "group_order": 13367494538843734067838845976576,
+      "twisted_weight": 0
+    }
+  }
+}

@@ -3,7 +3,8 @@
 - External mathematical review of the suffix-trie/query-system equivalence and
   the wreath plethysm proof.
 - Broader novelty audit beyond the cited subset-orbit, rooted-tree, and
-  complement-enumeration literature.
+  complement-enumeration literature, including prior use of the fixed-multiset
+  involution recurrence in rooted-tree enumeration.
 - Exact-head hosted CI for the complete repository, not only the targeted
   scripts and test.
 - PDF compilation in a complete TeX environment.  The current runner exposes
