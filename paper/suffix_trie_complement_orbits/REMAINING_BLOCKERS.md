@@ -22,6 +22,9 @@
 - External review of the conditional-support mode specialization and its
   constant-time policy interpretation; binomial log-concavity and ratio tests
   are explicitly treated as classical.
+- External review of the hypergeometric identification and randomized
+  support-prior interpretation; the distribution and its moments are
+  explicitly treated as classical.
 - Exact-head hosted CI for the complete repository, not only the targeted
   scripts and test.
 - PDF compilation in a complete TeX environment.  The current runner exposes

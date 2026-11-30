@@ -19,6 +19,8 @@ python scripts/verify_qary_height_two_complement_fixed_joint_frontier.py
 python scripts/audit_qary_height_two_complement_fixed_joint_frontier.py
 python scripts/verify_qary_height_two_conditional_support_mode.py
 python scripts/audit_qary_height_two_conditional_support_mode.py
+python scripts/verify_qary_height_two_conditional_support_hypergeometric.py
+python scripts/audit_qary_height_two_conditional_support_hypergeometric.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
@@ -27,6 +29,7 @@ pytest -q tests/test_qary_height_two_complement_fixed_stratified.py
 pytest -q tests/test_qary_height_two_complement_fixed_support.py
 pytest -q tests/test_qary_height_two_complement_fixed_joint_frontier.py
 pytest -q tests/test_qary_height_two_conditional_support_mode.py
+pytest -q tests/test_qary_height_two_conditional_support_hypergeometric.py
 cd paper/suffix_trie_complement_orbits
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 bibtex main
@@ -80,10 +83,18 @@ import audit obtains the same rows with coordinate-by-coordinate mass/support
 dynamic programming. Ten frozen rows at `q=34,36,40`, all 230 rows through
 `q=40`, and direct weak-composition enumeration through `q=14` are checked.
 
+The conditional-distribution verifier normalizes the joint row as an exact
+hypergeometric mass and checks rational first and second moments for all 350
+rows through `q=50`. Its zero-production-import audit reconstructs sealed
+rows by coordinate dynamic programming; direct enumeration checks through
+`q=14`.
+
 On the 2026-11-30 runner, the new primary and audit artifacts reproduced
 byte-for-byte, six targeted tests passed, the complete local repository suite
 passed 360/360, and targeted Ruff checks passed. Exact-head hosted CI remains
 a separate gate.
+For the hypergeometric extension, three targeted tests and the complete
+363-test suite passed with targeted Ruff clean.
 Targeted Ruff checks passed; a whole-repository Ruff scan still reports
 pre-existing style debt outside this result's files. PDF compilation was attempted
 earlier, but the local TeX format

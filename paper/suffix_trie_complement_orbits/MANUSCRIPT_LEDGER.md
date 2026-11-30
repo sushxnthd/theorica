@@ -46,6 +46,11 @@ sealed rows at `q=34,36,40` passed, including a predicted two-cell plateau;
 an independent coordinate-mass-support dynamic program matched every row
 digest, direct enumeration checked all rows through `q=14`, and the complete
 local repository suite passed 360/360.
+The complete conditional row is now identified exactly as
+`Hypergeometric(N=m+n-1,K=m,draws=n)`. This yields closed-form rational mean
+and variance plus a direct without-replacement support sampler. Seven sealed
+rows at `q=42,46,50`, all 350 rows through `q=50`, direct enumeration through
+`q=14`, an independent coordinate DP, and the full 363-test suite passed.
 
 ## Evidence lineage
 
@@ -57,6 +62,7 @@ local repository suite passed 360/360.
 - Support-budget protocol commit: `8817fffdf8b177168a0e71475c26d3d8894be3a9`.
 - Joint-frontier protocol commit: `0a318bd436cd3ac0db1d920d8d1d96b2dc5022fd`.
 - Conditional-support-mode protocol commit: `e83bdf54d77c304173d52605b6993ef657d9632c`.
+- Conditional-support-distribution protocol commit: `691743a0507fd2c373f979c5f90f9e0839286db2`.
 - Prior theorem chain head: `0fe697c7224e00d39634dada5e56b4e2e6a8e6b4`.
 - Primary result SHA-256: `55425d5f72decac69aef29fea0735920a974ff95f6cee51236a758b5507f418a`.
 - Independent audit SHA-256: `0f67bdd3ec3dafe6210d923dc091658831c6e69540b751a0b54008188d3540a4`.
@@ -72,6 +78,8 @@ local repository suite passed 360/360.
 - Joint-frontier audit SHA-256: `9621c856b8f574faa7e2f80648d91ce48ab1b85cb8499be526cfec52d07e91aa`.
 - Conditional-support-mode result SHA-256: `b1bde8c68c6de693b52872df8ee6975eaf7aaf1638bac002be99c485e0efab40`.
 - Conditional-support-mode audit SHA-256: `66d77dde86c4c5a809b33a604df1618535611525b5f65be56f0dcb9e8fda0c44`.
+- Conditional-support-distribution result SHA-256: `4ca23b5a0b23ccf40885b22520b5cfb7a074d57bcee83e32adb80f60c8c639e0`.
+- Conditional-support-distribution audit SHA-256: `7d1e417fce322d8751f7c6b5c4cecb2f4e9f77ccae8defbef4d469ac60fb97f9`.
 - The exact result commit is recorded here after publication; no acceptance or
   external submission is claimed.
 
@@ -107,3 +115,6 @@ The conditional binomial log-concavity and adjacent-ratio mode test are also
 classical. The manuscript claims only the constant-time modal specialization
 and exact tie boundary inside the proved query-policy quotient, with sealed
 independent validation.
+The hypergeometric distribution and its moments are likewise classical. The
+claim is limited to its exact policy-quotient identification and executable
+randomized support prior, with frozen independent validation.

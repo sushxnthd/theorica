@@ -109,6 +109,13 @@
     "conditional_support_mode_q40_t13_modes": [5, 6],
     "conditional_support_mode_q40_t13_count_each": 232560,
     "conditional_support_mode_independent_audit_matches": true,
+    "conditional_support_distribution_protocol_commit": "691743a0507fd2c373f979c5f90f9e0839286db2",
+    "conditional_support_distribution_sealed_rows": 7,
+    "conditional_support_distribution_rows_checked": 350,
+    "conditional_support_distribution_local_tests_passed": 363,
+    "conditional_support_distribution_independent_audit_matches": true,
+    "conditional_support_distribution_result_sha256": "4ca23b5a0b23ccf40885b22520b5cfb7a074d57bcee83e32adb80f60c8c639e0",
+    "conditional_support_distribution_audit_sha256": "7d1e417fce322d8751f7c6b5c4cecb2f4e9f77ccae8defbef4d469ac60fb97f9",
     "independent_shape_audit_matches": true,
     "pdf_compiled": false,
     "externally_submitted": false
