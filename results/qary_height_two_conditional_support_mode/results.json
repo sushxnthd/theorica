@@ -1,0 +1,152 @@
+{
+  "checked_rows": 230,
+  "falsifications": [],
+  "largest_q": 40,
+  "protocol_commit": "e83bdf54d77c304173d52605b6993ef657d9632c",
+  "schema_version": 1,
+  "sealed_rows": [
+    {
+      "conditional_total": 1166803110,
+      "m": 17,
+      "modal_count": 312869700,
+      "mode_supports": [
+        9
+      ],
+      "n": 17,
+      "q": 34,
+      "ratio_threshold_denominator": 35,
+      "ratio_threshold_numerator": 289,
+      "row_digest": "1a858780e437673b41e4435c0182242ce94464d7fb78b71fcb08c010487670fa",
+      "t": 0
+    },
+    {
+      "conditional_total": 2042975,
+      "m": 17,
+      "modal_count": 693056,
+      "mode_supports": [
+        6
+      ],
+      "n": 9,
+      "q": 34,
+      "ratio_threshold_denominator": 27,
+      "ratio_threshold_numerator": 153,
+      "row_digest": "0cd2bcef9dd1d2b5ac3a4b4a6ef8ff5acf50385ca8226ad97c83d6cd7c477c46",
+      "t": 8
+    },
+    {
+      "conditional_total": 17,
+      "m": 17,
+      "modal_count": 17,
+      "mode_supports": [
+        1
+      ],
+      "n": 1,
+      "q": 34,
+      "ratio_threshold_denominator": 19,
+      "ratio_threshold_numerator": 17,
+      "row_digest": "fe3b7b3db0778380f48e04b7f215ea1ac524bf0a846bcf78f8e3da2727707f1a",
+      "t": 16
+    },
+    {
+      "conditional_total": 4537567650,
+      "m": 18,
+      "modal_count": 1181952200,
+      "mode_supports": [
+        9
+      ],
+      "n": 18,
+      "q": 36,
+      "ratio_threshold_denominator": 37,
+      "ratio_threshold_numerator": 324,
+      "row_digest": "e59e34c29f3dd12f82af9228f0d013165562f51e007f2500e941af9892627ae0",
+      "t": 0
+    },
+    {
+      "conditional_total": 51895935,
+      "m": 18,
+      "modal_count": 14702688,
+      "mode_supports": [
+        7
+      ],
+      "n": 12,
+      "q": 36,
+      "ratio_threshold_denominator": 31,
+      "ratio_threshold_numerator": 216,
+      "row_digest": "09c3c4318be8e8e1296e4fc221f68bcd4c467a1800ee1104c26538ae60875ed3",
+      "t": 6
+    },
+    {
+      "conditional_total": 100947,
+      "m": 18,
+      "modal_count": 42840,
+      "mode_supports": [
+        5
+      ],
+      "n": 6,
+      "q": 36,
+      "ratio_threshold_denominator": 25,
+      "ratio_threshold_numerator": 108,
+      "row_digest": "8f5be29a90058d66297cfa6710ad3bcb3d33dae47ec5eba9feb494828a658ad7",
+      "t": 12
+    },
+    {
+      "conditional_total": 18,
+      "m": 18,
+      "modal_count": 18,
+      "mode_supports": [
+        1
+      ],
+      "n": 1,
+      "q": 36,
+      "ratio_threshold_denominator": 20,
+      "ratio_threshold_numerator": 18,
+      "row_digest": "5c43cd9d0adb3c014f9d7ce845a81cb207abf73728f482b62681a2129455e9c8",
+      "t": 17
+    },
+    {
+      "conditional_total": 68923264410,
+      "m": 20,
+      "modal_count": 17067389768,
+      "mode_supports": [
+        10
+      ],
+      "n": 20,
+      "q": 40,
+      "ratio_threshold_denominator": 41,
+      "ratio_threshold_numerator": 400,
+      "row_digest": "fc5bc49e4b27b452cd440f73b7579a6f63457b1639b30e754448f26cccf2804d",
+      "t": 0
+    },
+    {
+      "conditional_total": 657800,
+      "m": 20,
+      "modal_count": 232560,
+      "mode_supports": [
+        5,
+        6
+      ],
+      "n": 7,
+      "q": 40,
+      "ratio_threshold_denominator": 28,
+      "ratio_threshold_numerator": 140,
+      "row_digest": "73f75becc7ceedf9f2f77739571788b8038fe829f1b35b5f4b0caf88de5bf9e2",
+      "t": 13
+    },
+    {
+      "conditional_total": 20,
+      "m": 20,
+      "modal_count": 20,
+      "mode_supports": [
+        1
+      ],
+      "n": 1,
+      "q": 40,
+      "ratio_threshold_denominator": 22,
+      "ratio_threshold_numerator": 20,
+      "row_digest": "49e165525ebdb26f765e7bbab7689c4772a55771dd3ce3b1786d75188895cf03",
+      "t": 19
+    }
+  ],
+  "status": "passed",
+  "theorem": "conditional support rows are log-concave with an exact integer mode law"
+}

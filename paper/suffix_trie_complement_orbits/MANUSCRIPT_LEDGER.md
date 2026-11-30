@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v0.7 draft, 2026-11-29 UTC.
+Version: v0.8 draft, 2026-11-30 UTC.
 
 ## Central bounded claim
 
@@ -39,6 +39,13 @@ classes. A Cartesian cell index gives direct rank/unrank under simultaneous
 dynamic program matched every joint cell, both marginals, conditional
 moments, all sealed dual-budget counts, and all unseen predictions at
 `q=28,30,32`; direct enumeration supplied a third check through `q=12`.
+Conditioned on central mass, the exact adjacent-cell ratio now yields a
+constant-time support-mode rule. With `n=m-t` and `x=mn/(m+n+1)`, the unique
+mode is `floor(x)+1` unless `x` is integral, when `x,x+1` tie exactly. Ten
+sealed rows at `q=34,36,40` passed, including a predicted two-cell plateau;
+an independent coordinate-mass-support dynamic program matched every row
+digest, direct enumeration checked all rows through `q=14`, and the complete
+local repository suite passed 360/360.
 
 ## Evidence lineage
 
@@ -49,6 +56,7 @@ moments, all sealed dual-budget counts, and all unseen predictions at
 - Stratified-indexing protocol commit: `b9e4447eaae7a7484604199f3ec129b35d7896ec`.
 - Support-budget protocol commit: `8817fffdf8b177168a0e71475c26d3d8894be3a9`.
 - Joint-frontier protocol commit: `0a318bd436cd3ac0db1d920d8d1d96b2dc5022fd`.
+- Conditional-support-mode protocol commit: `e83bdf54d77c304173d52605b6993ef657d9632c`.
 - Prior theorem chain head: `0fe697c7224e00d39634dada5e56b4e2e6a8e6b4`.
 - Primary result SHA-256: `55425d5f72decac69aef29fea0735920a974ff95f6cee51236a758b5507f418a`.
 - Independent audit SHA-256: `0f67bdd3ec3dafe6210d923dc091658831c6e69540b751a0b54008188d3540a4`.
@@ -62,6 +70,8 @@ moments, all sealed dual-budget counts, and all unseen predictions at
 - Support audit SHA-256: `2a5f95ab3fb767b6ad80ac703934602133c8263122dfb3bb46c250757322fc1b`.
 - Joint-frontier result SHA-256: `62313c82b41a7bd99fd44989a3851dd6e4839e9523cdf9a92b44f26a4f896843`.
 - Joint-frontier audit SHA-256: `9621c856b8f574faa7e2f80648d91ce48ab1b85cb8499be526cfec52d07e91aa`.
+- Conditional-support-mode result SHA-256: `b1bde8c68c6de693b52872df8ee6975eaf7aaf1638bac002be99c485e0efab40`.
+- Conditional-support-mode audit SHA-256: `66d77dde86c4c5a809b33a604df1618535611525b5f65be56f0dcb9e8fda0c44`.
 - The exact result commit is recorded here after publication; no acceptance or
   external submission is claimed.
 
@@ -93,3 +103,7 @@ The joint occupancy law, its moments, and Cartesian ranking ingredients are
 also classical. The manuscript claims only their integration into a sharp
 two-resource boundary and executable dual-budget catalogue for the proved
 policy quotient, with prospectively sealed independent validation.
+The conditional binomial log-concavity and adjacent-ratio mode test are also
+classical. The manuscript claims only the constant-time modal specialization
+and exact tie boundary inside the proved query-policy quotient, with sealed
+independent validation.

@@ -1,8 +1,8 @@
 {
   "schema": "theorica.suffix-trie-complement-manuscript-evidence/1",
-  "version": "v0.7-draft",
-  "date_utc": "2026-11-29",
-  "frozen_protocol_commit": "28b7d80fdbfa105202a2630f4d1e2631bffc875c",
+  "version": "v0.8-draft",
+  "date_utc": "2026-11-30",
+  "frozen_protocol_commit": "e83bdf54d77c304173d52605b6993ef657d9632c",
   "prior_theorem_chain_head": "0fe697c7224e00d39634dada5e56b4e2e6a8e6b4",
   "artifacts": {
     "docs/QARY_RECURSIVE_CYCLE_INDEX_COMPLEMENT_RESULT.md": "6cf29ab6cb67ec1320d6be643d84d0351e405e00ec5c90c1fa3bb98d83a7026e",
@@ -51,11 +51,18 @@
     "tests/test_qary_height_two_complement_fixed_joint_frontier.py": "6d91bc86741856bfa519329aeb3b30bd3b03c499080cd73215c5f37b66a9b80c",
     "results/qary_height_two_complement_fixed_joint_frontier/results.json": "62313c82b41a7bd99fd44989a3851dd6e4839e9523cdf9a92b44f26a4f896843",
     "results/qary_height_two_complement_fixed_joint_frontier/audit.json": "9621c856b8f574faa7e2f80648d91ce48ab1b85cb8499be526cfec52d07e91aa",
-    "paper/suffix_trie_complement_orbits/main.tex": "0d922fb9e239b24f2a60e48f694a2499ea3f05cf1944e74a13759ccfb33fafdc",
+    "docs/QARY_HEIGHT_TWO_CONDITIONAL_SUPPORT_MODE_PROTOCOL.md": "f9c73b5a3d40f8bed225361428659e7addcee59ea48572ed27db1bc6774fd227",
+    "docs/QARY_HEIGHT_TWO_CONDITIONAL_SUPPORT_MODE_RESULT.md": "3a05647015fbfa48fa432f2c506a0b71da4dfaec0cba877dae93411ed969dce0",
+    "scripts/verify_qary_height_two_conditional_support_mode.py": "4b602b62a90cf1403d365e76ceedcb0a1b1e8726b6d1a887bb6c1e52a431b62f",
+    "scripts/audit_qary_height_two_conditional_support_mode.py": "52cce4d390042db30ff68752af762cd87a911261e8e99c867123f9692a574410",
+    "tests/test_qary_height_two_conditional_support_mode.py": "e39cfc011d773a29640aea4c2f07a305ff7ce2ca5f09d7e14882fb0d514da5e0",
+    "results/qary_height_two_conditional_support_mode/results.json": "b1bde8c68c6de693b52872df8ee6975eaf7aaf1638bac002be99c485e0efab40",
+    "results/qary_height_two_conditional_support_mode/audit.json": "66d77dde86c4c5a809b33a604df1618535611525b5f65be56f0dcb9e8fda0c44",
+    "paper/suffix_trie_complement_orbits/main.tex": "84b0d62b63c58eb44f0f5501adef6a103c0c36aacd07e9a6f61f29e528d8974c",
     "paper/suffix_trie_complement_orbits/references.bib": "c08cb9eb77180b3b39e80cc71384de063800bb5d77fabe55d12b3b8b1e368464",
-    "paper/suffix_trie_complement_orbits/MANUSCRIPT_LEDGER.md": "59b1b5a607d45c91572627656fc24ebd3d65186439e13fce678b571114f186a8",
-    "paper/suffix_trie_complement_orbits/REPRODUCIBILITY.md": "23889f6598ea664882f21cf6c4afd25e98c1afa4aac52e8335dd5c026e05722c",
-    "paper/suffix_trie_complement_orbits/REMAINING_BLOCKERS.md": "59eed76e1c8e625d927402d960b29c7b5345ce6b9abf39c51fbef92b057dcc2c"
+    "paper/suffix_trie_complement_orbits/MANUSCRIPT_LEDGER.md": "19ea50d1b71a377f1da17fcb5626b8ec9f3c49d5ba08d174a2b0fa2f4cbaa4c8",
+    "paper/suffix_trie_complement_orbits/REPRODUCIBILITY.md": "9f3a46f35374e3d8a6837508f573ac275b01fe4faeaa353cea21040ca4d3555f",
+    "paper/suffix_trie_complement_orbits/REMAINING_BLOCKERS.md": "f7902117d1289936b6a5aff4fd36df522f7f6cfc5e283439da986860a9a4eaca"
   },
   "claims": {
     "q2_h5_complement_fixed_orbits": 380,
@@ -95,6 +102,13 @@
     "joint_frontier_q32_counts": [601080390, 137, 65535, 11145, 1032213, 3237377],
     "joint_frontier_all_cells_match": true,
     "joint_frontier_independent_audit_matches": true,
+    "conditional_support_mode_protocol_commit": "e83bdf54d77c304173d52605b6993ef657d9632c",
+    "conditional_support_mode_sealed_rows": 10,
+    "conditional_support_mode_rows_checked": 230,
+    "conditional_support_mode_local_tests_passed": 360,
+    "conditional_support_mode_q40_t13_modes": [5, 6],
+    "conditional_support_mode_q40_t13_count_each": 232560,
+    "conditional_support_mode_independent_audit_matches": true,
     "independent_shape_audit_matches": true,
     "pdf_compiled": false,
     "externally_submitted": false

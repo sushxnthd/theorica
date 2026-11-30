@@ -17,6 +17,8 @@ python scripts/verify_qary_height_two_complement_fixed_support.py
 python scripts/audit_qary_height_two_complement_fixed_support.py
 python scripts/verify_qary_height_two_complement_fixed_joint_frontier.py
 python scripts/audit_qary_height_two_complement_fixed_joint_frontier.py
+python scripts/verify_qary_height_two_conditional_support_mode.py
+python scripts/audit_qary_height_two_conditional_support_mode.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
@@ -24,6 +26,7 @@ pytest -q tests/test_qary_height_two_complement_fixed_indexing.py
 pytest -q tests/test_qary_height_two_complement_fixed_stratified.py
 pytest -q tests/test_qary_height_two_complement_fixed_support.py
 pytest -q tests/test_qary_height_two_complement_fixed_joint_frontier.py
+pytest -q tests/test_qary_height_two_conditional_support_mode.py
 cd paper/suffix_trie_complement_orbits
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 bibtex main
@@ -71,10 +74,16 @@ audit uses a coordinate-by-coordinate mass/support dynamic program rather
 than the closed form, matches every sealed cell and conditional moment at
 `q=28,30,32`, and checks direct weak-composition enumeration through `q=12`.
 
-On the 2026-11-29 runner, the manuscript scripts, Python compilation, the
-new targeted test, and the repository test suite passed after the v0.7
-integration. Targeted Ruff checks passed. Exact-head hosted CI remains a
-separate gate.
+The conditional-mode verifier uses the closed-form adjacent ratio and exact
+integer division to identify all modal support cells. Its zero-production-
+import audit obtains the same rows with coordinate-by-coordinate mass/support
+dynamic programming. Ten frozen rows at `q=34,36,40`, all 230 rows through
+`q=40`, and direct weak-composition enumeration through `q=14` are checked.
+
+On the 2026-11-30 runner, the new primary and audit artifacts reproduced
+byte-for-byte, six targeted tests passed, the complete local repository suite
+passed 360/360, and targeted Ruff checks passed. Exact-head hosted CI remains
+a separate gate.
 Targeted Ruff checks passed; a whole-repository Ruff scan still reports
 pre-existing style debt outside this result's files. PDF compilation was attempted
 earlier, but the local TeX format

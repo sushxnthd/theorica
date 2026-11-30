@@ -8,7 +8,7 @@
 \newcommand{\Fix}{\operatorname{Fix}}
 \title{Complement-Fixed Orbits in Hierarchical Query Families:\\Exact Wreath Recurrences and Executable Policy Quotients}
 \author{THEORICA research program}
-\date{Draft v0.7 --- 29 November 2026}
+\date{Draft v0.8 --- 30 November 2026}
 
 \begin{document}
 \maketitle
@@ -44,6 +44,11 @@ sharp positive-central frontier $C+D\le q+1$.  Every feasible lattice point
 occurs, the equality frontier has $2^{q/2}-1$ classes, and a direct index
 samples under simultaneous lower and upper resource bounds.  Independent
 algorithms match every sealed cell and dual-budget count at $q=28,30,32$.
+Conditioned on central mass, the support row is log-concave and has an exact
+constant-time mode: with $n=m-t$ and $x=mn/(m+n+1)$, the unique mode is
+$\lfloor x\rfloor+1$ unless $x$ is integral, when $x$ and $x+1$ tie.  Ten
+sealed rows at $q=34,36,40$, including an exact two-cell plateau, match an
+independent dynamic program.
 The result gives an
 executable impossibility test and
 determines exactly when a family's complement remains in its query-policy
@@ -505,6 +510,35 @@ matched every joint cell, both marginals, all conditional moments, and every
 sealed count.  Direct weak-composition enumeration supplied a third check
 through $q=12$.  Cell and constrained-catalogue ranks also round-tripped.
 
+For fixed $t<m$, put $n=m-t$.  Consecutive joint cells satisfy
+\[
+ \frac{J_m(t,r+1)}{J_m(t,r)}
+ =\frac{(m-r)(n-r)}{r(r+1)}.
+\]
+The ratio is at least one exactly when $mn\ge(m+n+1)r$; hence the row is
+log-concave and its complete modal set follows from one integer division.
+If $x=mn/(m+n+1)$ is nonintegral the unique mode is
+$\lfloor x\rfloor+1$; if $x$ is integral, $x$ and $x+1$ tie exactly.
+
+\begin{table}[h]
+\centering
+\caption{Representative sealed conditional-support modes.}
+\begin{tabular}{lrrrl}
+\toprule
+Arity & central mass & modal support & modal cell & conditional total\\
+\midrule
+$q=34$ & 8 & 6 & 693,056 & 2,042,975\\
+$q=36$ & 12 & 5 & 42,840 & 100,947\\
+$q=40$ & 13 & 5 and 6 & 232,560 each & 657,800\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The closed-form checker verified all 230 rows through $q=40$.  An independent
+coordinate--mass--support dynamic program matched every sealed row digest,
+including the exact $q=40$ plateau; direct enumeration checked all rows
+through $q=14$.
+
 \section{Executable consequence}
 The parity test fails closed: a proposed complement transporter containing an
 odd leaf cycle cannot work for any family.  The two-scalar recurrence counts
@@ -534,6 +568,10 @@ rejects every impossible pair $(C,D)$ before synthesis and directly indexes
 the catalogue satisfying a central-mass floor together with a support cap.
 The frontier $C+D=q+1$ is sharp, and its $2^m-1$ cardinality quantifies the
 complete set of maximally resource-saturating reusable classes.
+The conditional mode rule supplies a constant-time first guess for the
+largest support stratum.  It returns both strata on the exact tie boundary,
+so downstream planners need not manufacture an arbitrary probabilistic
+preference.
 
 \section{Novelty audit and limitations}
 P\'olya enumeration, Burnside averaging, and automorphism groups of rooted
@@ -554,7 +592,9 @@ quotient, its two-scalar specialization, prospectively frozen cross-depth and
 cross-arity predictions, a constructive fixed-class index, an exact
 child-type resource boundary, a sharp joint central/support frontier with
 direct dual-budget synthesis, and independent
-cycle- and shape-level audits.
+cycle- and shape-level audits.  The conditional binomial log-concavity and
+ratio-mode calculation are classical; the claim is their executable
+specialization and prospectively sealed tie boundary in this policy quotient.
 
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on
@@ -579,6 +619,8 @@ python scripts/verify_qary_height_two_complement_fixed_support.py
 python scripts/audit_qary_height_two_complement_fixed_support.py
 python scripts/verify_qary_height_two_complement_fixed_joint_frontier.py
 python scripts/audit_qary_height_two_complement_fixed_joint_frontier.py
+python scripts/verify_qary_height_two_conditional_support_mode.py
+python scripts/audit_qary_height_two_conditional_support_mode.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
@@ -586,6 +628,7 @@ pytest -q tests/test_qary_height_two_complement_fixed_indexing.py
 pytest -q tests/test_qary_height_two_complement_fixed_stratified.py
 pytest -q tests/test_qary_height_two_complement_fixed_support.py
 pytest -q tests/test_qary_height_two_complement_fixed_joint_frontier.py
+pytest -q tests/test_qary_height_two_conditional_support_mode.py
 \end{verbatim}
 The result and audit JSON files contain deterministic SHA-256 commitments.
 
