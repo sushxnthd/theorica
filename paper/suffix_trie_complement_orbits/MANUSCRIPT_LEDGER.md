@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v1.2 draft, 2026-12-02 UTC.
+Version: v1.3 draft, 2026-12-02 UTC.
 
 ## Central bounded claim
 
@@ -75,6 +75,18 @@ strict-interior, and exact-tie regimes.  The primary checker matched 6,141
 direct rational optimizations through `q=120`; an independent coordinate DP
 reproduced every sealed policy, and the complete 375-test suite passed.
 
+The fixed-budget policy now lifts to a globally optimal adaptive stopping
+rule.  At observed state `(n,r)`, continue exactly when
+`(m-r)/(m+n)>c/v`; equality at positive price permits either stopping or one
+last draw.  A first frozen protocol was correctly falsified at the zero-price,
+full-support boundary, where arbitrary costless useless draws tie; the
+counterexample is preserved and the corrected theorem separates that case.
+Four sealed unseen families at `q=98,102,106,110` matched, including an exact
+state tie.  Primary forward propagation checked 1,016,441 states, an
+independent zero-import Bellman recursion checked 1,001,339 states, and
+adaptive value dominated the best fixed budget in all 660 tested settings
+(strictly in 478).  Four direct regression functions passed.
+
 ## Evidence lineage
 
 - Frozen protocol commit: `28b7d80fdbfa105202a2630f4d1e2631bffc875c`.
@@ -89,6 +101,11 @@ reproduced every sealed policy, and the complete 375-test suite passed.
 - Pathwise conditional-support protocol commit: `714772d6c74e0845b38c0b9526859abb30dd4886`.
 - Support hitting-time protocol commit: `d31b9b0e8d9491d2339ed651c20ccedea12cd33d`.
 - Support utility-policy protocol commit: `cdde47fe72f1ed87a748ddb0cf27b363df7ab42d`.
+- Falsified adaptive-stopping protocol commit: `904c3eea5235de85674bd141ff945e9a7077df04`.
+- Preserved zero-price counterexample commit: `524992d25c0f4410b9febc5c59de31b37ce10b4b`.
+- Corrected adaptive-stopping protocol commit: `5b6042b37cd242a90675744351fc7158c08ec0a7`.
+- Adaptive-stopping result SHA-256: `c6b91ec9cd01b60c9049a28e7cddd757f6643c08477d426ae133bf61f1cf23ed`.
+- Adaptive-stopping audit SHA-256: `1612f4b177d4fed29e5fee7dd88053ba5c37931ec5a4b4c26cba7a3bbe8270ac`.
 - Prior theorem chain head: `0fe697c7224e00d39634dada5e56b4e2e6a8e6b4`.
 - Primary result SHA-256: `55425d5f72decac69aef29fea0735920a974ff95f6cee51236a758b5507f418a`.
 - Independent audit SHA-256: `0f67bdd3ec3dafe6210d923dc091658831c6e69540b751a0b54008188d3540a4`.
