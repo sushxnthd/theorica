@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v1.3 draft, 2026-12-02 UTC.
+Version: v1.4 draft, 2026-12-02 UTC.
 
 ## Central bounded claim
 
@@ -87,6 +87,16 @@ independent zero-import Bellman recursion checked 1,001,339 states, and
 adaptive value dominated the best fixed budget in all 660 tested settings
 (strictly in 478).  Four direct regression functions passed.
 
+The adaptive policy now has a hypergeometric row-tail collapse and a sharp
+worst-case draw certificate. For positive price `a/b<1`, the exact maximum
+is `max(1,ceil((b(m-1)-am)/a))`; price at least one stops immediately.
+Survival, expected draws, terminal support, and optimal value are finite sums
+over unconditional support rows below the same integer boundary. Four sealed
+families at `q=114,118,122,126` matched sharp horizons `111,38,0,17`,
+including a constructed equality at state `(17,1)`. Closed row sums,
+zero-import forward propagation, and backward Bellman recursion agreed over
+580 settings, 113,954 active row terms, and 325,528 Bellman states.
+
 ## Evidence lineage
 
 - Frozen protocol commit: `28b7d80fdbfa105202a2630f4d1e2631bffc875c`.
@@ -104,6 +114,9 @@ adaptive value dominated the best fixed budget in all 660 tested settings
 - Falsified adaptive-stopping protocol commit: `904c3eea5235de85674bd141ff945e9a7077df04`.
 - Preserved zero-price counterexample commit: `524992d25c0f4410b9febc5c59de31b37ce10b4b`.
 - Corrected adaptive-stopping protocol commit: `5b6042b37cd242a90675744351fc7158c08ec0a7`.
+- Hypergeometric stopping-collapse protocol commit: `f33a3f8ea52fa0ebffc1b88c3747cf1b516a86b7`.
+- Hypergeometric stopping-collapse result SHA-256: `ef2b974fcc60944f1a3e763197f13f651f8bf2d4ec7a9fc7447fda007b9bafa3`.
+- Hypergeometric stopping-collapse audit SHA-256: `5192fa4f2bb92e6b135bc68ecf4a4465485d284113816a0bc71deb3ddfb84541`.
 - Adaptive-stopping result SHA-256: `c6b91ec9cd01b60c9049a28e7cddd757f6643c08477d426ae133bf61f1cf23ed`.
 - Adaptive-stopping audit SHA-256: `1612f4b177d4fed29e5fee7dd88053ba5c37931ec5a4b4c26cba7a3bbe8270ac`.
 - Prior theorem chain head: `0fe697c7224e00d39634dada5e56b4e2e6a8e6b4`.
