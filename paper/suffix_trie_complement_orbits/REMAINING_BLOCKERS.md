@@ -36,8 +36,12 @@
 - External review of the adaptive support-stopping specialization, its
   positive-price tie proof, and the preserved zero-price full-support
   counterexample; optimal-stopping ingredients are explicitly classical.
-- Exact-head hosted CI for the adaptive-stopping result.  The preceding
-  utility-policy head completed all 12 hosted workflows successfully.
+- External review of the hypergeometric survival collapse and sharp adaptive
+  horizon certificate; hypergeometric tails and tail-sum identities are
+  explicitly classical.
+- Exact-head hosted CI for the hypergeometric stopping-collapse result.  The
+  preceding adaptive-stopping head has 10/10 currently visible hosted
+  workflows successful; path-filtered workflows were not inferred.
 - PDF compilation in a complete TeX environment.  The current runner exposes
   `pdflatex` without its format bundle; Tectonic attempted to fetch its bundle
   but the network policy returned HTTP 403.  No compiled PDF is claimed.
