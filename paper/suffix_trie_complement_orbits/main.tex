@@ -385,6 +385,44 @@ $n+r$.  This proves both transitions.  A transition either preserves support
 or increases it by one, proving the pathwise and chance-constraint claims.
 \end{proof}
 
+\begin{theorem}[Exact support hitting time and horizon boundary]
+Under the preceding coupling, let
+$\tau_r=\min\{n:R_n\ge r\}$.  For $2\le r\le m$ and $n\ge r$,
+\[
+ \Pr(\tau_r=n)=
+ \frac{r\binom mr\binom{n-2}{r-2}}
+ {n\binom{m+n-1}{n}}.
+\]
+Inside the algebraically valid horizon $0\le n\le m$, a target support $r$ at
+confidence $1-\alpha$ is feasible if and only if
+$\Pr(R_m\ge r)\ge1-\alpha$; the least feasible $n$ is obtained by monotone
+search.  In particular,
+\[
+ \max_{0\le n\le m}\Pr(R_n=m)=\binom{2m-1}{m}^{-1}.
+\]
+If the urn is continued beyond that horizon, then
+\[
+ \mathbb E\tau_r=1+\frac{m(m-1)}{m-r}-m\quad(r<m),
+ \qquad \mathbb E\tau_m=\infty.
+\]
+The continuation statement concerns sampler tails only and is not interpreted
+as a height-two class when $n>m$.
+\end{theorem}
+\begin{proof}
+First hitting $r$ at $n$ requires $R_{n-1}=r-1$ followed by a growth
+transition.  Multiplying the proved row mass by
+$(m-r+1)/(m+n-1)$ and simplifying gives the displayed law.  Pathwise
+monotonicity proves the horizon criterion.  At $n=m$, exactly the composition
+$(1,\ldots,1)$ has full support, among $\binom{2m-1}{m}$ equally likely weak
+compositions.  Finally, for $k\le m-2$, beta integration gives
+\[
+ \sum_{n\ge1}\Pr(R_n=k)=
+ \frac{m(m-1)}{(m-k)(m-k-1)}.
+\]
+Summing over $k<r$ telescopes.  The $k=m-1$ term has harmonic tail coefficient
+$m(m-1)$, proving the infinite full-support mean.
+\end{proof}
+
 \section{Prospective tests}
 Two protocols committed their holdouts before the corresponding counts,
 twisted weights, or cycle distributions were opened.  The first primary
@@ -608,6 +646,25 @@ reinforced draw histories and reproduced every row and sealed digest.  Direct
 draw-sequence enumeration checked $m\le6$, while direct weak-composition
 enumeration checked through $q=16$.
 
+\begin{table}[h]
+\centering
+\caption{Sealed support-target horizon tests; every frozen target was infeasible.}
+\begin{tabular}{lrrrl}
+\toprule
+Arity & target & confidence & best valid success & result\\
+\midrule
+$q=62$ & 31 & $1/2$ & $1/232714176627630544$ & infeasible\\
+$q=66$ & 24 & $9/10$ & $335554832057/974281839948214$ & infeasible\\
+$q=70$ & 30 & $1/2$ & $15466424903/9348856484721903786$ & infeasible\\
+$q=74$ & 28 & $19/20$ & $6485348209971775/436532641083906552458$ & infeasible\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The exact checker verified 860 rows through $q=80$, 22,960 first-passage
+identities, and 3,280 planner decisions.  An independent integer-path audit
+matched every sealed fraction and preserved all four negative results.
+
 \section{Executable consequence}
 The parity test fails closed: a proposed complement transporter containing an
 odd leaf cycle cannot work for any family.  The two-scalar recurrence counts
@@ -648,6 +705,10 @@ The pathwise coupling strengthens the isolated priors into one coherent
 frontier sampler.  Since support never falls along a sampled path, every
 support-cap failure probability is monotone, permitting exact binary search
 for a chance-constrained central-mass boundary.
+The hitting-time theorem turns that search into a certificate: it returns the
+least feasible budget or proves the requested confidence unattainable.  A
+full-support request is routed to constructive indexing rather than rejection
+sampling, whose best valid success is exactly $\binom{2m-1}{m}^{-1}$.
 
 \section{Novelty audit and limitations}
 P\'olya enumeration, Burnside averaging, and automorphism groups of rooted
@@ -678,6 +739,10 @@ P\'olya urns, the unit-parameter Dirichlet--multinomial law, and occupancy
 chains are classical too.  The bounded claim is the exact pathwise
 identification across all central-mass conditions in this policy quotient and
 the resulting whole-frontier sampler and monotone resource-risk boundary.
+Occupancy hitting times, beta integrals, and harmonic-tail arguments are
+classical too.  The bounded claim is the exact finite-horizon feasibility and
+rejection-sampling boundary inside this proved policy quotient, with frozen
+negative validation.
 
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on

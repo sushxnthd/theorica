@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v1.0 draft, 2026-12-02 UTC.
+Version: v1.1 draft, 2026-12-02 UTC.
 
 ## Central bounded claim
 
@@ -59,6 +59,14 @@ checker matched 495 rows, 4,525 transitions, and 10,415 monotonicity checks,
 while an independent integer-weight path audit reproduced every fraction and
 digest.  Direct draw-sequence and weak-composition enumeration supplied two
 additional checks, and the full 367-test suite passed.
+The coupled support process now has an exact first-passage law and a sharp
+finite-horizon feasibility certificate.  Full support is maximized at zero
+central mass but succeeds with probability only `1/C(2m-1,m)`, so THEORICA
+routes that boundary to constructive indexing rather than rejection sampling.
+All four prospectively frozen targets at `q=62,66,70,74` were infeasible and
+were preserved unchanged.  Primary and zero-import integer-path checkers
+matched 860 rows and 22,960 first-hit identities through `q=80`; the complete
+371-test suite passed.
 
 ## Evidence lineage
 
@@ -72,6 +80,7 @@ additional checks, and the full 367-test suite passed.
 - Conditional-support-mode protocol commit: `e83bdf54d77c304173d52605b6993ef657d9632c`.
 - Conditional-support-distribution protocol commit: `691743a0507fd2c373f979c5f90f9e0839286db2`.
 - Pathwise conditional-support protocol commit: `714772d6c74e0845b38c0b9526859abb30dd4886`.
+- Support hitting-time protocol commit: `d31b9b0e8d9491d2339ed651c20ccedea12cd33d`.
 - Prior theorem chain head: `0fe697c7224e00d39634dada5e56b4e2e6a8e6b4`.
 - Primary result SHA-256: `55425d5f72decac69aef29fea0735920a974ff95f6cee51236a758b5507f418a`.
 - Independent audit SHA-256: `0f67bdd3ec3dafe6210d923dc091658831c6e69540b751a0b54008188d3540a4`.
@@ -133,3 +142,7 @@ Polya urns, unit-parameter Dirichlet-multinomial uniformity, and occupancy
 chains are classical.  The claim is limited to the exact pathwise coupling
 inside this policy quotient and its executable whole-frontier sampler and
 monotone chance-constrained resource boundary.
+Occupancy first-passage laws, beta integrals, and harmonic divergence are
+classical.  The claim is limited to their exact finite-horizon specialization
+inside this policy quotient, its executable feasibility certificate, and the
+prospectively preserved negative boundaries.

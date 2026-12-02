@@ -23,6 +23,8 @@ python scripts/verify_qary_height_two_conditional_support_hypergeometric.py
 python scripts/audit_qary_height_two_conditional_support_hypergeometric.py
 python scripts/verify_qary_height_two_conditional_support_polya.py
 python scripts/audit_qary_height_two_conditional_support_polya.py
+python scripts/verify_qary_height_two_support_hitting_time.py
+python scripts/audit_qary_height_two_support_hitting_time.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
@@ -33,6 +35,7 @@ pytest -q tests/test_qary_height_two_complement_fixed_joint_frontier.py
 pytest -q tests/test_qary_height_two_conditional_support_mode.py
 pytest -q tests/test_qary_height_two_conditional_support_hypergeometric.py
 pytest -q tests/test_qary_height_two_conditional_support_polya.py
+pytest -q tests/test_qary_height_two_support_hitting_time.py
 cd paper/suffix_trie_complement_orbits
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 bibtex main
@@ -99,6 +102,13 @@ draw histories instead of evaluating the hypergeometric formula.  Direct
 weighted sequence enumeration checks `m<=6`; weak-composition enumeration
 checks through `q=16`.
 
+The hitting-time verifier evaluates the exact first-passage mass, CDF, minimal
+valid budget, reciprocal full-support boundary, and finite/infinite mean split.
+Its zero-production-import audit obtains first-hit masses from successive
+integer-path CDF differences.  Both checked 860 rows and 22,960 first hits
+through `q=80`; all four sealed `q=62,66,70,74` targets were infeasible and
+remain preserved as negative results.
+
 On the 2026-11-30 runner, the new primary and audit artifacts reproduced
 byte-for-byte, six targeted tests passed, the complete local repository suite
 passed 360/360, and targeted Ruff checks passed. Exact-head hosted CI remains
@@ -107,6 +117,8 @@ For the hypergeometric extension, three targeted tests and the complete
 363-test suite passed with targeted Ruff clean.
 For the pathwise coupling, four targeted tests and the complete 367-test suite
 passed with targeted Ruff clean on the 2026-12-02 runner.
+For the support hitting-time boundary, four targeted tests and the complete
+371-test suite passed with targeted Ruff clean on the 2026-12-02 runner.
 Targeted Ruff checks passed; a whole-repository Ruff scan still reports
 pre-existing style debt outside this result's files. PDF compilation was attempted
 earlier, but the local TeX format
