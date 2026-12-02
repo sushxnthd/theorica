@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v1.4 draft, 2026-12-02 UTC.
+Version: v1.5 draft, 2026-12-02 UTC.
 
 ## Central bounded claim
 
@@ -187,3 +187,22 @@ prospectively preserved negative boundaries.
 Discrete concavity and thresholding decreasing marginal values are classical.
 The claim is limited to the exact support-reward/noncentral-cost specialization
 inside this quotient and its frozen executable boundary policies.
+
+
+## v1.5 fixed-q adaptive scope correction
+
+A scope audit falsified the interpretation of post-`m` adaptive states as
+policies inside one fixed-`q=2m` height-two quotient. Since central mass is
+`T=m-n`, the proved catalogue identification ends at `n=m`. The prior
+transition calculations beyond that point remain exact for an abstract
+unbounded Polya extension and are preserved under that label.
+
+The corrected fixed-q theorem imposes mandatory stopping at `n=m`, leaves the
+local threshold unchanged for `n<m`, and has sharp horizon
+`H_q=min(m,H_infinity)`. Four prospectively sealed arities
+`q=128,130,134,138` passed. The cap changed the frozen horizons
+`188->64` and `98->67`, while the other two cases stopped before the cap.
+Primary row sums checked 941 settings through `m=70`; an independent forward
+audit and finite-cap Bellman recursion checked 198,099 active states, 693,299
+Bellman states, and 664,947 exact action sets. All 941 capped adaptive values
+weakly dominated the best admissible fixed budget, with 695 strict gains.

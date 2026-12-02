@@ -743,7 +743,7 @@ corrected theorem separates the zero-price boundary.
 
 \begin{table}[h]
 \centering
-\caption{Sealed sharp horizons for the hypergeometric stopping collapse.}
+\caption{Preserved sharp horizons for the unbounded P\'olya-extension stopping collapse.}
 \begin{tabular}{lrrrr}
 \toprule
 Arity & price $c/v$ & sharp horizon & expected draws & optimal value\\
@@ -756,7 +756,7 @@ $q=126$ & $31/40$ & 17 & $8.8740799$ & $1.0128445$\\
 \end{tabular}
 \end{table}
 
-Pathwise monotonicity further collapses the adaptive planner into independent
+Pathwise monotonicity further collapses the abstract unbounded P\'olya extension into independent
 hypergeometric row tails.  For price $a/b$, survival after $n$ draws is the
 unconditional row mass satisfying $b(m-r)>a(m+n)$, so exact expected draws,
 terminal support, and value are finite row sums.  The sharp deterministic
@@ -765,6 +765,39 @@ $\max\{1,\lceil(b(m-1)-am)/a\rceil\}$.  Primary row sums, independent forward
 mass propagation, and backward Bellman recursion matched 580 settings, with
 113,954 active row terms and 325,528 Bellman states.  The displayed decimals
 are summaries only; the evidence files retain exact fractions.
+
+
+\begin{table}[h]
+\centering
+\caption{Prospectively sealed fixed-$q$ cap-correction tests.}
+\begin{tabular}{lrrrrr}
+\toprule
+Arity & price $c/v$ & extension horizon & fixed-$q$ horizon & expected draws & value\\
+\midrule
+$q=128$ & $1/4$ & 188 & 64 & $61.8086306$ & $16.2818454$\\
+$q=130$ & $3/5$ & 42 & 42 & $19.2838107$ & $3.4917179$\\
+$q=134$ & $2/5$ & 98 & 67 & $39.1646200$ & $9.3187719$\\
+$q=138$ & $6/5$ & 0 & 0 & $0$ & $0$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A scope audit found that the conditional height-two catalogue has
+$T=m-n$, so its P\'olya coupling represents one fixed $q=2m$ quotient only
+for $0\le n\le m$.  The earlier adaptive calculations beyond $m$ are retained
+as exact evidence for an abstract unbounded extension, not as fixed-$q$
+policies.  Imposing mandatory stopping at $m$ leaves the local threshold
+unchanged and replaces the sharp horizon by
+\[
+ H_q=\min\{m,H_\infty\}.
+\]
+The capped hypergeometric row sums, an independent forward mass propagation,
+and a finite-cap Bellman recursion agreed on all sealed moments and values.
+Across 941 settings through $m=70$, the capped adaptive value dominated every
+admissible fixed budget; the cap bound in 269 settings.  The independent audit
+checked 198,099 active states, 693,299 Bellman states, and 664,947 exact
+action sets.  This correction is part of the theorem boundary, not an optional
+implementation limit.
 
 \section{Executable consequence}
 The parity test fails closed: a proposed complement transporter containing an
@@ -856,9 +889,7 @@ The bounded claim is the exact state-feedback specialization inside the proved
 height-two quotient, its integer certificate, the preserved zero-price
 counterexample, and prospectively sealed cross-arity Bellman validation.
 Hypergeometric tails and tail-sum expectation identities are classical.
-The bounded claim is their exact collapse of the adaptive query-policy planner,
-the sharp algebraic worst-case horizon, and three-way exact validation on
-prospectively sealed arities.
+The unbounded calculations are retained only for the abstract P\'olya extension.  The fixed-$q$ bounded claim is the capped collapse with mandatory stopping at $n=m$, sharp horizon $H_q=\min\{m,H_\infty\}$, and three-way exact validation on prospectively sealed arities.
 
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on
@@ -893,6 +924,8 @@ python scripts/verify_qary_height_two_adaptive_support_stopping.py
 python scripts/audit_qary_height_two_adaptive_support_stopping.py
 python scripts/verify_qary_height_two_adaptive_stopping_hypergeometric.py
 python scripts/audit_qary_height_two_adaptive_stopping_hypergeometric.py
+python scripts/verify_qary_height_two_adaptive_fixed_q_cap.py
+python scripts/audit_qary_height_two_adaptive_fixed_q_cap.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
@@ -903,6 +936,7 @@ pytest -q tests/test_qary_height_two_complement_fixed_joint_frontier.py
 pytest -q tests/test_qary_height_two_conditional_support_mode.py
 pytest -q tests/test_qary_height_two_conditional_support_hypergeometric.py
 pytest -q tests/test_qary_height_two_conditional_support_polya.py
+pytest -q tests/test_qary_height_two_adaptive_fixed_q_cap.py
 \end{verbatim}
 The result and audit JSON files contain deterministic SHA-256 commitments.
 

@@ -36,12 +36,12 @@
 - External review of the adaptive support-stopping specialization, its
   positive-price tie proof, and the preserved zero-price full-support
   counterexample; optimal-stopping ingredients are explicitly classical.
-- External review of the hypergeometric survival collapse and sharp adaptive
-  horizon certificate; hypergeometric tails and tail-sum identities are
-  explicitly classical.
-- Exact-head hosted CI for the hypergeometric stopping-collapse result.  The
-  preceding adaptive-stopping head has 10/10 currently visible hosted
-  workflows successful; path-filtered workflows were not inferred.
+- External review of the hypergeometric survival collapse, the preserved
+  unbounded-extension evidence, and the corrected fixed-q hard-cap boundary;
+  hypergeometric tails and tail-sum identities are explicitly classical.
+- Exact-head hosted CI for the fixed-q cap-correction result. The parent
+  hypergeometric-collapse head `59d39f1` has 12/12 visible pull-request
+  workflows successful.
 - PDF compilation in a complete TeX environment.  The current runner exposes
   `pdflatex` without its format bundle; Tectonic attempted to fetch its bundle
   but the network policy returned HTTP 403.  No compiled PDF is claimed.

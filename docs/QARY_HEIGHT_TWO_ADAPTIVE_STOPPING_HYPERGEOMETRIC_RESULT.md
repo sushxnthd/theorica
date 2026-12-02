@@ -102,6 +102,18 @@ use, expected terminal support, and a sharp worst-case draw cap using
 independent hypergeometric rows. It no longer needs to propagate a branching
 path distribution to certify those quantities.
 
+## Fixed-q scope correction (2026-12-02 UTC)
+
+The conditional height-two catalogue has central mass `T=m-n`, so the
+proved coupling represents one fixed `q=2m` quotient only for
+`0<=n<=m`. This report optimized the same transition law beyond `m`.
+Those calculations remain exact for an abstract unbounded Polya extension,
+but paths after `n=m` are not fixed-q height-two policies. The preserved
+correction protocol is
+`1c116016cd0b87f558e7931f9e47c70a1a349d3f`; the corrected theorem imposes
+mandatory stopping at `n=m` and has sharp horizon
+`min(m,H_infinity)`.
+
 ## Claim boundary
 
 Hypergeometric tails and tail-sum expectations are classical. The bounded

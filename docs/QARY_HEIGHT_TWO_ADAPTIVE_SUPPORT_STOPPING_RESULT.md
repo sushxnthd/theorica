@@ -103,6 +103,18 @@ precommitting a budget.  The planner emits a proof certificate containing the
 state, exact discovery probability, integer threshold comparison, and all
 optimal actions.  It preserves ties instead of imposing an arbitrary action.
 
+## Fixed-q scope correction (2026-12-02 UTC)
+
+The conditional height-two catalogue has central mass `T=m-n`, so the
+proved coupling represents one fixed `q=2m` quotient only for
+`0<=n<=m`. This report optimized the same transition law beyond `m`.
+Those calculations remain exact for an abstract unbounded Polya extension,
+but paths after `n=m` are not fixed-q height-two policies. The preserved
+correction protocol is
+`1c116016cd0b87f558e7931f9e47c70a1a349d3f`; the corrected theorem imposes
+mandatory stopping at `n=m` and has sharp horizon
+`min(m,H_infinity)`.
+
 ## Claim boundary
 
 Optimal stopping and monotone one-step reward arguments are classical.  The

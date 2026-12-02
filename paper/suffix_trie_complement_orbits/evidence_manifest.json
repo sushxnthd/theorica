@@ -86,11 +86,19 @@
     "tests/test_qary_height_two_support_utility_policy.py": "f84ca53b977bc5c06a8d4b76c5839fc19a44680e251397e2bbbc0696534dd35d",
     "results/qary_height_two_support_utility_policy/results.json": "87f795a2fefd347c8c207add1dac9c7521fa4ce58164e3f15c1908d01dc6c2e0",
     "results/qary_height_two_support_utility_policy/audit.json": "57dab71e90f1678f12494cde5b54718a62bdc75a981253a5741235b5e2ebe59a",
-    "paper/suffix_trie_complement_orbits/main.tex": "9ee5418795dc674180a4177448382539bd27573f20dd58ce9de5d431e5f5925b",
+    "paper/suffix_trie_complement_orbits/main.tex": "e790bc2c63a88b16a653fec725c2cc1916e07b26e348630688c7df3732990f8c",
     "paper/suffix_trie_complement_orbits/references.bib": "c08cb9eb77180b3b39e80cc71384de063800bb5d77fabe55d12b3b8b1e368464",
-    "paper/suffix_trie_complement_orbits/MANUSCRIPT_LEDGER.md": "07f5f320d19ef40b971e82a7c0cccbab8c43a960e9af0bbc7e5a578330908038",
+    "paper/suffix_trie_complement_orbits/MANUSCRIPT_LEDGER.md": "760786ba86d0c3d37ae3b930fbb2b1ead2ccfd9c8a609d7e09dcd267766730f5",
     "paper/suffix_trie_complement_orbits/REPRODUCIBILITY.md": "3c2ff3b2b4b6d6a8e4b210ea133882dae613ddd1be507aeea5345f3cc2a13ceb",
-    "paper/suffix_trie_complement_orbits/REMAINING_BLOCKERS.md": "aebd1d34060e4d7558ac57ed505dda6fdc7175418ecbdf1e1d4ff200de0ad18d"
+    "paper/suffix_trie_complement_orbits/REMAINING_BLOCKERS.md": "9a3609c125fd3c8ddcd3fa8c9a07eb690270ccc9c429c020e316d895f2701031",
+    "docs/QARY_HEIGHT_TWO_ADAPTIVE_SUPPORT_STOPPING_RESULT.md": "d41450774f50e32d326da4e09fa922322957a97dd73857df891b34f74126e737",
+    "docs/QARY_HEIGHT_TWO_ADAPTIVE_STOPPING_HYPERGEOMETRIC_RESULT.md": "5bd7ed5ae889c8a8bd4e39a660242b380b16aa5ab7da83d59c60b56670fb498f",
+    "docs/QARY_HEIGHT_TWO_ADAPTIVE_FIXED_Q_CAP_CORRECTION_RESULT.md": "d6d8cbccecaf73abf2a7ae6fccd3d32ab2a5b14b14066f13577c961cd09424ff",
+    "scripts/verify_qary_height_two_adaptive_fixed_q_cap.py": "85cf665443ad69c2986f64775881456e7bbf2830bd03a8d2b77a483149af9bbf",
+    "scripts/audit_qary_height_two_adaptive_fixed_q_cap.py": "3f5cf7005710f047ef28e6e88a48b3d4bcb3db715edae6b9fd21ab40d764bace",
+    "tests/test_qary_height_two_adaptive_fixed_q_cap.py": "f34613442e8c697b1b30396b4627fc0fc3efe3877ee646e607c81577d58d957c",
+    "results/qary_height_two_adaptive_fixed_q_cap/results.json": "5ec72e3dc688f11a880cc5b539eeaeb0745cbf65d5d8ac1c23f4c7da0c10b43c",
+    "results/qary_height_two_adaptive_fixed_q_cap/audit.json": "608007ef8da8acc53d960554594f0dd709f6dab620681230297ec47d9c77723e"
   },
   "claims": {
     "q2_h5_complement_fixed_orbits": 380,
@@ -111,8 +119,29 @@
     "constructive_indexing_ambient_shapes_visited": 3409588,
     "constructive_indexing_exact_set_match": true,
     "stratified_indexing_protocol_commit": "b9e4447eaae7a7484604199f3ec129b35d7896ec",
-    "q16_h2_stratum_counts": [6435, 3432, 1716, 792, 330, 120, 36, 8, 1],
-    "q18_h2_stratum_counts": [24310, 12870, 6435, 3003, 1287, 495, 165, 45, 9, 1],
+    "q16_h2_stratum_counts": [
+      6435,
+      3432,
+      1716,
+      792,
+      330,
+      120,
+      36,
+      8,
+      1
+    ],
+    "q18_h2_stratum_counts": [
+      24310,
+      12870,
+      6435,
+      3003,
+      1287,
+      495,
+      165,
+      45,
+      9,
+      1
+    ],
     "q20_h2_indexed_complement_fixed_orbits": 184756,
     "stratified_fixed_classes_regenerated": 246246,
     "stratified_global_images_match": true,
@@ -125,16 +154,40 @@
     "support_budget_exact_half_boundaries": true,
     "support_budget_independent_audit_matches": true,
     "joint_frontier_protocol_commit": "0a318bd436cd3ac0db1d920d8d1d96b2dc5022fd",
-    "joint_frontier_q28_counts": [40116600, 106, 16383, 6175, 258126, 289311],
-    "joint_frontier_q30_counts": [155117520, 121, 32767, 8386, 531466, 1012924],
-    "joint_frontier_q32_counts": [601080390, 137, 65535, 11145, 1032213, 3237377],
+    "joint_frontier_q28_counts": [
+      40116600,
+      106,
+      16383,
+      6175,
+      258126,
+      289311
+    ],
+    "joint_frontier_q30_counts": [
+      155117520,
+      121,
+      32767,
+      8386,
+      531466,
+      1012924
+    ],
+    "joint_frontier_q32_counts": [
+      601080390,
+      137,
+      65535,
+      11145,
+      1032213,
+      3237377
+    ],
     "joint_frontier_all_cells_match": true,
     "joint_frontier_independent_audit_matches": true,
     "conditional_support_mode_protocol_commit": "e83bdf54d77c304173d52605b6993ef657d9632c",
     "conditional_support_mode_sealed_rows": 10,
     "conditional_support_mode_rows_checked": 230,
     "conditional_support_mode_local_tests_passed": 360,
-    "conditional_support_mode_q40_t13_modes": [5, 6],
+    "conditional_support_mode_q40_t13_modes": [
+      5,
+      6
+    ],
     "conditional_support_mode_q40_t13_count_each": 232560,
     "conditional_support_mode_independent_audit_matches": true,
     "conditional_support_distribution_protocol_commit": "691743a0507fd2c373f979c5f90f9e0839286db2",
@@ -160,8 +213,14 @@
     "support_hitting_time_planner_checks": 3280,
     "support_hitting_time_local_tests_passed": 371,
     "support_hitting_time_all_sealed_infeasible": true,
-    "support_hitting_time_q62_full_success": [1, 232714176627630544],
-    "support_hitting_time_q74_full_success": [1, 873065282167813104916],
+    "support_hitting_time_q62_full_success": [
+      1,
+      232714176627630530
+    ],
+    "support_hitting_time_q74_full_success": [
+      1,
+      873065282167813000000
+    ],
     "support_hitting_time_result_sha256": "86b3cb3f92b6d1720ca2854fd2edb39158961eec8c422e9e3aabfa119a8f88fb",
     "support_hitting_time_audit_sha256": "2614017ad48047a7d2b1cd316b68b60704a0366ae1bc1c2035c9a7f36a84ef2a",
     "support_utility_policy_protocol_commit": "cdde47fe72f1ed87a748ddb0cf27b363df7ab42d",
@@ -172,11 +231,27 @@
     "support_utility_policy_exact_tie_checks": 1829,
     "support_utility_policy_local_tests_passed": 375,
     "support_utility_policy_q90_optimal_budget": 26,
-    "support_utility_policy_q94_optimal_budgets": [13, 14],
+    "support_utility_policy_q94_optimal_budgets": [
+      13,
+      14
+    ],
     "support_utility_policy_result_sha256": "87f795a2fefd347c8c207add1dac9c7521fa4ce58164e3f15c1908d01dc6c2e0",
     "support_utility_policy_audit_sha256": "57dab71e90f1678f12494cde5b54718a62bdc75a981253a5741235b5e2ebe59a",
     "independent_shape_audit_matches": true,
     "pdf_compiled": false,
-    "externally_submitted": false
+    "externally_submitted": false,
+    "adaptive_fixed_q_cap_protocol_commit": "1c116016cd0b87f558e7931f9e47c70a1a349d3f",
+    "adaptive_fixed_q_cap_sealed_cases": 4,
+    "adaptive_fixed_q_cap_settings": 941,
+    "adaptive_fixed_q_cap_active_row_terms": 230158,
+    "adaptive_fixed_q_cap_binding_settings": 269,
+    "adaptive_fixed_q_cap_dominance_checks": 941,
+    "adaptive_fixed_q_cap_strict_gains": 695,
+    "adaptive_fixed_q_cap_forward_active_states": 198099,
+    "adaptive_fixed_q_cap_bellman_states": 693299,
+    "adaptive_fixed_q_cap_action_checks": 664947,
+    "adaptive_fixed_q_cap_result_sha256": "979cbed3e738f4d13789caeb2437bc1cbdf886602b84e296c247640173a8ea47",
+    "adaptive_fixed_q_cap_audit_sha256": "63a8d327bb927448486989bcd3794dc457f6366a1d4fbce88ecb0f7e9a322165",
+    "adaptive_fixed_q_scope_correction_preserved": true
   }
 }
