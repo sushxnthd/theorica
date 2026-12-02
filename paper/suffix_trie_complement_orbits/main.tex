@@ -711,6 +711,35 @@ $q=120$, including 1,829 exact ties.  A zero-production-import coordinate DP
 independently maximized every sealed utility row and reproduced all four
 regimes.
 
+
+\begin{table}[h]
+\centering
+\caption{Prospectively sealed adaptive support-stopping actions.}
+\begin{tabular}{lrrrl}
+\toprule
+Arity & price $c/v$ & state $(n,r)$ & discovery probability & optimal action\\
+\midrule
+$q=98$ & $1/4$ & $(0,0)$; $(40,30)$ & $1$; $19/89$ & continue; stop\\
+$q=102$ & $3/2$ & $(0,0)$ & $1$ & stop\\
+$q=106$ & $2/5$ & $(20,10)$; $(40,20)$ & $43/73$; $11/31$ & continue; stop\\
+$q=110$ & $12/17$ & $(13,7)$ & $12/17$ & stop/one-draw tie\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The adaptive theorem upgrades the fixed budget to an exact state-feedback
+policy.  At state $(n,r)$, continue precisely when
+$(m-r)/(m+n)>c/v$.  This rule is globally optimal because discovery
+probability decreases after both a stay and a discovery, so every later
+attempt has conditional value no greater than the present one.  Primary
+forward propagation checked 1,016,441 states through $q=120$; an independent
+backward Bellman recursion checked 1,001,339 states and matched every action
+and exact value.  Adaptive value weakly dominated the best fixed budget in all
+660 tested settings and was strictly larger in 478.  The initially frozen
+zero-price tie clause was false at full support: costless useless draws can be
+repeated without changing value.  That counterexample is preserved, and the
+corrected theorem separates the zero-price boundary.
+
 \section{Executable consequence}
 The parity test fails closed: a proposed complement transporter containing an
 odd leaf cycle cannot work for any family.  The two-scalar recurrence counts
@@ -796,6 +825,10 @@ negative validation.
 Discrete concavity and thresholding decreasing marginal rewards are classical.
 The bounded claim is their exact algebraic specialization into an executable
 central-mass policy, with frozen zero, full, interior, and tie tests.
+Monotone optimal-stopping arguments and one-step reward bounds are classical.
+The bounded claim is the exact state-feedback specialization inside the proved
+height-two quotient, its integer certificate, the preserved zero-price
+counterexample, and prospectively sealed cross-arity Bellman validation.
 
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on
@@ -826,6 +859,8 @@ python scripts/verify_qary_height_two_conditional_support_hypergeometric.py
 python scripts/audit_qary_height_two_conditional_support_hypergeometric.py
 python scripts/verify_qary_height_two_conditional_support_polya.py
 python scripts/audit_qary_height_two_conditional_support_polya.py
+python scripts/verify_qary_height_two_adaptive_support_stopping.py
+python scripts/audit_qary_height_two_adaptive_support_stopping.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
