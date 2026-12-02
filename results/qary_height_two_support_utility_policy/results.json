@@ -1,0 +1,113 @@
+{
+  "concavity_checks": 1770,
+  "exact_tie_checks": 1829,
+  "falsifications": [],
+  "largest_regression_q": 120,
+  "marginal_checks": 1829,
+  "policy_checks": 6141,
+  "protocol_commit": "cdde47fe72f1ed87a748ddb0cf27b363df7ab42d",
+  "row_mean_checks": 1888,
+  "schema_version": 1,
+  "sealed_cases": [
+    {
+      "expected_support": [
+        [
+          1681,
+          81
+        ]
+      ],
+      "optimal_central_masses": [
+        0
+      ],
+      "optimal_noncentral_budgets": [
+        41
+      ],
+      "optimal_utility": [
+        3403,
+        324
+      ],
+      "price": [
+        1,
+        4
+      ],
+      "q": 82
+    },
+    {
+      "expected_support": [
+        [
+          0,
+          1
+        ]
+      ],
+      "optimal_central_masses": [
+        43
+      ],
+      "optimal_noncentral_budgets": [
+        0
+      ],
+      "optimal_utility": [
+        0,
+        1
+      ],
+      "price": [
+        3,
+        2
+      ],
+      "q": 86
+    },
+    {
+      "expected_support": [
+        [
+          117,
+          7
+        ]
+      ],
+      "optimal_central_masses": [
+        19
+      ],
+      "optimal_noncentral_budgets": [
+        26
+      ],
+      "optimal_utility": [
+        221,
+        35
+      ],
+      "price": [
+        2,
+        5
+      ],
+      "q": 90
+    },
+    {
+      "expected_support": [
+        [
+          611,
+          59
+        ],
+        [
+          329,
+          30
+        ]
+      ],
+      "optimal_central_masses": [
+        34,
+        33
+      ],
+      "optimal_noncentral_budgets": [
+        13,
+        14
+      ],
+      "optimal_utility": [
+        4277,
+        1770
+      ],
+      "price": [
+        1081,
+        1770
+      ],
+      "q": 94
+    }
+  ],
+  "status": "passed",
+  "theorem": "exact support-reward versus noncentral-cost policy"
+}

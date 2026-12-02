@@ -423,6 +423,32 @@ Summing over $k<r$ telescopes.  The $k=m-1$ term has harmonic tail coefficient
 $m(m-1)$, proving the infinite full-support mean.
 \end{proof}
 
+\begin{theorem}[Exact support-utility policy]
+Let $v>0$ be reward per instantiated noncentral type, let $c\ge0$ be cost per
+unit of noncentral mass, and set $\eta=c/v=p/q$ in lowest terms.  For a fixed
+budget $0\le n\le m$,
+\[
+ \mathbb E R_n=\frac{mn}{m+n-1},\qquad
+ \mathbb E R_{n+1}-\mathbb E R_n=
+ \frac{m(m-1)}{(m+n)(m+n-1)}.
+\]
+For $p>0$, let $y$ be the largest integer in $[m,2m-1]$ satisfying
+\[
+ p y(y-1)\le q m(m-1).
+\]
+If no such $y$ exists, $n=0$ is uniquely optimal; if $p=0$, $n=m$ is uniquely
+optimal.  Otherwise, equality at $y$ gives the two optima
+$\{y-m,y-m+1\}$, while strict inequality gives the unique optimum $y-m+1$.
+Thus the optimal central masses are $m-n$ for those budgets.
+\end{theorem}
+\begin{proof}
+The displayed marginal follows by subtracting adjacent closed means.  Its
+denominator strictly increases, so the expected utility increments form a
+strictly decreasing sequence.  Every positive increment must be taken and
+every negative increment rejected.  The integer inequality identifies the
+last nonnegative increment; equality yields the sole possible adjacent tie.
+\end{proof}
+
 \section{Prospective tests}
 Two protocols committed their holdouts before the corresponding counts,
 twisted weights, or cycle distributions were opened.  The first primary
@@ -665,6 +691,26 @@ The exact checker verified 860 rows through $q=80$, 22,960 first-passage
 identities, and 3,280 planner decisions.  An independent integer-path audit
 matched every sealed fraction and preserved all four negative results.
 
+\begin{table}[h]
+\centering
+\caption{Sealed support-utility policies across all boundary regimes.}
+\begin{tabular}{lrrrr}
+\toprule
+Arity & price $c/v$ & optimal $n$ & central mass & exact utility\\
+\midrule
+$q=82$ & $1/4$ & 41 & 0 & $3403/324$\\
+$q=86$ & $3/2$ & 0 & 43 & 0\\
+$q=90$ & $2/5$ & 26 & 19 & $221/35$\\
+$q=94$ & $1081/1770$ & 13,14 & 34,33 & $4277/1770$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The exact policy checker matched 6,141 direct rational optimizations through
+$q=120$, including 1,829 exact ties.  A zero-production-import coordinate DP
+independently maximized every sealed utility row and reproduced all four
+regimes.
+
 \section{Executable consequence}
 The parity test fails closed: a proposed complement transporter containing an
 odd leaf cycle cannot work for any family.  The two-scalar recurrence counts
@@ -709,6 +755,10 @@ The hitting-time theorem turns that search into a certificate: it returns the
 least feasible budget or proves the requested confidence unattainable.  A
 full-support request is routed to constructive indexing rather than rejection
 sampling, whose best valid success is exactly $\binom{2m-1}{m}^{-1}$.
+For linear value per instantiated type and linear noncentral cost, the utility
+theorem additionally returns the exact optimal central mass in logarithmic
+integer search time.  It exposes both adjacent policies on the sharp tie
+boundary.
 
 \section{Novelty audit and limitations}
 P\'olya enumeration, Burnside averaging, and automorphism groups of rooted
@@ -743,6 +793,9 @@ Occupancy hitting times, beta integrals, and harmonic-tail arguments are
 classical too.  The bounded claim is the exact finite-horizon feasibility and
 rejection-sampling boundary inside this proved policy quotient, with frozen
 negative validation.
+Discrete concavity and thresholding decreasing marginal rewards are classical.
+The bounded claim is their exact algebraic specialization into an executable
+central-mass policy, with frozen zero, full, interior, and tie tests.
 
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on

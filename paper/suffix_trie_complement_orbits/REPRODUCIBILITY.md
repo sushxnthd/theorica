@@ -25,6 +25,8 @@ python scripts/verify_qary_height_two_conditional_support_polya.py
 python scripts/audit_qary_height_two_conditional_support_polya.py
 python scripts/verify_qary_height_two_support_hitting_time.py
 python scripts/audit_qary_height_two_support_hitting_time.py
+python scripts/verify_qary_height_two_support_utility_policy.py
+python scripts/audit_qary_height_two_support_utility_policy.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
@@ -36,6 +38,7 @@ pytest -q tests/test_qary_height_two_conditional_support_mode.py
 pytest -q tests/test_qary_height_two_conditional_support_hypergeometric.py
 pytest -q tests/test_qary_height_two_conditional_support_polya.py
 pytest -q tests/test_qary_height_two_support_hitting_time.py
+pytest -q tests/test_qary_height_two_support_utility_policy.py
 cd paper/suffix_trie_complement_orbits
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 bibtex main
@@ -109,6 +112,13 @@ integer-path CDF differences.  Both checked 860 rows and 22,960 first hits
 through `q=80`; all four sealed `q=62,66,70,74` targets were infeasible and
 remain preserved as negative results.
 
+The support-utility verifier evaluates the closed mean, exact adjacent
+marginal, integer price boundary, and every co-optimal budget.  Its independent
+audit imports no production code and counts weak compositions by mass and
+support with a coordinate DP before maximizing each exact utility row.  The
+primary checker tested 6,141 prices through `q=120`; the audit independently
+reproduced the sealed full, zero, interior, and tie regimes.
+
 On the 2026-11-30 runner, the new primary and audit artifacts reproduced
 byte-for-byte, six targeted tests passed, the complete local repository suite
 passed 360/360, and targeted Ruff checks passed. Exact-head hosted CI remains
@@ -119,6 +129,8 @@ For the pathwise coupling, four targeted tests and the complete 367-test suite
 passed with targeted Ruff clean on the 2026-12-02 runner.
 For the support hitting-time boundary, four targeted tests and the complete
 371-test suite passed with targeted Ruff clean on the 2026-12-02 runner.
+For the support-utility policy, four targeted tests and the complete 375-test
+suite passed with targeted Ruff clean on the 2026-12-02 runner.
 Targeted Ruff checks passed; a whole-repository Ruff scan still reports
 pre-existing style debt outside this result's files. PDF compilation was attempted
 earlier, but the local TeX format

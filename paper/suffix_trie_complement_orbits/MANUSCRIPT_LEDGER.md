@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v1.1 draft, 2026-12-02 UTC.
+Version: v1.2 draft, 2026-12-02 UTC.
 
 ## Central bounded claim
 
@@ -67,6 +67,13 @@ All four prospectively frozen targets at `q=62,66,70,74` were infeasible and
 were preserved unchanged.  Primary and zero-import integer-path checkers
 matched 860 rows and 22,960 first-hit identities through `q=80`; the complete
 371-test suite passed.
+The support prior now yields an exact cost-benefit policy.  Expected support
+has marginal gain `m(m-1)/((m+n)(m+n-1))`, a strictly decreasing sequence, so
+an exact integer threshold returns the optimal noncentral budget and central
+mass.  Sealed `q=82,86,90,94` families exercised full-budget, zero-budget,
+strict-interior, and exact-tie regimes.  The primary checker matched 6,141
+direct rational optimizations through `q=120`; an independent coordinate DP
+reproduced every sealed policy, and the complete 375-test suite passed.
 
 ## Evidence lineage
 
@@ -81,6 +88,7 @@ matched 860 rows and 22,960 first-hit identities through `q=80`; the complete
 - Conditional-support-distribution protocol commit: `691743a0507fd2c373f979c5f90f9e0839286db2`.
 - Pathwise conditional-support protocol commit: `714772d6c74e0845b38c0b9526859abb30dd4886`.
 - Support hitting-time protocol commit: `d31b9b0e8d9491d2339ed651c20ccedea12cd33d`.
+- Support utility-policy protocol commit: `cdde47fe72f1ed87a748ddb0cf27b363df7ab42d`.
 - Prior theorem chain head: `0fe697c7224e00d39634dada5e56b4e2e6a8e6b4`.
 - Primary result SHA-256: `55425d5f72decac69aef29fea0735920a974ff95f6cee51236a758b5507f418a`.
 - Independent audit SHA-256: `0f67bdd3ec3dafe6210d923dc091658831c6e69540b751a0b54008188d3540a4`.
@@ -146,3 +154,6 @@ Occupancy first-passage laws, beta integrals, and harmonic divergence are
 classical.  The claim is limited to their exact finite-horizon specialization
 inside this policy quotient, its executable feasibility certificate, and the
 prospectively preserved negative boundaries.
+Discrete concavity and thresholding decreasing marginal values are classical.
+The claim is limited to the exact support-reward/noncentral-cost specialization
+inside this quotient and its frozen executable boundary policies.
