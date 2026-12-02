@@ -8,7 +8,7 @@
 \newcommand{\Fix}{\operatorname{Fix}}
 \title{Complement-Fixed Orbits in Hierarchical Query Families:\\Exact Wreath Recurrences and Executable Policy Quotients}
 \author{THEORICA research program}
-\date{Draft v0.9 --- 30 November 2026}
+\date{Draft v1.0 --- 2 December 2026}
 
 \begin{document}
 \maketitle
@@ -52,6 +52,10 @@ independent dynamic program.  More strongly, the complete conditional law is
 hypergeometric with population $m+n-1$, $m$ marked objects, and $n$ draws.
 This gives exact rational moments and a direct without-replacement sampler;
 seven sealed rows at $q=42,46,50$ match an independent dynamic program.
+All conditional rows further admit one pathwise P\'olya-urn coupling.  Its
+support chain has only stay/grow transitions, is monotone almost surely, and
+turns every support-cap risk into a monotone chance constraint.  Four sealed
+families at $q=52,54,58,60$ match an independent integer-weight path audit.
 The result gives an
 executable impossibility test and
 determines exactly when a family's complement remains in its query-policy
@@ -357,6 +361,30 @@ subset and positive composition separately, then prefixing feasible cells,
 proves the constructive claim.
 \end{proof}
 
+\begin{theorem}[Pathwise conditional-support coupling]
+Fix $q=2m$.  Start a P\'olya urn with one ball of each of $m$ colours and,
+after $n$ reinforced draws, let $R_n$ be the number of colours drawn at least
+once.  Then the colour-count vector is uniform over weak compositions of $n$
+into $m$ parts.  For $0\le n\le m$, $R_n$ is therefore the conditional
+noncentral-support law at central mass $T=m-n$.  Moreover
+\[
+ \Pr(R_{n+1}=r+1\mid R_n=r)=\frac{m-r}{m+n},\qquad
+ \Pr(R_{n+1}=r\mid R_n=r)=\frac{n+r}{m+n}.
+\]
+Thus $R_n$ is nondecreasing on every sample path.  For every support budget
+$B$, $\Pr(R_n>B)$ is nondecreasing in $n$, so any chance-constrained
+central-mass boundary can be found by monotone search.
+\end{theorem}
+\begin{proof}
+An ordered draw sequence ending at composition $y$ has reinforced numerator
+$\prod_i y_i!$, while exactly $n!/\prod_i y_i!$ sequences end there.  Their
+product is independent of $y$, and the common denominator is the rising
+factorial $(m)_n$, proving uniformity.  Given support $r$, the $m-r$ unseen
+colours have total urn weight $m-r$ and the occupied colours have total weight
+$n+r$.  This proves both transitions.  A transition either preserves support
+or increases it by one, proving the pathwise and chance-constraint claims.
+\end{proof}
+
 \section{Prospective tests}
 Two protocols committed their holdouts before the corresponding counts,
 twisted weights, or cycle distributions were opened.  The first primary
@@ -558,6 +586,28 @@ The exact-rational checker verified all 350 rows through $q=50$; a
 zero-production-import coordinate dynamic program matched all seven sealed
 rows at $q=42,46,50$, and direct enumeration again checked through $q=14$.
 
+\begin{table}[h]
+\centering
+\caption{Sealed pathwise-coupling and chance-constraint tests.}
+\begin{tabular}{lrrrr}
+\toprule
+Arity & central mass & state & grow/stay & budget-violation risk\\
+\midrule
+$q=52$ & 0 & 13 & $1/4,3/4$ & $66301364461/148835093922$\\
+$q=54$ & 10 & 11 & $4/11,7/11$ & $35080635/117285338$\\
+$q=58$ & 22 & 5 & $2/3,1/3$ & $7605/11594$\\
+$q=60$ & 15 & 10 & $4/9,5/9$ & $1127893665/2612632012$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The primary path propagator matched all 495 conditional rows through $q=60$,
+4,525 feasible transitions, and 10,415 support-budget monotonicity checks.
+An independent zero-production-import audit propagated integer weights over
+reinforced draw histories and reproduced every row and sealed digest.  Direct
+draw-sequence enumeration checked $m\le6$, while direct weak-composition
+enumeration checked through $q=16$.
+
 \section{Executable consequence}
 The parity test fails closed: a proposed complement transporter containing an
 odd leaf cycle cannot work for any family.  The two-scalar recurrence counts
@@ -594,6 +644,10 @@ preference.
 The hypergeometric law upgrades that deterministic first guess to an exact
 randomized support prior: sampling needs one without-replacement draw, while
 mean and variance require only constant-space rational arithmetic.
+The pathwise coupling strengthens the isolated priors into one coherent
+frontier sampler.  Since support never falls along a sampled path, every
+support-cap failure probability is monotone, permitting exact binary search
+for a chance-constrained central-mass boundary.
 
 \section{Novelty audit and limitations}
 P\'olya enumeration, Burnside averaging, and automorphism groups of rooted
@@ -620,6 +674,10 @@ specialization and prospectively sealed tie boundary in this policy quotient.
 The hypergeometric law and its moments are classical as well; the bounded
 claim is its exact policy-quotient identification and executable randomized
 support prior with frozen independent validation.
+P\'olya urns, the unit-parameter Dirichlet--multinomial law, and occupancy
+chains are classical too.  The bounded claim is the exact pathwise
+identification across all central-mass conditions in this policy quotient and
+the resulting whole-frontier sampler and monotone resource-risk boundary.
 
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on
@@ -648,6 +706,8 @@ python scripts/verify_qary_height_two_conditional_support_mode.py
 python scripts/audit_qary_height_two_conditional_support_mode.py
 python scripts/verify_qary_height_two_conditional_support_hypergeometric.py
 python scripts/audit_qary_height_two_conditional_support_hypergeometric.py
+python scripts/verify_qary_height_two_conditional_support_polya.py
+python scripts/audit_qary_height_two_conditional_support_polya.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
@@ -656,6 +716,8 @@ pytest -q tests/test_qary_height_two_complement_fixed_stratified.py
 pytest -q tests/test_qary_height_two_complement_fixed_support.py
 pytest -q tests/test_qary_height_two_complement_fixed_joint_frontier.py
 pytest -q tests/test_qary_height_two_conditional_support_mode.py
+pytest -q tests/test_qary_height_two_conditional_support_hypergeometric.py
+pytest -q tests/test_qary_height_two_conditional_support_polya.py
 \end{verbatim}
 The result and audit JSON files contain deterministic SHA-256 commitments.
 

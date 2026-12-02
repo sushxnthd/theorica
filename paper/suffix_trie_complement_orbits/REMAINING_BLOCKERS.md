@@ -25,8 +25,10 @@
 - External review of the hypergeometric identification and randomized
   support-prior interpretation; the distribution and its moments are
   explicitly treated as classical.
-- Exact-head hosted CI for the complete repository, not only the targeted
-  scripts and test.
+- External review of the Polya-urn pathwise coupling and chance-constrained
+  policy interpretation; urn and occupancy results are explicitly classical.
+- Exact-head hosted CI for the new pathwise-coupling result.  The preceding
+  hypergeometric head completed all 12 hosted workflows successfully.
 - PDF compilation in a complete TeX environment.  The current runner exposes
   `pdflatex` without its format bundle; Tectonic attempted to fetch its bundle
   but the network policy returned HTTP 403.  No compiled PDF is claimed.

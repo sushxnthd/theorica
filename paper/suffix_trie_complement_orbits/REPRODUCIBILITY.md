@@ -21,6 +21,8 @@ python scripts/verify_qary_height_two_conditional_support_mode.py
 python scripts/audit_qary_height_two_conditional_support_mode.py
 python scripts/verify_qary_height_two_conditional_support_hypergeometric.py
 python scripts/audit_qary_height_two_conditional_support_hypergeometric.py
+python scripts/verify_qary_height_two_conditional_support_polya.py
+python scripts/audit_qary_height_two_conditional_support_polya.py
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
@@ -30,6 +32,7 @@ pytest -q tests/test_qary_height_two_complement_fixed_support.py
 pytest -q tests/test_qary_height_two_complement_fixed_joint_frontier.py
 pytest -q tests/test_qary_height_two_conditional_support_mode.py
 pytest -q tests/test_qary_height_two_conditional_support_hypergeometric.py
+pytest -q tests/test_qary_height_two_conditional_support_polya.py
 cd paper/suffix_trie_complement_orbits
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 bibtex main
@@ -89,12 +92,21 @@ rows through `q=50`. Its zero-production-import audit reconstructs sealed
 rows by coordinate dynamic programming; direct enumeration checks through
 `q=14`.
 
+The pathwise-coupling verifier propagates the exact two-transition support
+chain and compares it with every closed row through `q=60`.  Its independent
+audit imports no production code and propagates integer weights of reinforced
+draw histories instead of evaluating the hypergeometric formula.  Direct
+weighted sequence enumeration checks `m<=6`; weak-composition enumeration
+checks through `q=16`.
+
 On the 2026-11-30 runner, the new primary and audit artifacts reproduced
 byte-for-byte, six targeted tests passed, the complete local repository suite
 passed 360/360, and targeted Ruff checks passed. Exact-head hosted CI remains
 a separate gate.
 For the hypergeometric extension, three targeted tests and the complete
 363-test suite passed with targeted Ruff clean.
+For the pathwise coupling, four targeted tests and the complete 367-test suite
+passed with targeted Ruff clean on the 2026-12-02 runner.
 Targeted Ruff checks passed; a whole-repository Ruff scan still reports
 pre-existing style debt outside this result's files. PDF compilation was attempted
 earlier, but the local TeX format

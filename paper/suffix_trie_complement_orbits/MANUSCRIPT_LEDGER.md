@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v0.8 draft, 2026-11-30 UTC.
+Version: v1.0 draft, 2026-12-02 UTC.
 
 ## Central bounded claim
 
@@ -51,6 +51,14 @@ The complete conditional row is now identified exactly as
 and variance plus a direct without-replacement support sampler. Seven sealed
 rows at `q=42,46,50`, all 350 rows through `q=50`, direct enumeration through
 `q=14`, an independent coordinate DP, and the full 363-test suite passed.
+All conditional rows now share one pathwise Polya-urn coupling.  The support
+process has exact stay/grow probabilities `(n+r)/(m+n)` and `(m-r)/(m+n)`,
+so it is nondecreasing on every path and every support-budget violation risk
+is monotone.  Four sealed families at `q=52,54,58,60` passed; the primary
+checker matched 495 rows, 4,525 transitions, and 10,415 monotonicity checks,
+while an independent integer-weight path audit reproduced every fraction and
+digest.  Direct draw-sequence and weak-composition enumeration supplied two
+additional checks, and the full 367-test suite passed.
 
 ## Evidence lineage
 
@@ -63,6 +71,7 @@ rows at `q=42,46,50`, all 350 rows through `q=50`, direct enumeration through
 - Joint-frontier protocol commit: `0a318bd436cd3ac0db1d920d8d1d96b2dc5022fd`.
 - Conditional-support-mode protocol commit: `e83bdf54d77c304173d52605b6993ef657d9632c`.
 - Conditional-support-distribution protocol commit: `691743a0507fd2c373f979c5f90f9e0839286db2`.
+- Pathwise conditional-support protocol commit: `714772d6c74e0845b38c0b9526859abb30dd4886`.
 - Prior theorem chain head: `0fe697c7224e00d39634dada5e56b4e2e6a8e6b4`.
 - Primary result SHA-256: `55425d5f72decac69aef29fea0735920a974ff95f6cee51236a758b5507f418a`.
 - Independent audit SHA-256: `0f67bdd3ec3dafe6210d923dc091658831c6e69540b751a0b54008188d3540a4`.
@@ -80,6 +89,8 @@ rows at `q=42,46,50`, all 350 rows through `q=50`, direct enumeration through
 - Conditional-support-mode audit SHA-256: `66d77dde86c4c5a809b33a604df1618535611525b5f65be56f0dcb9e8fda0c44`.
 - Conditional-support-distribution result SHA-256: `4ca23b5a0b23ccf40885b22520b5cfb7a074d57bcee83e32adb80f60c8c639e0`.
 - Conditional-support-distribution audit SHA-256: `7d1e417fce322d8751f7c6b5c4cecb2f4e9f77ccae8defbef4d469ac60fb97f9`.
+- Pathwise conditional-support result SHA-256: `6e584774cca10024b0f6b24db54e972521c01117c58bd1baad707d704829f83b`.
+- Pathwise conditional-support audit SHA-256: `c186fc177e68cf036141c8b9378a4153a3f46d16a1809f3b4f6f12d1e1f4b18a`.
 - The exact result commit is recorded here after publication; no acceptance or
   external submission is claimed.
 
@@ -118,3 +129,7 @@ independent validation.
 The hypergeometric distribution and its moments are likewise classical. The
 claim is limited to its exact policy-quotient identification and executable
 randomized support prior, with frozen independent validation.
+Polya urns, unit-parameter Dirichlet-multinomial uniformity, and occupancy
+chains are classical.  The claim is limited to the exact pathwise coupling
+inside this policy quotient and its executable whole-frontier sampler and
+monotone chance-constrained resource boundary.
