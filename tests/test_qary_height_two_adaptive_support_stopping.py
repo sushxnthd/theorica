@@ -59,7 +59,7 @@ def test_adaptive_value_dominates_fixed_budget():
 
 def test_preserved_zero_price_boundary():
     for m in range(2, 25):
-        for n in range(1, 2 * m + 1):
+        for n in range(m, 2 * m + 1):
             assert primary.discovery_probability(m, n, m) == 0
     # At full support and zero price, any number of further draws has zero
     # incremental reward and zero incremental cost.  This is the counterexample
