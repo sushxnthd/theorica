@@ -33,8 +33,11 @@
 - External review of the support-utility specialization and its fixed-budget,
   linear-reward/linear-cost boundary; discrete concavity is treated as
   classical.
-- Exact-head hosted CI for the new utility-policy result.  The preceding
-  hitting-time head completed all 12 hosted workflows successfully.
+- External review of the adaptive support-stopping specialization, its
+  positive-price tie proof, and the preserved zero-price full-support
+  counterexample; optimal-stopping ingredients are explicitly classical.
+- Exact-head hosted CI for the adaptive-stopping result.  The preceding
+  utility-policy head completed all 12 hosted workflows successfully.
 - PDF compilation in a complete TeX environment.  The current runner exposes
   `pdflatex` without its format bundle; Tectonic attempted to fetch its bundle
   but the network policy returned HTTP 403.  No compiled PDF is claimed.
