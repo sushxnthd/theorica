@@ -904,6 +904,24 @@ original protocol was falsified at $m=2$, where $U_2<L_2$ and no adaptive
 middle phase exists; this hosted counterexample is preserved, and $q=4$ is
 now an explicit zero-adaptivity exception.
 
+The first strict-adaptivity chamber also has an exact quantitative law.  Define
+\[
+ B_m=\min\left\{\frac{2}{2m-1},\frac{m}{2(2m-1)}\right\}.
+\]
+For $L_m\leq\eta\leq B_m$, the adaptive gap over the best fixed budget is
+\[
+ G_m(\eta)=\frac{m}{\binom{2m-2}{m-1}}(\eta-L_m).
+\]
+The slope is exactly the probability of the all-distinct state after $m-1$
+draws.  The two ceiling terms respectively enforce the next reachable
+statewise threshold and the last fixed-budget marginal.  Their order changes
+at small $m$: the fixed marginal binds at $m=3$, both mechanisms coincide at
+$m=4$, and the next state threshold binds for $m\geq5$.  Six sealed cases,
+including both scope sentinels, and 590 exact grid settings passed independent
+forward and Bellman checks.  The initial gain is exponentially small in $m$;
+the sealed $q=202$ instance is positive but only about $2.8\times10^{-62}$.
+
+
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on
 real decision problems, robustness to noisy or missing queries, or novelty of
@@ -941,6 +959,8 @@ python scripts/verify_qary_height_two_adaptive_fixed_q_cap.py
 python scripts/audit_qary_height_two_adaptive_fixed_q_cap.py
 python scripts/verify_qary_height_two_fixed_q_price_phase.py
 python scripts/audit_qary_height_two_fixed_q_price_phase.py
+python scripts/verify_qary_height_two_adaptivity_onset_gap.py --output results/qary_height_two_adaptivity_onset_gap/results.json
+python scripts/audit_qary_height_two_adaptivity_onset_gap.py results/qary_height_two_adaptivity_onset_gap/results.json --output results/qary_height_two_adaptivity_onset_gap/audit.json
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
@@ -953,6 +973,7 @@ pytest -q tests/test_qary_height_two_conditional_support_hypergeometric.py
 pytest -q tests/test_qary_height_two_conditional_support_polya.py
 pytest -q tests/test_qary_height_two_adaptive_fixed_q_cap.py
 pytest -q tests/test_qary_height_two_fixed_q_price_phase.py
+pytest -q tests/test_qary_height_two_adaptivity_onset_gap.py
 \end{verbatim}
 The result and audit JSON files contain deterministic SHA-256 commitments.
 
