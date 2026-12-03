@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v1.6 draft, 2026-12-03 UTC.
+Version: v1.7 draft, 2026-12-03 UTC.
 
 ## Central bounded claim
 
@@ -238,3 +238,34 @@ making explicit that mathematical onset and practical materiality differ.
   `b913878931d695a76cd0aa6eb199253018cd5e88c55a68fcb108722630463441`.
 - Price-phase audit SHA-256:
   `13ca50ee63cccc9d0c7b060cdca409bb7a81bc45a715734c9f00336f730357ca`.
+
+
+## v1.7 exact adaptivity-onset gap
+
+The first strict-adaptivity chamber is now quantitative.  For `m>=3`, let
+`L_m=1/(2m-1)` and
+`B_m=min(2/(2m-1),m/(2(2m-1)))`.  Throughout
+`L_m<=eta<=B_m`, the exact advantage over the best fixed budget is
+
+`G_m(eta)=m/C(2m-2,m-1)*(eta-L_m)`.
+
+The slope is the exact all-distinct state probability.  The two ceiling terms
+separately enforce the next reachable state threshold and the last
+fixed-budget marginal; the latter binds at `m=3`, both coincide at `m=4`,
+and the former binds for `m>=5`.  All six prospectively sealed cases passed,
+including both small-`m` sentinels.  The primary checker covered 590 grid
+settings plus the six holdouts and 1,457,525 forward states.  An independent
+finite Bellman/row-recurrence audit reconstructed all 596 entries, 1,530,849
+Bellman states, and 1,493,591 action comparisons.
+
+- Onset-gap protocol commit:
+  `ffb6ca8bfcff0b07499861dab692ad434ba5e2f1`.
+- Onset-gap result SHA-256:
+  `3ce0c6d3eb49c233b524bf7953e7051dbcb82de7107b4f869e45bd99b8d4411a`.
+- Onset-gap audit SHA-256:
+  `be0fa4fe0c9805f68fcd5d3d18006c0b1a20b1c05aa750235f0e257abd7131b8`.
+
+Central-binomial and hypergeometric ingredients are classical.  The bounded
+claim is their exact first-chamber specialization inside the proved fixed-q
+policy quotient and the executable gap/inversion certificate.  No global gap
+law above `B_m` is claimed.
