@@ -891,7 +891,7 @@ counterexample, and prospectively sealed cross-arity Bellman validation.
 Hypergeometric tails and tail-sum expectation identities are classical.
 The unbounded calculations are retained only for the abstract P\'olya extension.  The fixed-$q$ bounded claim is the capped collapse with mandatory stopping at $n=m$, sharp horizon $H_q=\min\{m,H_\infty\}$, and three-way exact validation on prospectively sealed arities.
 
-The fixed-$q$ correction has two exact price boundaries.  Writing
+For $m\geq 3$, the fixed-$q$ correction has two exact price boundaries.  Writing
 $L_m=1/(2m-1)$ and $U_m=(m-1)/(2m)$, prices at or below $L_m$
 admit an optimal full-budget policy and give zero adaptive gain; prices in
 $(L_m,U_m)$ require genuinely state-dependent stopping and strictly beat
@@ -899,7 +899,10 @@ every fixed budget; and prices at or above $U_m$ make the abstract unbounded
 extension exact because its optimum stops by the fixed-$q$ cap.  The proof
 uses the minimum reachable discovery probability, the sharp horizon formula,
 and two positive-probability witness paths.  Five sealed arities and 946 exact
-grid settings passed independent row, forward-mass, and Bellman checks.
+grid settings passed independent row, forward-mass, and Bellman checks.  The
+original protocol was falsified at $m=2$, where $U_2<L_2$ and no adaptive
+middle phase exists; this hosted counterexample is preserved, and $q=4$ is
+now an explicit zero-adaptivity exception.
 
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on
