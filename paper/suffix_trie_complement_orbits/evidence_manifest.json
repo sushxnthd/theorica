@@ -1,7 +1,7 @@
 {
   "schema": "theorica.suffix-trie-complement-manuscript-evidence/1",
-  "version": "v1.2-draft",
-  "date_utc": "2026-12-02",
+  "version": "v1.7-draft",
+  "date_utc": "2026-12-03",
   "frozen_protocol_commit": "cdde47fe72f1ed87a748ddb0cf27b363df7ab42d",
   "prior_theorem_chain_head": "0fe697c7224e00d39634dada5e56b4e2e6a8e6b4",
   "artifacts": {
