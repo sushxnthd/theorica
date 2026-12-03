@@ -40,8 +40,9 @@
   unbounded-extension evidence, and the corrected fixed-q hard-cap boundary;
   hypergeometric tails and tail-sum identities are explicitly classical.
 - External review of the two-boundary fixed-q price phase proof, especially
-  the strict-dominance witness argument and the distinction between
-  theorem-strict and practically material adaptive gains.
+  the strict-dominance witness argument, the preserved `q=4` degeneracy,
+  and the distinction between theorem-strict and practically material
+  adaptive gains.
 - Exact-head hosted CI for the fixed-q price-phase result.  Local deterministic
   primary and zero-import audit runs pass; no exact-head hosted pass is claimed
   until all visible workflows complete.
