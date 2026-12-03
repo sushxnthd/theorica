@@ -10,9 +10,21 @@ Draft PR: #13
 Frozen protocol:
 `ca919ddf8445fd7a0b15d59d2ad9de471a67de44`
 
+## Preserved protocol falsification and scope correction
+
+Hosted full-suite validation falsified the protocol's claim at `m=2`.
+There, `U_2=1/4<L_2=1/3`, so the proposed ordered middle phase does not
+exist.  The support state after one draw is deterministic, and the adaptive
+value equals a best fixed-budget value for every positive price.  The result
+therefore treats `q=4` as a degenerate zero-adaptivity exception and asserts
+the ordered three-phase theorem only for `m>=3`.
+
+The failed exact-head run and its counterexample are preserved; the correction
+was made before any claim of hosted success.
+
 ## Theorem
 
-Let `q=2m`, `m>=2`, and let a draw from state `(n,r)` discover a new
+Let `q=2m`, `m>=3`, and let a draw from state `(n,r)` discover a new
 child type with probability
 
 `p(n,r)=(m-r)/(m+n)`,
@@ -87,8 +99,8 @@ extension-gap certificates are retained in the result JSON.
 ## Independent verification
 
 - The primary hypergeometric-row implementation checked **946** settings for
-  every `2<=m<=80`, including **160** full-budget, **231** strict-middle,
-  and **555** extension-exact/immediate-stop checks.
+  every `2<=m<=80`, including **156** full-budget, **231** strict-middle,
+  **550** extension-exact/immediate-stop, and **9** degenerate-`m=2` checks.
 - It evaluated **429,770** active row terms.
 - A zero-primary-import forward state-mass implementation and independent
   finite Bellman recursion checked the same **946** settings plus all five
@@ -96,7 +108,7 @@ extension-gap certificates are retained in the result JSON.
 - The audit covered **437,730** positive-mass forward states,
   **1,116,679** Bellman states, and **1,076,498** exact action comparisons.
 - Primary result SHA-256:
-  `d32093151d1fd960373806ddc21b4ad2ba56b7e91b5a908233458194fa4ab52f`.
+  `b913878931d695a76cd0aa6eb199253018cd5e88c55a68fcb108722630463441`.
 - Independent audit SHA-256:
   `13ca50ee63cccc9d0c7b060cdca409bb7a81bc45a715734c9f00336f730357ca`.
 - Deterministic local reruns were byte-identical and both scripts completed
@@ -104,7 +116,7 @@ extension-gap certificates are retained in the result JSON.
 
 ## Executable consequence
 
-THEORICA can now classify a fixed-q support-stopping problem in constant time:
+For `m>=3`, THEORICA can now classify a fixed-q support-stopping problem in constant time:
 
 - return a full-budget fixed policy when `eta<=L_m`;
 - synthesize the exact state-dependent capped policy when
@@ -118,7 +130,9 @@ scope boundary, rather than merely truncating an implementation.
 
 ## Limitations
 
-The theorem assumes the proved fixed-q height-two quotient, exact support
+The ordered theorem requires `m>=3`; `m=2` is the preserved degenerate
+zero-adaptivity exception.  It otherwise assumes the proved fixed-q height-two
+quotient, exact support
 observation, constant discovery value, positive linear price, and risk-neutral
 expectation.  It does not cover noisy support, nonlinear or risk-sensitive
 objectives, unknown q, higher height, or external empirical performance.
