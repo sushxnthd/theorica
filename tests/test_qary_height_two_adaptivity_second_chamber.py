@@ -6,7 +6,6 @@ import math
 from fractions import Fraction
 from pathlib import Path
 
-
 ROOT = Path(__file__).resolve().parent
 REPO_ROOT = ROOT.parent if (ROOT.parent / "scripts").is_dir() else ROOT
 
