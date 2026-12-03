@@ -1,9 +1,10 @@
 {
   "exhaustive": {
     "active_row_terms": 429770,
-    "extension_exact_checks": 555,
-    "full_budget_checks": 160,
-    "grid_digest_sha256": "b38348e8f0a47317dee7671c2623abfdd16d2e9ec3a700670a5b68b8bb52dfe3",
+    "degenerate_m2_checks": 9,
+    "extension_exact_checks": 550,
+    "full_budget_checks": 156,
+    "grid_digest_sha256": "e2298e22294a2eef1431a8fb80e1e5776df13fd8250be89b4132dfde377fba25",
     "m_range": [
       2,
       80
@@ -511,6 +512,7 @@
     "extension_exact_phase": "price >= U_m",
     "full_budget_phase": "0 < price <= L_m",
     "lower_boundary": "L_m=1/(2m-1)",
+    "scope_correction": "the ordered three-phase law requires m>=3; m=2 is degenerate",
     "strict_adaptive_cap_phase": "L_m < price < U_m",
     "upper_boundary": "U_m=(m-1)/(2m)"
   }
