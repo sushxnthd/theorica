@@ -1,9 +1,9 @@
 {
   "schema": "theorica.suffix-trie-complement-manuscript-evidence/1",
-  "version": "v1.7-draft",
+  "version": "v1.8-draft",
   "date_utc": "2026-12-03",
-  "frozen_protocol_commit": "cdde47fe72f1ed87a748ddb0cf27b363df7ab42d",
-  "prior_theorem_chain_head": "0fe697c7224e00d39634dada5e56b4e2e6a8e6b4",
+  "frozen_protocol_commit": "37f5e1c599a5671813fd7df46d60f0bc881385c0",
+  "prior_theorem_chain_head": "afef53c8d702e34490e6b290247c0e35c86623d8",
   "artifacts": {
     "docs/QARY_RECURSIVE_CYCLE_INDEX_COMPLEMENT_RESULT.md": "6cf29ab6cb67ec1320d6be643d84d0351e405e00ec5c90c1fa3bb98d83a7026e",
     "scripts/verify_qary_recursive_cycle_index_complement.py": "558ec501b5b4f52b99ca230c1da599d37c855a264d61d309dcdea470872c7cef",
@@ -105,7 +105,14 @@
     "scripts/audit_qary_height_two_adaptivity_onset_gap.py": "9d56e099476c5f207c4cae9a451e286a329f72c12055b9e2e820f61a7e22d171",
     "tests/test_qary_height_two_adaptivity_onset_gap.py": "df53e64b1affac4843d7741b288f285855621fb64097c4f63fd22212ecda555e",
     "results/qary_height_two_adaptivity_onset_gap/results.json": "3ce0c6d3eb49c233b524bf7953e7051dbcb82de7107b4f869e45bd99b8d4411a",
-    "results/qary_height_two_adaptivity_onset_gap/audit.json": "be0fa4fe0c9805f68fcd5d3d18006c0b1a20b1c05aa750235f0e257abd7131b8"
+    "results/qary_height_two_adaptivity_onset_gap/audit.json": "be0fa4fe0c9805f68fcd5d3d18006c0b1a20b1c05aa750235f0e257abd7131b8",
+    "docs/QARY_HEIGHT_TWO_ADAPTIVITY_SECOND_CHAMBER_PROTOCOL.md": "fb862a0d88f70bff5feabc78192822e907e178c631c93e78f30afc213edc4d0c",
+    "docs/QARY_HEIGHT_TWO_ADAPTIVITY_SECOND_CHAMBER_RESULT.md": "12f068d98615bd757d547c219d90e6e64d5f560ec6f5968017db22ab06687e0a",
+    "scripts/verify_qary_height_two_adaptivity_second_chamber.py": "a69d1c2c0e805050b276e01b6b373273e99da5f2329263d0ed102d7d6de18eb7",
+    "scripts/audit_qary_height_two_adaptivity_second_chamber.py": "4c894aa23954135eb07f9ec24bb8cb1eb5983ae5cd43bc544853b3f8cd904d3b",
+    "tests/test_qary_height_two_adaptivity_second_chamber.py": "4602afc65e37aaa2d2675ea1ea7a4ff7fd91de018daacd1ca6bd370df0b8fffc",
+    "results/qary_height_two_adaptivity_second_chamber/results.json": "a2d68581d5128eafc79ca427a8197956a8e1160a8dbe64e12bbccd5c72446bf4",
+    "results/qary_height_two_adaptivity_second_chamber/audit.json": "1e92cafacbb131ae95d2ae177ae042dddc652715d8046246fe0a0f804ea3c128"
   },
   "claims": {
     "q2_h5_complement_fixed_orbits": 380,
