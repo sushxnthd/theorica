@@ -65,3 +65,10 @@ submitted.
   the earlier-level threshold against the next same-level state and fixed
   marginal, the endpoint tie, and the refusal to extrapolate past `C_m`;
   hypergeometric state masses are explicitly treated as classical.
+
+
+- External review of the exact third-chamber law, especially the
+  `m(m-1)/D_m` all-distinct mass, the `m=5` fixed-marginal exception,
+  the simultaneous `m=6` endpoint, and the refusal to extrapolate above
+  `H_m=min(3/(2m-1),m/(2(2m-1)))`.  A fourth chamber remains unproved;
+  hypergeometric state masses are explicitly treated as classical.
