@@ -4,7 +4,7 @@ import argparse
 import json
 import math
 from fractions import Fraction
-from functools import lru_cache
+from functools import cache
 from pathlib import Path
 
 
@@ -26,7 +26,7 @@ def bellman_value(m: int, eta: Fraction) -> tuple[Fraction, int, int]:
     states = 0
     comparisons = 0
 
-    @lru_cache(maxsize=None)
+    @cache
     def future(n: int, r: int) -> Fraction:
         nonlocal states, comparisons
         states += 1
@@ -40,7 +40,7 @@ def bellman_value(m: int, eta: Fraction) -> tuple[Fraction, int, int]:
     return future(0, 0), states, comparisons
 
 
-@lru_cache(maxsize=None)
+@cache
 def row_by_recurrence(m: int, n: int) -> dict[int, Fraction]:
     row = {0: Fraction(1)}
     for draw in range(n):
