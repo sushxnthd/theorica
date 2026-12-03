@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v1.5 draft, 2026-12-02 UTC.
+Version: v1.6 draft, 2026-12-03 UTC.
 
 ## Central bounded claim
 
@@ -206,3 +206,31 @@ Primary row sums checked 941 settings through `m=70`; an independent forward
 audit and finite-cap Bellman recursion checked 198,099 active states, 693,299
 Bellman states, and 664,947 exact action sets. All 941 capped adaptive values
 weakly dominated the best admissible fixed budget, with 695 strict gains.
+
+
+## v1.6 exact fixed-q price phase law
+
+The fixed-q correction now has two sharp price boundaries.  With
+`L_m=1/(2m-1)` and `U_m=(m-1)/(2m)`, an optimal full-budget policy exists
+and adaptive gain is exactly zero for `0<eta<=L_m`; in the open interval
+`L_m<eta<U_m`, positive-probability repeated-first and all-distinct paths
+force different strict actions, so the adaptive policy strictly beats every
+fixed budget; and for `eta>=U_m`, the abstract unbounded extension stops by
+the fixed-q cap and is therefore exact.  Below `U_m`, the repeated-first
+terminal state supplies an explicit positive lower bound on extension
+inflation.
+
+Five prospectively sealed arities `q=142,146,148,150,152` passed, including
+both exact boundaries.  The primary row implementation checked 946 settings
+through `m=80` and 429,770 active terms.  A zero-primary-import forward audit
+and finite Bellman recursion checked 437,730 active states, 1,116,679 Bellman
+states, and 1,076,498 exact action comparisons.  Case `q=146, eta=1/144`
+exhibited a theorem-strict but approximately `2.36e-45` adaptive gain,
+making explicit that mathematical onset and practical materiality differ.
+
+- Price-phase protocol commit:
+  `ca919ddf8445fd7a0b15d59d2ad9de471a67de44`.
+- Price-phase result SHA-256:
+  `d32093151d1fd960373806ddc21b4ad2ba56b7e91b5a908233458194fa4ab52f`.
+- Price-phase audit SHA-256:
+  `13ca50ee63cccc9d0c7b060cdca409bb7a81bc45a715734c9f00336f730357ca`.
