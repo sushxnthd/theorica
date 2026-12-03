@@ -7,7 +7,6 @@ import math
 from fractions import Fraction
 from pathlib import Path
 
-
 SEALED = (
     ("A", 127, Fraction(505, 63756)),
     ("B", 131, Fraction(1043, 135720)),
