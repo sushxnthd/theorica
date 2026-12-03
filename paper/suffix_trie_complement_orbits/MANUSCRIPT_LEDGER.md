@@ -269,3 +269,32 @@ Central-binomial and hypergeometric ingredients are classical.  The bounded
 claim is their exact first-chamber specialization inside the proved fixed-q
 policy quotient and the executable gap/inversion certificate.  No global gap
 law above `B_m` is claimed.
+
+
+## v1.8 exact second adaptivity chamber
+
+For `m>=5`, the first statewise breakpoint does not yet change the best fixed
+budget.  With `L_m=1/(2m-1)`, `T_m=2/(2m-1)`,
+`C_m=1/(m-1)`, and `D_m=C(2m-2,m-1)`, the complete second
+chamber `T_m<=eta<=C_m` has exact gap
+
+`G_m(eta)=m/D_m*(eta-L_m)+m(m-1)(m-2)/(2D_m)*(eta-T_m)`.
+
+The coefficients are the exact terminal probabilities of supports `m-1`
+and `m-2`.  The sharp upper boundary is the earlier-level all-distinct
+state: at `C_m`, state `(m-2,m-2)` ties; above it a third contribution is
+required.  Six prospectively sealed cases and 680 grid settings passed.
+The independent implementation reconstructed 2,422,324 Bellman states and
+2,371,793 action comparisons; normal and optimized Python produced
+byte-identical audit output.
+
+- Second-chamber protocol commit:
+  `37f5e1c599a5671813fd7df46d60f0bc881385c0`.
+- Second-chamber result SHA-256:
+  `a2d68581d5128eafc79ca427a8197956a8e1160a8dbe64e12bbccd5c72446bf4`.
+- Second-chamber audit SHA-256:
+  `1e92cafacbb131ae95d2ae177ae042dddc652715d8046246fe0a0f804ea3c128`.
+
+The result is bounded to the fixed-`q` height-two quotient.  It does not
+claim a global piecewise law beyond `C_m`, practical large-arity
+materiality, or novelty for the classical hypergeometric identities.
