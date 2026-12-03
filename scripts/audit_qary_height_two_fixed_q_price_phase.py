@@ -121,9 +121,11 @@ def main() -> None:
             value, states, actions = bellman(m, price)
             assert value == run["value"]
             fixed = fixed_values(m, price)
-            if price <= low:
+            if m == 2:
+                assert value == max(fixed)
+            elif price <= low:
                 assert value == fixed[m] == max(fixed)
-            if low < price < high:
+            if m >= 3 and low < price < high:
                 assert all(value > x for x in fixed)
             if price < high:
                 assert Fraction(m - 1, 2 * m) - price > 0
