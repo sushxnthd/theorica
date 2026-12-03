@@ -1,0 +1,14 @@
+{
+  "counterexample": {
+    "fixed_ceiling": "4/15",
+    "m": 8,
+    "next_final_threshold": "4/15",
+    "predicted_relation": "next_final_threshold < fixed_ceiling",
+    "observed_relation": "next_final_threshold == fixed_ceiling"
+  },
+  "falsified_clause": "For every m>=8, U<V<W<A<F.",
+  "parent_evidence_head": "87896b5b02454d40155715ea2b5edee422168367",
+  "protocol_commit": "1e16e41148d22d99a30b14778fd735ee76f94bb2",
+  "schema": "theorica.qary-height-two-adaptivity-fifth-chamber-falsification/1",
+  "status": "falsified_before_sweep"
+}
