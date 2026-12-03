@@ -153,3 +153,26 @@ pytest -q tests/test_qary_height_two_adaptivity_onset_gap.py
 The primary implementation propagates exact stopped state mass.  The audit
 imports no primary code and independently uses finite Bellman recursion plus
 transition-row recurrence.
+
+
+## Exact third adaptivity chamber
+
+```bash
+python scripts/verify_qary_height_two_adaptivity_third_chamber.py \
+  --output /tmp/qary-height-two-third-full.json \
+  --summary-output results/qary_height_two_adaptivity_third_chamber/primary_summary.json
+python scripts/audit_qary_height_two_adaptivity_third_chamber.py \
+  /tmp/qary-height-two-third-full.json \
+  --output results/qary_height_two_adaptivity_third_chamber/audit.json
+python -O scripts/audit_qary_height_two_adaptivity_third_chamber.py \
+  /tmp/qary-height-two-third-full.json \
+  --output /tmp/qary-height-two-third-audit-optimized.json
+cmp results/qary_height_two_adaptivity_third_chamber/audit.json \
+  /tmp/qary-height-two-third-audit-optimized.json
+pytest -q tests/test_qary_height_two_adaptivity_third_chamber.py
+```
+
+The full 780-row exact grid is reproducible but intentionally written to a
+temporary path; the durable primary summary binds it by SHA-256 and preserves
+all sealed cases.  The audit imports no primary code and reconstructs the
+finite Bellman recursion and transition rows independently.
