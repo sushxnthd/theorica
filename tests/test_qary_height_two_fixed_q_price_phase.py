@@ -26,7 +26,7 @@ audit = load(
 
 
 def test_exact_phase_boundaries():
-    for m in range(2, 41):
+    for m in range(3, 41):
         low = primary.lower_boundary(m)
         high = primary.upper_boundary(m)
         assert primary.phase(m, low) == "full_budget_cap"
@@ -34,6 +34,24 @@ def test_exact_phase_boundaries():
         assert primary.phase(m, high) == "extension_exact"
         assert (primary.unbounded_horizon(m, low) > m)
         assert primary.unbounded_horizon(m, high) == m
+
+
+def test_q4_degenerate_overlap_has_no_adaptive_gain():
+    m = 2
+    low = primary.lower_boundary(m)
+    high = primary.upper_boundary(m)
+    assert high < low
+    prices = [
+        high / 2,
+        high,
+        (high + low) / 2,
+        low,
+        (low + 1) / 2,
+    ]
+    for price in prices:
+        run = primary.evaluate(m, price)
+        assert Fraction(*map(int, run["adaptive_gain"].split("/"))) == 0
+        assert run["phase"].startswith("degenerate_")
 
 
 def test_full_budget_and_strict_adaptive_phases():
