@@ -258,13 +258,16 @@
   "adaptive_fixed_q_price_phase_sealed_cases": 5,
   "adaptive_fixed_q_price_phase_settings": 946,
   "adaptive_fixed_q_price_phase_active_row_terms": 429770,
-  "adaptive_fixed_q_price_phase_full_budget_checks": 160,
+  "adaptive_fixed_q_price_phase_full_budget_checks": 156,
   "adaptive_fixed_q_price_phase_strict_cap_checks": 231,
-  "adaptive_fixed_q_price_phase_extension_exact_checks": 555,
+  "adaptive_fixed_q_price_phase_extension_exact_checks": 550,
   "adaptive_fixed_q_price_phase_forward_active_states": 437730,
   "adaptive_fixed_q_price_phase_bellman_states": 1116679,
   "adaptive_fixed_q_price_phase_action_checks": 1076498,
-  "adaptive_fixed_q_price_phase_result_sha256": "d32093151d1fd960373806ddc21b4ad2ba56b7e91b5a908233458194fa4ab52f",
+  "adaptive_fixed_q_price_phase_result_sha256": "b913878931d695a76cd0aa6eb199253018cd5e88c55a68fcb108722630463441",
   "adaptive_fixed_q_price_phase_audit_sha256": "13ca50ee63cccc9d0c7b060cdca409bb7a81bc45a715734c9f00336f730357ca",
-  "adaptive_fixed_q_price_phase_independent_audit_matches": true
+  "adaptive_fixed_q_price_phase_independent_audit_matches": true,
+  "adaptive_fixed_q_price_phase_scope": "ordered theorem for m>=3; m=2 degenerate",
+  "adaptive_fixed_q_price_phase_protocol_falsification_preserved": true,
+  "adaptive_fixed_q_price_phase_degenerate_m2_checks": 9
 }
