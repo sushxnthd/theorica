@@ -1,6 +1,6 @@
 {
   "schema": "theorica.suffix-trie-complement-manuscript-evidence/1",
-  "version": "v1.8-draft",
+  "version": "v1.9-draft",
   "date_utc": "2026-12-03",
   "frozen_protocol_commit": "37f5e1c599a5671813fd7df46d60f0bc881385c0",
   "prior_theorem_chain_head": "afef53c8d702e34490e6b290247c0e35c86623d8",
@@ -112,7 +112,13 @@
     "scripts/audit_qary_height_two_adaptivity_second_chamber.py": "e3034f50194e98ff052df7df3a100f3ce57b09ca3204593b10d1a9c831068d26",
     "tests/test_qary_height_two_adaptivity_second_chamber.py": "7cb228cab8f1c3045c2cf6b42735ff67cbe953053559478abe4701d0441177d8",
     "results/qary_height_two_adaptivity_second_chamber/results.json": "a2d68581d5128eafc79ca427a8197956a8e1160a8dbe64e12bbccd5c72446bf4",
-    "results/qary_height_two_adaptivity_second_chamber/audit.json": "1e92cafacbb131ae95d2ae177ae042dddc652715d8046246fe0a0f804ea3c128"
+    "results/qary_height_two_adaptivity_second_chamber/audit.json": "1e92cafacbb131ae95d2ae177ae042dddc652715d8046246fe0a0f804ea3c128",
+    "docs/QARY_HEIGHT_TWO_ADAPTIVITY_THIRD_CHAMBER_RESULT.md": "ad4bcd7015f573ba8ee5b56c9cfe086592128ef3989a23d781c1367b4bee0f1b",
+    "scripts/verify_qary_height_two_adaptivity_third_chamber.py": "c9939a18b9beeaf2fca2e8b36f40e76ba92995e9ca3c05acf297482f0f9269f4",
+    "scripts/audit_qary_height_two_adaptivity_third_chamber.py": "812405321435c4130fc2fb42c5ea18309fa0447b27d46954772ab33ebc5d47e3",
+    "tests/test_qary_height_two_adaptivity_third_chamber.py": "5a7de11ae3fc6631dea8a778d3f593cc1378e73d287e0bbcda434c18c67a4ebc",
+    "results/qary_height_two_adaptivity_third_chamber/primary_summary.json": "044099a2a35265fbcb2ebd9c972f8cf65ea8935d1f8d43f190cbb50773306bf0",
+    "results/qary_height_two_adaptivity_third_chamber/audit.json": "964d31eacac86a1ecde70cfb2495be61156f269e1dd1d4a862aaffa114180854"
   },
   "claims": {
     "q2_h5_complement_fixed_orbits": 380,
@@ -266,7 +272,19 @@
     "adaptive_fixed_q_cap_action_checks": 664947,
     "adaptive_fixed_q_cap_result_sha256": "979cbed3e738f4d13789caeb2437bc1cbdf886602b84e296c247640173a8ea47",
     "adaptive_fixed_q_cap_audit_sha256": "63a8d327bb927448486989bcd3794dc457f6366a1d4fbce88ecb0f7e9a322165",
-    "adaptive_fixed_q_scope_correction_preserved": true
+    "adaptive_fixed_q_scope_correction_preserved": true,
+    "adaptive_third_chamber_protocol_commit": "5a8080a8f8cd676bf6b810c53fda085c3facfe37",
+    "adaptive_third_chamber_settings": 786,
+    "adaptive_third_chamber_sealed_cases": 6,
+    "adaptive_third_chamber_forward_states": 3460975,
+    "adaptive_third_chamber_bellman_states": 3591723,
+    "adaptive_third_chamber_action_checks": 3525956,
+    "adaptive_third_chamber_fixed_budget_values": 65767,
+    "adaptive_third_chamber_grid_sha256": "ca30be44acbb553b96e5db7cf018d0c344b01eca0ab33ae7e0039c4e71530a75",
+    "adaptive_third_chamber_result_sha256": "044099a2a35265fbcb2ebd9c972f8cf65ea8935d1f8d43f190cbb50773306bf0",
+    "adaptive_third_chamber_audit_sha256": "964d31eacac86a1ecde70cfb2495be61156f269e1dd1d4a862aaffa114180854",
+    "adaptive_third_chamber_independent_audit_matches": true,
+    "adaptive_third_chamber_scope": "m>=5; fixed ceiling at m=5, simultaneous at m=6, state ceiling for m>=7"
   },
   "adaptive_fixed_q_price_phase_protocol_commit": "ca919ddf8445fd7a0b15d59d2ad9de471a67de44",
   "adaptive_fixed_q_price_phase_sealed_cases": 5,
