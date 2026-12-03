@@ -55,3 +55,8 @@
 
 The manuscript is a bounded internal draft, not submission-ready and not
 submitted.
+
+- External review of the exact first-chamber adaptivity-gap proof, especially
+  the two independent ceiling mechanisms, the `m=3`/`m=4` scope sentinels,
+  and the refusal to extrapolate above `B_m`; central-binomial and
+  hypergeometric ingredients are explicitly treated as classical.
