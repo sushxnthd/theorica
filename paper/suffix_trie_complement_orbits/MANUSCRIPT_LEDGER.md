@@ -210,7 +210,11 @@ weakly dominated the best admissible fixed budget, with 695 strict gains.
 
 ## v1.6 exact fixed-q price phase law
 
-The fixed-q correction now has two sharp price boundaries.  With
+Hosted full-suite validation falsified the original `m>=2` scope at `m=2`,
+where `U_2=1/4<L_2=1/3`; no state-dependent middle phase exists and adaptive
+value always equals a best fixed budget.  The counterexample is preserved and
+`q=4` is now an explicit degenerate exception.  For `m>=3`, the fixed-q
+correction has two sharp price boundaries.  With
 `L_m=1/(2m-1)` and `U_m=(m-1)/(2m)`, an optimal full-budget policy exists
 and adaptive gain is exactly zero for `0<eta<=L_m`; in the open interval
 `L_m<eta<U_m`, positive-probability repeated-first and all-distinct paths
@@ -231,6 +235,6 @@ making explicit that mathematical onset and practical materiality differ.
 - Price-phase protocol commit:
   `ca919ddf8445fd7a0b15d59d2ad9de471a67de44`.
 - Price-phase result SHA-256:
-  `d32093151d1fd960373806ddc21b4ad2ba56b7e91b5a908233458194fa4ab52f`.
+  `b913878931d695a76cd0aa6eb199253018cd5e88c55a68fcb108722630463441`.
 - Price-phase audit SHA-256:
   `13ca50ee63cccc9d0c7b060cdca409bb7a81bc45a715734c9f00336f730357ca`.
