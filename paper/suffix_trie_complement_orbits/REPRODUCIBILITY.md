@@ -137,3 +137,19 @@ earlier, but the local TeX format
 bundle was absent and the network policy blocked Tectonic's bundle download;
 retain the LaTeX source and compile it in hosted CI or another complete TeX
 environment.
+
+
+## Exact adaptivity-onset gap
+
+```bash
+python scripts/verify_qary_height_two_adaptivity_onset_gap.py \
+  --output results/qary_height_two_adaptivity_onset_gap/results.json
+python scripts/audit_qary_height_two_adaptivity_onset_gap.py \
+  results/qary_height_two_adaptivity_onset_gap/results.json \
+  --output results/qary_height_two_adaptivity_onset_gap/audit.json
+pytest -q tests/test_qary_height_two_adaptivity_onset_gap.py
+```
+
+The primary implementation propagates exact stopped state mass.  The audit
+imports no primary code and independently uses finite Bellman recursion plus
+transition-row recurrence.
