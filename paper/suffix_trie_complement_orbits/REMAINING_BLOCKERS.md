@@ -43,7 +43,7 @@
   the strict-dominance witness argument, the preserved `q=4` degeneracy,
   and the distinction between theorem-strict and practically material
   adaptive gains.
-- Exact-head hosted CI for the latest second-chamber result.  Local exact
+- Exact-head hosted CI for the latest fourth-chamber result.  Local exact
   primary and zero-import audit runs pass in normal and optimized Python; no
   exact-head hosted pass is claimed until all visible workflows complete.
 - PDF compilation in a complete TeX environment.  The current runner exposes
@@ -70,5 +70,11 @@ submitted.
 - External review of the exact third-chamber law, especially the
   `m(m-1)/D_m` all-distinct mass, the `m=5` fixed-marginal exception,
   the simultaneous `m=6` endpoint, and the refusal to extrapolate above
-  `H_m=min(3/(2m-1),m/(2(2m-1)))`.  A fourth chamber remains unproved;
+  `H_m=min(3/(2m-1),m/(2(2m-1)))`;
   hypergeometric state masses are explicitly treated as classical.
+
+- External review of the exact fourth-chamber law, especially the
+  `m(m-1)(m-2)^2(m-3)/(12D_m)` final-state mass, the proof that
+  `3/(2m-2)` precedes both the next same-level threshold and the fixed
+  marginal for all `m>=7`, and the refusal to extrapolate to a fifth
+  chamber.  Hypergeometric state masses are explicitly treated as classical.

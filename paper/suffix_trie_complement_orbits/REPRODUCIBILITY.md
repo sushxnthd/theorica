@@ -176,3 +176,28 @@ The full 780-row exact grid is reproducible but intentionally written to a
 temporary path; the durable primary summary binds it by SHA-256 and preserves
 all sealed cases.  The audit imports no primary code and reconstructs the
 finite Bellman recursion and transition rows independently.
+
+
+## Exact fourth adaptivity chamber
+
+```bash
+python scripts/verify_qary_height_two_adaptivity_fourth_chamber.py \
+  --output /tmp/qary-height-two-fourth-full.json \
+  --summary-output results/qary_height_two_adaptivity_fourth_chamber/summary.json
+python scripts/audit_qary_height_two_adaptivity_fourth_chamber.py \
+  /tmp/qary-height-two-fourth-full.json \
+  --output results/qary_height_two_adaptivity_fourth_chamber/audit.json
+python -O scripts/audit_qary_height_two_adaptivity_fourth_chamber.py \
+  /tmp/qary-height-two-fourth-full.json \
+  --output /tmp/qary-height-two-fourth-audit-optimized.json
+cmp results/qary_height_two_adaptivity_fourth_chamber/audit.json \
+  /tmp/qary-height-two-fourth-audit-optimized.json
+pytest -q tests/test_qary_height_two_adaptivity_fourth_chamber.py
+```
+
+The primary implementation propagates exact stopped state mass and enumerates
+every fixed budget.  Its complete temporary result and durable summary
+reproduced byte-for-byte; the summary binds the full grid by SHA-256.
+The audit imports no primary code and reconstructs finite Bellman values and
+transition rows independently.  Normal and optimized audit artifacts were
+byte-identical; six targeted tests and the complete 413-test suite passed.

@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v1.7 draft, 2026-12-03 UTC.
+Version: v2.0 draft, 2026-12-03 UTC.
 
 ## Central bounded claim
 
@@ -322,5 +322,35 @@ normal and optimized Python produced byte-identical output.
 
 The theorem remains bounded to the fixed-`q` height-two quotient.  It does
 not claim a fourth chamber, practical large-arity materiality, noisy-support
+robustness, higher-height transfer, or standalone novelty for classical
+hypergeometric masses.
+
+
+## 2026-12-03 — Draft v2.0: exact fourth adaptivity chamber
+
+The frozen four-hinge law passed for every `7<=m<=166` at five exact
+chamber fractions and all six sealed cases.  The new coefficient is the exact
+support-`m-3` mass one draw before the horizon,
+
+`m(m-1)(m-2)^2(m-3)/(12 binom(2m-2,m-1))`.
+
+The endpoint order is sharp for the whole scope:
+`1/(m-1)<3/(2m-1)<3/(2m-2)<m/(2(2m-1))`.  Consequently the earlier state
+`(m-2,m-3)` binds before the fixed marginal for every `m>=7`.  The
+independent implementation reconstructed 4,013,245 Bellman states and
+3,942,524 action comparisons; normal and optimized Python produced
+byte-identical output.  A complete rerun reproduced the primary artifact
+byte-for-byte, and the full local suite passed 413/413.
+
+- Protocol commit: `c11f2d6262dd0eaf083fd6d0a9af30474c1dec7e`.
+- Full result SHA-256:
+  `b3c3077c893965bea9d4a5b7f05b9db4a515dbb3fbf6839d56144e3625245248`.
+- Primary summary SHA-256:
+  `215b2e4cb62570929cd76bafc9947c5bcf3bc8dbfcbca3c3840ce277875b17e0`.
+- Independent audit SHA-256:
+  `dd34e23a085366e788387c89694e9442608fe2166cdfb69f698d7b30adb821c1`.
+
+The theorem remains bounded to the fixed-`q` height-two quotient.  It does
+not claim a fifth chamber, practical large-arity materiality, noisy-support
 robustness, higher-height transfer, or standalone novelty for classical
 hypergeometric masses.
