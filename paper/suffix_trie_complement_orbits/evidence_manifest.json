@@ -253,5 +253,18 @@
     "adaptive_fixed_q_cap_result_sha256": "979cbed3e738f4d13789caeb2437bc1cbdf886602b84e296c247640173a8ea47",
     "adaptive_fixed_q_cap_audit_sha256": "63a8d327bb927448486989bcd3794dc457f6366a1d4fbce88ecb0f7e9a322165",
     "adaptive_fixed_q_scope_correction_preserved": true
-  }
+  },
+  "adaptive_fixed_q_price_phase_protocol_commit": "ca919ddf8445fd7a0b15d59d2ad9de471a67de44",
+  "adaptive_fixed_q_price_phase_sealed_cases": 5,
+  "adaptive_fixed_q_price_phase_settings": 946,
+  "adaptive_fixed_q_price_phase_active_row_terms": 429770,
+  "adaptive_fixed_q_price_phase_full_budget_checks": 160,
+  "adaptive_fixed_q_price_phase_strict_cap_checks": 231,
+  "adaptive_fixed_q_price_phase_extension_exact_checks": 555,
+  "adaptive_fixed_q_price_phase_forward_active_states": 437730,
+  "adaptive_fixed_q_price_phase_bellman_states": 1116679,
+  "adaptive_fixed_q_price_phase_action_checks": 1076498,
+  "adaptive_fixed_q_price_phase_result_sha256": "d32093151d1fd960373806ddc21b4ad2ba56b7e91b5a908233458194fa4ab52f",
+  "adaptive_fixed_q_price_phase_audit_sha256": "13ca50ee63cccc9d0c7b060cdca409bb7a81bc45a715734c9f00336f730357ca",
+  "adaptive_fixed_q_price_phase_independent_audit_matches": true
 }
