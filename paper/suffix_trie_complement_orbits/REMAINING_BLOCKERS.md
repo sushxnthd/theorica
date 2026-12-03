@@ -43,9 +43,9 @@
   the strict-dominance witness argument, the preserved `q=4` degeneracy,
   and the distinction between theorem-strict and practically material
   adaptive gains.
-- Exact-head hosted CI for the fixed-q price-phase result.  Local deterministic
-  primary and zero-import audit runs pass; no exact-head hosted pass is claimed
-  until all visible workflows complete.
+- Exact-head hosted CI for the latest second-chamber result.  Local exact
+  primary and zero-import audit runs pass in normal and optimized Python; no
+  exact-head hosted pass is claimed until all visible workflows complete.
 - PDF compilation in a complete TeX environment.  The current runner exposes
   `pdflatex` without its format bundle; Tectonic attempted to fetch its bundle
   but the network policy returned HTTP 403.  No compiled PDF is claimed.
@@ -60,3 +60,8 @@ submitted.
   the two independent ceiling mechanisms, the `m=3`/`m=4` scope sentinels,
   and the refusal to extrapolate above `B_m`; central-binomial and
   hypergeometric ingredients are explicitly treated as classical.
+
+- External review of the exact second-chamber law, especially the ordering of
+  the earlier-level threshold against the next same-level state and fixed
+  marginal, the endpoint tie, and the refusal to extrapolate past `C_m`;
+  hypergeometric state masses are explicitly treated as classical.
