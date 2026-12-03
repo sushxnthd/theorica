@@ -922,6 +922,28 @@ forward and Bellman checks.  The initial gain is exponentially small in $m$;
 the sealed $q=202$ instance is positive but only about $2.8\times10^{-62}$.
 
 
+For (m\geq5), the next chamber also has a closed form.  Put
+\[
+ T_m=\frac{2}{2m-1},\qquad C_m=\frac{1}{m-1},\qquad
+ D_m=\binom{2m-2}{m-1}.
+\]
+Throughout (T_m\leq\eta\leq C_m), the best fixed budget remains (m), and
+\[
+ G_m(\eta)=\frac{m}{D_m}(\eta-L_m)
+ +\frac{m(m-1)(m-2)}{2D_m}(\eta-T_m).
+\]
+The coefficients are exactly the probabilities of support (m-1) and
+(m-2) after (m-1) draws.  The upper boundary is the next earlier-level
+state threshold: at (C_m), state ((n,r)=(m-2,m-2)) is a tie; above it a
+third contribution is necessary.  The strict ordering
+(T_m<C_m<3/(2m-1)) and
+(C_m<m/(2(2m-1))) proves that neither the next same-level state nor the
+fixed-budget marginal binds first.  Six prospectively sealed cases and 680
+exact grid settings passed.  A zero-primary-import audit reconstructed all
+686 entries, 2,422,324 Bellman states, and 2,371,793 action comparisons;
+normal and optimized Python produced byte-identical audit output.
+
+
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on
 real decision problems, robustness to noisy or missing queries, or novelty of
@@ -961,6 +983,8 @@ python scripts/verify_qary_height_two_fixed_q_price_phase.py
 python scripts/audit_qary_height_two_fixed_q_price_phase.py
 python scripts/verify_qary_height_two_adaptivity_onset_gap.py --output results/qary_height_two_adaptivity_onset_gap/results.json
 python scripts/audit_qary_height_two_adaptivity_onset_gap.py results/qary_height_two_adaptivity_onset_gap/results.json --output results/qary_height_two_adaptivity_onset_gap/audit.json
+python scripts/verify_qary_height_two_adaptivity_second_chamber.py --output results/qary_height_two_adaptivity_second_chamber/results.json
+python scripts/audit_qary_height_two_adaptivity_second_chamber.py results/qary_height_two_adaptivity_second_chamber/results.json --output results/qary_height_two_adaptivity_second_chamber/audit.json
 pytest -q tests/test_qary_recursive_cycle_index_complement.py
 pytest -q tests/test_qary_complement_fixed_shape_recurrence.py
 pytest -q tests/test_qary_height_two_complement_fixed_closed_form.py
