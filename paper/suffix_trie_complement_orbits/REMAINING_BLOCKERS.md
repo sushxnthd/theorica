@@ -39,9 +39,12 @@
 - External review of the hypergeometric survival collapse, the preserved
   unbounded-extension evidence, and the corrected fixed-q hard-cap boundary;
   hypergeometric tails and tail-sum identities are explicitly classical.
-- Exact-head hosted CI for the fixed-q cap-correction result. The parent
-  hypergeometric-collapse head `59d39f1` has 12/12 visible pull-request
-  workflows successful.
+- External review of the two-boundary fixed-q price phase proof, especially
+  the strict-dominance witness argument and the distinction between
+  theorem-strict and practically material adaptive gains.
+- Exact-head hosted CI for the fixed-q price-phase result.  Local deterministic
+  primary and zero-import audit runs pass; no exact-head hosted pass is claimed
+  until all visible workflows complete.
 - PDF compilation in a complete TeX environment.  The current runner exposes
   `pdflatex` without its format bundle; Tectonic attempted to fetch its bundle
   but the network policy returned HTTP 403.  No compiled PDF is claimed.
