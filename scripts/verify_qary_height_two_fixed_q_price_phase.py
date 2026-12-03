@@ -105,6 +105,14 @@ def extension_gap_certificate(m: int, price: Fraction) -> Fraction:
 def phase(m: int, price: Fraction) -> str:
     if price >= 1:
         return "immediate_stop"
+    if m == 2:
+        low = lower_boundary(m)
+        high = upper_boundary(m)
+        if price < high:
+            return "degenerate_full_budget_extension_gap"
+        if price <= low:
+            return "degenerate_full_budget_extension_exact"
+        return "degenerate_one_draw_extension_exact"
     if price <= lower_boundary(m):
         return "full_budget_cap"
     if price < upper_boundary(m):
@@ -153,10 +161,12 @@ def evaluate(m: int, price: Fraction) -> dict[str, object]:
     certificate = extension_gap_certificate(m, price)
 
     assert (h_inf > m) == (price < high)
-    if price <= low:
+    if m == 2:
+        assert capped["value"] == fixed_value
+    elif price <= low:
         assert capped["value"] == fixed_utility(m, m, price) == fixed_value
         assert m in budgets
-    if low < price < high:
+    if m >= 3 and low < price < high:
         assert capped["value"] > fixed_value
         assert all(capped["value"] > value for value in fixed_values)
     if price >= high:
@@ -199,7 +209,7 @@ def build() -> dict[str, object]:
         sealed.append(run)
 
     digest = hashlib.sha256()
-    settings = phase_counts = strict_middle = full_budget = extension_exact = 0
+    settings = phase_counts = strict_middle = full_budget = extension_exact = degenerate = 0
     active_terms = 0
     for m in range(2, 81):
         for price in price_grid(m):
@@ -209,6 +219,7 @@ def build() -> dict[str, object]:
             strict_middle += int(run["phase"] == "strict_adaptive_cap")
             full_budget += int(run["phase"] == "full_budget_cap")
             extension_exact += int(run["phase"] in {"extension_exact", "immediate_stop"})
+            degenerate += int(run["phase"].startswith("degenerate_"))
             active_terms += int(run["fixed_q"]["active_terms"])
             digest.update(
                 f"{m}|{run['price']}|{run['phase']}|{run['fixed_q']['horizon']}|"
@@ -219,6 +230,7 @@ def build() -> dict[str, object]:
     return {
         "schema": "theorica.qary_height_two_fixed_q_price_phase.v1",
         "theorem": {
+            "scope_correction": "the ordered three-phase law requires m>=3; m=2 is degenerate",
             "lower_boundary": "L_m=1/(2m-1)",
             "upper_boundary": "U_m=(m-1)/(2m)",
             "full_budget_phase": "0 < price <= L_m",
@@ -233,6 +245,7 @@ def build() -> dict[str, object]:
             "full_budget_checks": full_budget,
             "strict_adaptive_cap_checks": strict_middle,
             "extension_exact_checks": extension_exact,
+            "degenerate_m2_checks": degenerate,
             "active_row_terms": active_terms,
             "grid_digest_sha256": digest.hexdigest(),
         },
