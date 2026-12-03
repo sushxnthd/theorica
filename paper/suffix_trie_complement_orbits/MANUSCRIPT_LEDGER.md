@@ -298,3 +298,29 @@ byte-identical audit output.
 The result is bounded to the fixed-`q` height-two quotient.  It does not
 claim a global piecewise law beyond `C_m`, practical large-arity
 materiality, or novelty for the classical hypergeometric identities.
+
+
+## 2026-12-03 — Draft v1.9: exact third adaptivity chamber
+
+The frozen three-hinge law passed for every `5<=m<=160` at five exact
+chamber fractions and all six sealed cases.  The new coefficient is the exact
+all-distinct mass at time `m-2`,
+
+`m(m-1)/binom(2m-2,m-1)`.
+
+The upper boundary has three mechanisms: the fixed marginal binds first at
+`m=5`, it coincides with the next state threshold at `m=6`, and the state
+threshold binds first for `m>=7`.  The independent implementation
+reconstructed 3,591,723 Bellman states and 3,525,956 action comparisons;
+normal and optimized Python produced byte-identical output.
+
+- Protocol commit: `5a8080a8f8cd676bf6b810c53fda085c3facfe37`.
+- Primary summary SHA-256:
+  `044099a2a35265fbcb2ebd9c972f8cf65ea8935d1f8d43f190cbb50773306bf0`.
+- Independent audit SHA-256:
+  `964d31eacac86a1ecde70cfb2495be61156f269e1dd1d4a862aaffa114180854`.
+
+The theorem remains bounded to the fixed-`q` height-two quotient.  It does
+not claim a fourth chamber, practical large-arity materiality, noisy-support
+robustness, higher-height transfer, or standalone novelty for classical
+hypergeometric masses.
