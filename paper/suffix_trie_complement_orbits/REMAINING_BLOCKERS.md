@@ -90,3 +90,8 @@ submitted.
   the sharp `(m-1,m-4)` upper boundary, the preserved `m=8` fixed-budget
   collision, and the refusal to extrapolate above `4/(2m-1)`.  Occupancy
   masses and finite optimal stopping are explicitly treated as classical.
+- External review of the exact seventh-chamber law, especially the
+  `m(m-1)(m-2)^2(m-3)^2(m-4)/(144D_m)` terminal four-collision mass,
+  the sharp `(m-2,m-4)` upper boundary, the preserved `m=8` fixed-budget
+  collision, and the refusal to extrapolate above `4/(2m-2)`.  Occupancy
+  masses and finite optimal stopping are explicitly treated as classical.

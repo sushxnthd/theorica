@@ -160,6 +160,28 @@ audit imports no primary code and reconstructs both transition rows and the
 optimal value with backward Bellman recursion.  The `m=8` fixed-budget
 collision is a required excluded-scope control.
 
+## Exact seventh adaptivity chamber
+
+```bash
+python scripts/verify_qary_height_two_adaptivity_seventh_chamber.py \
+  --output results/qary_height_two_adaptivity_seventh_chamber/results.json \
+  --summary-output results/qary_height_two_adaptivity_seventh_chamber/summary.json
+python scripts/audit_qary_height_two_adaptivity_seventh_chamber.py \
+  results/qary_height_two_adaptivity_seventh_chamber/results.json \
+  --output results/qary_height_two_adaptivity_seventh_chamber/audit.json
+python -O scripts/audit_qary_height_two_adaptivity_seventh_chamber.py \
+  results/qary_height_two_adaptivity_seventh_chamber/results.json \
+  --output /tmp/qary-height-two-seventh-audit-optimized.json
+cmp results/qary_height_two_adaptivity_seventh_chamber/audit.json \
+  /tmp/qary-height-two-seventh-audit-optimized.json
+pytest -q tests/test_qary_height_two_adaptivity_seventh_chamber.py
+```
+
+The primary implementation propagates exact stopped mass.  The independent
+audit imports no primary code and reconstructs both transition rows and the
+optimal value with backward Bellman recursion.  The `m=8` fixed-budget
+collision remains a required excluded-scope control.
+
 
 ## Exact adaptivity-onset gap
 

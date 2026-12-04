@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v2.0 draft, 2026-12-03 UTC.
+Version: v2.3 draft, 2026-12-04 UTC.
 
 ## Central bounded claim
 
@@ -415,5 +415,33 @@ the complete local suite passed 424/424.
 
 The theorem remains bounded to the fixed-`q` height-two quotient.  It does
 not claim a seventh chamber, practical large-arity materiality, noisy-support
+robustness, higher-height transfer, or standalone novelty for the classical
+occupancy identity.
+
+## 2026-12-04 — Draft v2.3: exact seventh adaptivity chamber
+
+For every `m>=9`, the seventh chamber is
+`4/(2m-1)<=eta<=4/(2m-2)`. Its new coefficient is the exact terminal
+four-collision mass
+
+`m(m-1)(m-2)^2(m-3)^2(m-4)/(144 binom(2m-2,m-1))`.
+
+All 795 exact grid settings and five in-scope sealed cases passed. The frozen
+`m=8` sentinel again preserved the sharp unique-budget failure at `eta=4/15`.
+The independent zero-primary-import implementation reconstructed all 800
+in-scope entries, 4,088,126 backward Bellman states, and 4,017,433
+transition-row states. Normal and optimized outputs were byte-identical, and
+the complete local suite passed 429/429.
+
+- Protocol commit: `9c75e4b3f822906bb08d559d38e17b8aba6fadbe`.
+- Full result SHA-256:
+  `cf53bd6d90526c921217158189a085ac4945481b2865947ffe8f6b47f2412936`.
+- Primary summary SHA-256:
+  `920757fa60cd8efbad7f0078798a92eeee6b7cf8d7bccba3623d8a22af87f92d`.
+- Independent audit SHA-256:
+  `601cda0659b0844de08aba60826130f9787e74c0affefe47b8564894dafe1a48`.
+
+The theorem remains bounded to the fixed-`q` height-two quotient. It does
+not claim an eighth chamber, practical large-arity materiality, noisy-support
 robustness, higher-height transfer, or standalone novelty for the classical
 occupancy identity.
