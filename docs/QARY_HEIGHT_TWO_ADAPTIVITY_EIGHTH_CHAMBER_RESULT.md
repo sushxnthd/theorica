@@ -71,10 +71,16 @@ hosted workflows remain the authoritative complete-suite gate.
 
 - Full result SHA-256:
   `e60e6b89f83bb7b31b1d76ea22c9b3208db850eac64384bb1297c9add54af941`.
+- Deterministic gzip archive SHA-256:
+  `7011df5c9a1043fb21e0ffef766e9cf474db5a5be02891d9280bad1914147206`.
 - Primary summary SHA-256:
   `8bfb6b370bcea29da93d1f79acdf571ef50ac0d4a1f0f6085b54825a53a07741`.
 - Independent audit SHA-256:
   `eab529a64d2400acf9deb08c05d54fcadf6e3d2105f7ce857697c374ab2fc5bd`.
+
+The durable repository stores the 1.58 MB raw result as deterministic gzip to
+avoid transport-layer truncation. `gzip -dc` reproduces the exact committed
+uncompressed SHA above.
 
 ## Executable consequence
 

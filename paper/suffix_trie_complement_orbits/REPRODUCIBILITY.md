@@ -280,6 +280,8 @@ tests and the complete 420-test suite passed.
 python scripts/verify_qary_height_two_adaptivity_eighth_chamber.py \
   --output results/qary_height_two_adaptivity_eighth_chamber/results.json \
   --summary-output results/qary_height_two_adaptivity_eighth_chamber/summary.json
+gzip -n -9 -c results/qary_height_two_adaptivity_eighth_chamber/results.json \
+  > results/qary_height_two_adaptivity_eighth_chamber/results.json.gz
 python scripts/audit_qary_height_two_adaptivity_eighth_chamber.py \
   results/qary_height_two_adaptivity_eighth_chamber/results.json \
   --output results/qary_height_two_adaptivity_eighth_chamber/audit.json
