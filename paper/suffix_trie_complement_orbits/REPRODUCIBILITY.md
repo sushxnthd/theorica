@@ -273,3 +273,25 @@ both its full result and durable summary byte-for-byte.  The audit imports no
 primary code and independently reconstructs finite Bellman values, fixed
 budgets, hinge masses, state signatures, and transition rows.  Seven focused
 tests and the complete 420-test suite passed.
+
+## Exact eighth adaptivity chamber
+
+```bash
+python scripts/verify_qary_height_two_adaptivity_eighth_chamber.py \
+  --output results/qary_height_two_adaptivity_eighth_chamber/results.json \
+  --summary-output results/qary_height_two_adaptivity_eighth_chamber/summary.json
+python scripts/audit_qary_height_two_adaptivity_eighth_chamber.py \
+  results/qary_height_two_adaptivity_eighth_chamber/results.json \
+  --output results/qary_height_two_adaptivity_eighth_chamber/audit.json
+python -O scripts/audit_qary_height_two_adaptivity_eighth_chamber.py \
+  results/qary_height_two_adaptivity_eighth_chamber/results.json \
+  --output /tmp/qary-height-two-eighth-audit-optimized.json
+cmp results/qary_height_two_adaptivity_eighth_chamber/audit.json \
+  /tmp/qary-height-two-eighth-audit-optimized.json
+pytest -q tests/test_qary_height_two_adaptivity_eighth_chamber.py
+```
+
+The primary implementation propagates exact stopped state mass and enumerates
+every fixed budget. The audit imports no primary code and reconstructs both
+transition rows and optimal stopping values by backward Bellman recursion.
+The `m=9` fixed-budget collision is a required excluded-scope control.

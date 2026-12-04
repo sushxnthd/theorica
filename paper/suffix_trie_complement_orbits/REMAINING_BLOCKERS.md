@@ -95,3 +95,9 @@ submitted.
   the sharp `(m-2,m-4)` upper boundary, the preserved `m=8` fixed-budget
   collision, and the refusal to extrapolate above `4/(2m-2)`.  Occupancy
   masses and finite optimal stopping are explicitly treated as classical.
+- External review of the exact eighth-chamber law, especially the
+  `m(m-1)(m-2)(m-3)^2(m-4)/(24D_m)` mass at `(m-2,m-4)`, the sharp
+  `(m-3,m-4)` upper boundary, the new `m=9` fixed-budget collision inside
+  the state-defined interval, and the refusal to extrapolate above
+  `4/(2m-3)`. Occupancy masses and finite optimal stopping are explicitly
+  treated as classical.

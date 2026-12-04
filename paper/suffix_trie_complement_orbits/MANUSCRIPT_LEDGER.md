@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v2.3 draft, 2026-12-04 UTC.
+Version: v2.4 draft, 2026-12-04 UTC.
 
 ## Central bounded claim
 
@@ -445,3 +445,29 @@ The theorem remains bounded to the fixed-`q` height-two quotient. It does
 not claim an eighth chamber, practical large-arity materiality, noisy-support
 robustness, higher-height transfer, or standalone novelty for the classical
 occupancy identity.
+
+## 2026-12-04 — Draft v2.4: exact eighth adaptivity chamber
+
+For every `m>=10`, the eighth chamber is
+`4/(2m-2)<=eta<=4/(2m-3)`. Its new coefficient is
+
+`m(m-1)(m-2)(m-3)^2(m-4)/(24 binom(2m-2,m-1))`.
+
+All 795 exact grid settings and five sealed unseen cases passed. The frozen
+`m=9` control proved the new scope boundary:
+`1/4<9/34<4/15`, with fixed budgets 8 and 9 tied at `9/34`. The independent
+zero-primary-import audit reconstructed all 800 entries, 4,159,687 backward
+Bellman states, and 4,088,198 transition-row states. Normal and optimized
+outputs were byte-identical.
+
+- Protocol commit: `535833888dd683f996beab36eace4438a08197e1`.
+- Full result SHA-256:
+  `e60e6b89f83bb7b31b1d76ea22c9b3208db850eac64384bb1297c9add54af941`.
+- Primary summary SHA-256:
+  `8bfb6b370bcea29da93d1f79acdf571ef50ac0d4a1f0f6085b54825a53a07741`.
+- Independent audit SHA-256:
+  `eab529a64d2400acf9deb08c05d54fcadf6e3d2105f7ce857697c374ab2fc5bd`.
+
+The theorem remains bounded to the fixed-`q` height-two quotient. It does not
+claim a ninth chamber, practical materiality, noisy-support robustness,
+higher-height transfer, or standalone novelty for the occupancy identity.
