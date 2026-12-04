@@ -43,7 +43,7 @@
   the strict-dominance witness argument, the preserved `q=4` degeneracy,
   and the distinction between theorem-strict and practically material
   adaptive gains.
-- Exact-head hosted CI for the latest fourth-chamber result.  Local exact
+- Exact-head hosted CI for the latest corrected fifth-chamber result.  Local exact
   primary and zero-import audit runs pass in normal and optimized Python; no
   exact-head hosted pass is claimed until all visible workflows complete.
 - PDF compilation in a complete TeX environment.  The current runner exposes
@@ -78,3 +78,10 @@ submitted.
   `3/(2m-2)` precedes both the next same-level threshold and the fixed
   marginal for all `m>=7`, and the refusal to extrapolate to a fifth
   chamber.  Hypergeometric state masses are explicitly treated as classical.
+
+- External review of the corrected exact fifth-chamber law, especially the
+  preserved failure of the first frozen protocol at `m=8`, the endpoint
+  exception `4/(2m-1)=m/(2(2m-1))` only at that arity, the
+  `m(m-1)(m-2)(m-3)/(3D_m)` earlier-state mass, and the refusal to
+  extrapolate above `3/(2m-3)`.  Hypergeometric state masses are explicitly
+  treated as classical.

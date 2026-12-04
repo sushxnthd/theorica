@@ -201,3 +201,31 @@ reproduced byte-for-byte; the summary binds the full grid by SHA-256.
 The audit imports no primary code and reconstructs finite Bellman values and
 transition rows independently.  Normal and optimized audit artifacts were
 byte-identical; six targeted tests and the complete 413-test suite passed.
+
+## Corrected exact fifth adaptivity chamber
+
+The first frozen protocol is retained as a falsification: at `m=8`, its
+claimed strict order fails because `4/(2m-1)=m/(2(2m-1))=4/15`.  The
+corrected protocol changes only that endpoint statement and is reproduced by:
+
+```bash
+python scripts/verify_qary_height_two_adaptivity_fifth_chamber.py \
+  --output results/qary_height_two_adaptivity_fifth_chamber/results.json \
+  --summary-output results/qary_height_two_adaptivity_fifth_chamber/summary.json
+python scripts/audit_qary_height_two_adaptivity_fifth_chamber.py \
+  results/qary_height_two_adaptivity_fifth_chamber/results.json \
+  --output results/qary_height_two_adaptivity_fifth_chamber/audit.json
+python -O scripts/audit_qary_height_two_adaptivity_fifth_chamber.py \
+  results/qary_height_two_adaptivity_fifth_chamber/results.json \
+  --output /tmp/qary-height-two-fifth-audit-optimized.json
+cmp results/qary_height_two_adaptivity_fifth_chamber/audit.json \
+  /tmp/qary-height-two-fifth-audit-optimized.json
+pytest -q tests/test_qary_height_two_adaptivity_fifth_chamber.py
+```
+
+The primary implementation uses exact rational forward propagation and
+enumerates every fixed budget.  A second complete execution must reproduce
+both its full result and durable summary byte-for-byte.  The audit imports no
+primary code and independently reconstructs finite Bellman values, fixed
+budgets, hinge masses, state signatures, and transition rows.  Seven focused
+tests and the complete 420-test suite passed.

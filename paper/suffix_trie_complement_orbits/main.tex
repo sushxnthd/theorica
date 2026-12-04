@@ -990,6 +990,36 @@ entries, 4,013,245 Bellman states, and 3,942,524 action comparisons; normal
 and optimized Python produced byte-identical output.  No formula is claimed
 above $V_m$.
 
+The same state-threshold mechanism yields a fifth chamber, but only after a
+prospectively frozen endpoint claim was falsified and corrected.  The first
+protocol required a strict ordering against both later ceilings for every
+$m\geq8$; at $m=8$ those ceilings instead coincide exactly:
+$4/(2m-1)=m/(2(2m-1))=4/15$.  This counterexample is retained.  Define
+\[
+ W_m=\frac{3}{2m-3},\qquad A_m=\frac{4}{2m-1}.
+\]
+For $m\geq8$, the corrected endpoint law is
+$U_m<V_m<W_m<A_m\leq F_m$, with equality $A_m=F_m$ if and only if
+$m=8$.  Throughout $V_m\leq\eta\leq W_m$, budget $m$ is the unique best
+fixed budget and
+\[
+\begin{split}
+ G_m(\eta)={}&\frac{m}{D_m}(\eta-L_m)
+ +\frac{m(m-1)(m-2)}{2D_m}(\eta-T_m)
+ +\frac{m(m-1)}{D_m}(\eta-C_m)\\
+ &+\frac{m(m-1)(m-2)^2(m-3)}{12D_m}(\eta-U_m)
+ +\frac{m(m-1)(m-2)(m-3)}{3D_m}(\eta-V_m).
+\end{split}
+\]
+The fifth coefficient is exactly $\Pr(R_{m-2}=m-3)$.  State
+$(m-2,m-3)$ ties at $V_m$ and is the sole new negative state immediately
+above it; state $(m-3,m-3)$ ties at $W_m$, giving the sharp upper boundary.
+The corrected sweep passed 800 exact grid settings and six sealed cases, and
+the complete primary artifact reproduced byte-for-byte.  A zero-primary-import
+audit reconstructed all 806 entries, 4,088,396 Bellman states, and 4,016,849
+action comparisons; normal and optimized Python produced byte-identical
+output.  No formula is claimed above $W_m$.
+
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on
 real decision problems, robustness to noisy or missing queries, or novelty of
@@ -1050,6 +1080,9 @@ pytest -q tests/test_qary_height_two_adaptivity_third_chamber.py
 python scripts/verify_qary_height_two_adaptivity_fourth_chamber.py --output /tmp/fourth-full.json --summary-output results/qary_height_two_adaptivity_fourth_chamber/summary.json
 python scripts/audit_qary_height_two_adaptivity_fourth_chamber.py /tmp/fourth-full.json --output results/qary_height_two_adaptivity_fourth_chamber/audit.json
 pytest -q tests/test_qary_height_two_adaptivity_fourth_chamber.py
+python scripts/verify_qary_height_two_adaptivity_fifth_chamber.py --output results/qary_height_two_adaptivity_fifth_chamber/results.json --summary-output results/qary_height_two_adaptivity_fifth_chamber/summary.json
+python scripts/audit_qary_height_two_adaptivity_fifth_chamber.py results/qary_height_two_adaptivity_fifth_chamber/results.json --output results/qary_height_two_adaptivity_fifth_chamber/audit.json
+pytest -q tests/test_qary_height_two_adaptivity_fifth_chamber.py
 \end{verbatim}
 The result and audit JSON files contain deterministic SHA-256 commitments.
 

@@ -354,3 +354,38 @@ The theorem remains bounded to the fixed-`q` height-two quotient.  It does
 not claim a fifth chamber, practical large-arity materiality, noisy-support
 robustness, higher-height transfer, or standalone novelty for classical
 hypergeometric masses.
+
+## 2026-12-03 — Draft v2.1: corrected exact fifth adaptivity chamber
+
+The first frozen fifth-chamber protocol was falsified before enumeration at
+its first allowed arity: for `m=8`, the claimed strict endpoint relation
+fails because `4/(2m-1)=m/(2(2m-1))=4/15`.  The counterexample was retained
+in commit `0c598c64a6d578d50fde79ce1376c46755908250`.  A corrected protocol,
+changing only that endpoint claim to equality exactly at `m=8`, was frozen in
+commit `fefd29756a15eb6f4863c01a6d36059f60830943`.
+
+Under the corrected protocol, all 800 exact chamber settings for
+`8<=m<=167` and all six sealed cases passed.  The new coefficient is the
+exact support-`m-3` mass two draws before the horizon,
+
+`m(m-1)(m-2)(m-3)/(3 binom(2m-2,m-1))`.
+
+The independent implementation reconstructed 4,088,396 Bellman states and
+4,016,849 action comparisons.  A complete rerun reproduced the primary
+artifact byte-for-byte, normal and optimized Python produced byte-identical
+audit output, and the full local suite passed 420/420.
+
+- Original protocol commit: `1e16e41148d22d99a30b14778fd735ee76f94bb2`.
+- Preserved falsification commit: `0c598c64a6d578d50fde79ce1376c46755908250`.
+- Corrected protocol commit: `fefd29756a15eb6f4863c01a6d36059f60830943`.
+- Full result SHA-256:
+  `09f963250d1dbbb65f4937610b143f994fb7321b59ed4feb43be308832c16a2a`.
+- Primary summary SHA-256:
+  `876cc34b6a4fbab5e12a2037ca0da75122749b7f015fe0b888d9219531ae6056`.
+- Independent audit SHA-256:
+  `d3dfe2ebea23185047a6a3f094cfdb2b0867e2aba328e6c4ac89836ba51a131b`.
+
+The theorem remains bounded to the fixed-`q` height-two quotient.  It does
+not claim a sixth chamber, practical large-arity materiality, noisy-support
+robustness, higher-height transfer, or standalone novelty for classical
+hypergeometric masses.
