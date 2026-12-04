@@ -1,0 +1,83 @@
+{
+  "direct_policy_checks": 283,
+  "exact_tie_checks": 209,
+  "falsifications": [],
+  "largest_regression_q": 40,
+  "method": "coordinate-by-coordinate weak-composition support DP",
+  "production_imports": 0,
+  "row_checks": 228,
+  "schema_version": 1,
+  "sealed_cases": [
+    {
+      "optimal_central_masses": [
+        0
+      ],
+      "optimal_noncentral_budgets": [
+        41
+      ],
+      "optimal_utility": [
+        3403,
+        324
+      ],
+      "price": [
+        1,
+        4
+      ],
+      "q": 82
+    },
+    {
+      "optimal_central_masses": [
+        43
+      ],
+      "optimal_noncentral_budgets": [
+        0
+      ],
+      "optimal_utility": [
+        0,
+        1
+      ],
+      "price": [
+        3,
+        2
+      ],
+      "q": 86
+    },
+    {
+      "optimal_central_masses": [
+        19
+      ],
+      "optimal_noncentral_budgets": [
+        26
+      ],
+      "optimal_utility": [
+        221,
+        35
+      ],
+      "price": [
+        2,
+        5
+      ],
+      "q": 90
+    },
+    {
+      "optimal_central_masses": [
+        34,
+        33
+      ],
+      "optimal_noncentral_budgets": [
+        13,
+        14
+      ],
+      "optimal_utility": [
+        4277,
+        1770
+      ],
+      "price": [
+        1081,
+        1770
+      ],
+      "q": 94
+    }
+  ],
+  "status": "passed"
+}

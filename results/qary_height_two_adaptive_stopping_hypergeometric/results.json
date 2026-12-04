@@ -1,0 +1,113 @@
+{
+  "falsifications": [],
+  "protocol_commit": "f33a3f8ea52fa0ebffc1b88c3747cf1b516a86b7",
+  "regression": {
+    "cases": 580,
+    "moment_checks": 1160,
+    "row_terms": 113954,
+    "sharp_horizon_checks": 462,
+    "survival_checks": 13077,
+    "value_checks": 580
+  },
+  "schema_version": 1,
+  "sealed_cases": [
+    {
+      "case": "A",
+      "expected_draws": [
+        125566134219042891633324734146748379834142685462419773760905351809401,
+        3004468788303259022333365123675143664999857987078950345609214801000
+      ],
+      "expected_terminal_support": [
+        4497455214363050286418918980980025952566128762806230176523180153767,
+        184296157078657210919989706392561613243333804900710636443246601200
+      ],
+      "horizon": 111,
+      "optimal_value": [
+        4503834585351442946160368621327823581509150913713080785337680043920573,
+        430068246554266505768290264846070564618551100436158320900061890086000
+      ],
+      "price": [
+        1,
+        3
+      ],
+      "q": 114,
+      "row_terms": 1569
+    },
+    {
+      "case": "B",
+      "expected_draws": [
+        11773611403217262312791234401331,
+        673992060465294194173596369180
+      ],
+      "expected_terminal_support": [
+        27151749173342838927729847756841,
+        1986502915055603940722178772320
+      ],
+      "horizon": 38,
+      "optimal_value": [
+        601449455727069629585408157476287,
+        188717776930282374368606983370400
+      ],
+      "price": [
+        3,
+        5
+      ],
+      "q": 118,
+      "row_terms": 276
+    },
+    {
+      "case": "C",
+      "expected_draws": [
+        0,
+        1
+      ],
+      "expected_terminal_support": [
+        0,
+        1
+      ],
+      "horizon": 0,
+      "optimal_value": [
+        0,
+        1
+      ],
+      "price": [
+        6,
+        5
+      ],
+      "q": 122,
+      "row_terms": 0
+    },
+    {
+      "boundary_probability": [
+        31,
+        40
+      ],
+      "boundary_state": [
+        17,
+        1
+      ],
+      "case": "D",
+      "expected_draws": [
+        9913355674185,
+        1117113634208
+      ],
+      "expected_terminal_support": [
+        116551933518412,
+        14771628016717
+      ],
+      "horizon": 17,
+      "optimal_value": [
+        279597944388700573,
+        276052184376407296
+      ],
+      "price": [
+        31,
+        40
+      ],
+      "q": 126,
+      "row_terms": 68
+    }
+  ],
+  "status": "passed",
+  "theorem": "hypergeometric collapse of adaptive support stopping"
+}

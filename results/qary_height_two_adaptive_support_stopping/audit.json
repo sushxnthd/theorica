@@ -1,0 +1,133 @@
+{
+  "exact_tie_states": 3207,
+  "falsifications": [],
+  "method": "zero-production-import backward rational Bellman recursion",
+  "production_imports": 0,
+  "schema_version": 1,
+  "sealed_cases": [
+    {
+      "case": "A",
+      "price": [
+        1,
+        4
+      ],
+      "q": 98,
+      "states": [
+        {
+          "actions": [
+            "continue"
+          ],
+          "state": [
+            0,
+            0
+          ],
+          "value": [
+            22152430856115096164329744809285831649770735607672415224356538553914214989536491,
+            1763135513167550605898916762699684937508609824267871873851283405813421258372000
+          ]
+        },
+        {
+          "actions": [
+            "stop"
+          ],
+          "state": [
+            40,
+            30
+          ],
+          "value": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "case": "B",
+      "price": [
+        3,
+        2
+      ],
+      "q": 102,
+      "states": [
+        {
+          "actions": [
+            "stop"
+          ],
+          "state": [
+            0,
+            0
+          ],
+          "value": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "case": "C",
+      "price": [
+        2,
+        5
+      ],
+      "q": 106,
+      "states": [
+        {
+          "actions": [
+            "continue"
+          ],
+          "state": [
+            20,
+            10
+          ],
+          "value": [
+            2166558892672781141791319717,
+            1504114766288586557779298625
+          ]
+        },
+        {
+          "actions": [
+            "stop"
+          ],
+          "state": [
+            40,
+            20
+          ],
+          "value": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "case": "D",
+      "price": [
+        12,
+        17
+      ],
+      "q": 110,
+      "states": [
+        {
+          "actions": [
+            "continue",
+            "stop"
+          ],
+          "state": [
+            13,
+            7
+          ],
+          "value": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "state_checks": 1001339,
+  "status": "passed",
+  "strict_adaptive_gain_cases": 478,
+  "value_checks": 660,
+  "zero_price_boundary_checks": 111687
+}

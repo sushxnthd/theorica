@@ -1,0 +1,95 @@
+{
+  "direct_sequence_checks": 20,
+  "falsifications": [],
+  "finite_mean_boundary": "E[tau_r]=1+m(m-1)/(m-r)-m for r<m; E[tau_m]=infinity",
+  "first_passage_checks": 22960,
+  "full_support_boundary": "1/C(2m-1,m)",
+  "full_support_checks": 40,
+  "largest_regression_q": 80,
+  "mean_boundary_checks": 819,
+  "planner_checks": 3280,
+  "preserved_negative": "all four prospectively sealed targets are infeasible inside n<=m",
+  "protocol_commit": "d31b9b0e8d9491d2339ed651c20ccedea12cd33d",
+  "row_checks": 860,
+  "schema_version": 1,
+  "sealed_cases": [
+    {
+      "best_success": [
+        1,
+        232714176627630544
+      ],
+      "confidence": [
+        1,
+        2
+      ],
+      "feasible": false,
+      "full_support_success": [
+        1,
+        232714176627630544
+      ],
+      "largest_central_mass": null,
+      "least_n": null,
+      "q": 62,
+      "target_support": 31
+    },
+    {
+      "best_success": [
+        335554832057,
+        974281839948214
+      ],
+      "confidence": [
+        9,
+        10
+      ],
+      "feasible": false,
+      "full_support_success": [
+        1,
+        3609714217008132870
+      ],
+      "largest_central_mass": null,
+      "least_n": null,
+      "q": 66,
+      "target_support": 24
+    },
+    {
+      "best_success": [
+        15466424903,
+        9348856484721903786
+      ],
+      "confidence": [
+        1,
+        2
+      ],
+      "feasible": false,
+      "full_support_success": [
+        1,
+        56093138908331422716
+      ],
+      "largest_central_mass": null,
+      "least_n": null,
+      "q": 70,
+      "target_support": 30
+    },
+    {
+      "best_success": [
+        6485348209971775,
+        436532641083906552458
+      ],
+      "confidence": [
+        19,
+        20
+      ],
+      "feasible": false,
+      "full_support_success": [
+        1,
+        873065282167813104916
+      ],
+      "largest_central_mass": null,
+      "least_n": null,
+      "q": 74,
+      "target_support": 28
+    }
+  ],
+  "status": "passed",
+  "theorem": "exact support first-passage law and algebraic horizon boundary"
+}

@@ -1,0 +1,43 @@
+{
+  "cases": [
+    {
+      "all_even_cycle_automorphisms": 24305,
+      "complement_fixed_orbits": 23,
+      "cycle_distribution_sha256": "a3f255c1157965f31d418247e91d23a1ef5ef516d08daac2c5cb22bcfa17dfb4",
+      "distinct_cycle_types": 36,
+      "group_order": 32768,
+      "height": 4,
+      "leaf_count": 16,
+      "odd_cycle_rejections": 8463,
+      "q": 2,
+      "twisted_weight": 753664
+    },
+    {
+      "all_even_cycle_automorphisms": 1664474849,
+      "complement_fixed_orbits": 380,
+      "cycle_distribution_sha256": "1e0bb093cb7880a5bcca8cd81c682928e09331c21085e065f835483aec5749da",
+      "distinct_cycle_types": 202,
+      "group_order": 2147483648,
+      "height": 5,
+      "leaf_count": 32,
+      "odd_cycle_rejections": 483008799,
+      "q": 2,
+      "twisted_weight": 816043786240
+    },
+    {
+      "all_even_cycle_automorphisms": 3645729,
+      "complement_fixed_orbits": 6,
+      "cycle_distribution_sha256": "321e7f495e56ca9f1118d0d4b4bffe0eb6b7a83e0e7111070c0f5c01305c061e",
+      "distinct_cycle_types": 109,
+      "group_order": 7962624,
+      "height": 2,
+      "leaf_count": 16,
+      "odd_cycle_rejections": 4316895,
+      "q": 4,
+      "twisted_weight": 47775744
+    }
+  ],
+  "method": "exact wreath-product leaf-cycle distribution",
+  "overall_passed": true,
+  "schema": "theorica.recursive-cycle-index-complement/1"
+}
