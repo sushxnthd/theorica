@@ -85,3 +85,8 @@ submitted.
   `m(m-1)(m-2)(m-3)/(3D_m)` earlier-state mass, and the refusal to
   extrapolate above `3/(2m-3)`.  Hypergeometric state masses are explicitly
   treated as classical.
+- External review of the exact sixth-chamber law, especially the
+  `m(m-1)(2m-3)/(3D_m)` all-distinct mass three draws before the horizon,
+  the sharp `(m-1,m-4)` upper boundary, the preserved `m=8` fixed-budget
+  collision, and the refusal to extrapolate above `4/(2m-1)`.  Occupancy
+  masses and finite optimal stopping are explicitly treated as classical.

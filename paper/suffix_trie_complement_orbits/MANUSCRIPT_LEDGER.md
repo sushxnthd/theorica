@@ -389,3 +389,31 @@ The theorem remains bounded to the fixed-`q` height-two quotient.  It does
 not claim a sixth chamber, practical large-arity materiality, noisy-support
 robustness, higher-height transfer, or standalone novelty for classical
 hypergeometric masses.
+
+## 2026-12-04 — Draft v2.2: exact sixth adaptivity chamber
+
+For every `m>=9`, the sixth chamber is
+`3/(2m-3)<=eta<=4/(2m-1)`.  Its new coefficient is the exact all-distinct
+mass three draws before the horizon,
+
+`m(m-1)(2m-3)/(3 binom(2m-2,m-1))`.
+
+All 795 exact grid settings and five in-scope sealed cases passed.  The frozen
+`m=8` sentinel preserved the sharp scope failure: at `eta=4/15`, fixed budgets
+7 and 8 tie.  The independent zero-primary-import implementation reconstructed
+all 800 in-scope entries, 4,088,126 backward Bellman states, and 4,017,433
+transition-row states.  Normal and optimized outputs were byte-identical, and
+the complete local suite passed 424/424.
+
+- Protocol commit: `35249084a48812d9a98e5bb95168d6978d033785`.
+- Full result SHA-256:
+  `da72f37ebe0ef2f4da9a3971450291ea91ea0ed54ee4180203b13f8f9672d528`.
+- Primary summary SHA-256:
+  `7b8c5fab41a062b6484a99746a6f42a787e172d656b7a725b9a9d6657c6300ba`.
+- Independent audit SHA-256:
+  `e94a008d0462420037bcfa5ddd0c324fb4132dd1fe0a1bac8250aee38adb6712`.
+
+The theorem remains bounded to the fixed-`q` height-two quotient.  It does
+not claim a seventh chamber, practical large-arity materiality, noisy-support
+robustness, higher-height transfer, or standalone novelty for the classical
+occupancy identity.
