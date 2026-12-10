@@ -297,3 +297,27 @@ The primary implementation propagates exact stopped state mass and enumerates
 every fixed budget. The audit imports no primary code and reconstructs both
 transition rows and optimal stopping values by backward Bellman recursion.
 The `m=9` fixed-budget collision is a required excluded-scope control.
+
+## Exact ninth adaptivity chamber
+
+```bash
+python scripts/verify_qary_height_two_adaptivity_ninth_chamber.py \\
+  --output results/qary_height_two_adaptivity_ninth_chamber/results.json \\
+  --summary-output results/qary_height_two_adaptivity_ninth_chamber/summary.json
+gzip -n -9 -c results/qary_height_two_adaptivity_ninth_chamber/results.json \\
+  > results/qary_height_two_adaptivity_ninth_chamber/results.json.gz
+python scripts/audit_qary_height_two_adaptivity_ninth_chamber.py \\
+  results/qary_height_two_adaptivity_ninth_chamber/results.json \\
+  --output results/qary_height_two_adaptivity_ninth_chamber/audit.json
+python -O scripts/audit_qary_height_two_adaptivity_ninth_chamber.py \\
+  results/qary_height_two_adaptivity_ninth_chamber/results.json \\
+  --output /tmp/qary-height-two-ninth-audit-optimized.json
+cmp results/qary_height_two_adaptivity_ninth_chamber/audit.json \\
+  /tmp/qary-height-two-ninth-audit-optimized.json
+pytest -q tests/test_qary_height_two_adaptivity_ninth_chamber.py
+```
+
+The primary implementation propagates exact stopped state mass and enumerates
+every fixed budget. The audit imports no primary code and independently
+reconstructs recursive transition rows, Bellman values, state signatures,
+and the sharp `m=9` comparator-change control.

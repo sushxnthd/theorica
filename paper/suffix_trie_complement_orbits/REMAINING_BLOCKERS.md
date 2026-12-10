@@ -101,3 +101,9 @@ submitted.
   the state-defined interval, and the refusal to extrapolate above
   `4/(2m-3)`. Occupancy masses and finite optimal stopping are explicitly
   treated as classical.
+- External review of the exact ninth-chamber law, especially the preserved
+  pre-outcome correction of the `5/(2m-1)` versus fixed-ceiling order, the
+  `m(m-1)(m-3)(m-4)(2m-3)/(12D_m)` mass at `(m-3,m-4)`, the sharp
+  `(m-4,m-4)` upper boundary, the `m=9` unique-budget comparator change,
+  and the refusal to extrapolate above `4/(2m-4)`. Occupancy masses and
+  finite optimal stopping are explicitly treated as classical.

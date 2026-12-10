@@ -471,3 +471,37 @@ outputs were byte-identical.
 The theorem remains bounded to the fixed-`q` height-two quotient. It does not
 claim a ninth chamber, practical materiality, noisy-support robustness,
 higher-height transfer, or standalone novelty for the occupancy identity.
+
+## 2026-12-10 — Draft v2.5: exact ninth adaptivity chamber
+
+For every `m>=10`, the ninth chamber is
+`4/(2m-3)<=eta<=4/(2m-4)`. Its new coefficient is
+
+`m(m-1)(m-3)(m-4)(2m-3)/(12 binom(2m-2,m-1))`.
+
+All 755 exact grid settings and five sealed cases passed. The frozen `m=9`
+control proved the sharp comparator boundary: `9/34<4/15`, with budget 8
+uniquely optimal at the new lower endpoint. The zero-primary-import audit
+reconstructed all 760 entries, 3,606,373 backward Bellman states, and
+3,541,476 transition-row states. Normal and optimized outputs were
+byte-identical.
+
+Before any grid or sealed case was opened, the first durable protocol's order
+of `5/(2m-1)` and the fixed ceiling was found to be reversed and corrected.
+The correction did not change the chamber or theorem prediction and is
+preserved in Git history.
+
+- Original protocol commit: `786952326626fb15639e069b21c84b7a374f150e`.
+- Corrected protocol commit: `a7998fec2a1201d045f0178672352ded4739fa1c`.
+- Full result SHA-256:
+  `0f1d3e65240cc13843716d7a02a688f6a58ecb128b506543424cb807090b9250`.
+- Deterministic gzip SHA-256:
+  `59117cc77a0019d47f642c89db7158f0d4ad79601de943e5a782e93d0df3e8be`.
+- Primary summary SHA-256:
+  `a3768ed83a5793070dfcc457863d7ded50dcaf0fe06524614d8c1db99fb389fe`.
+- Independent audit SHA-256:
+  `f29e9d07c63ba10a228181f04e0f1f1927c5adc97114d9041fac16be89c72b45`.
+
+The theorem remains bounded to the fixed-`q` height-two quotient. It does not
+claim a tenth chamber, practical materiality, noisy-support robustness,
+higher-height transfer, or standalone novelty for the occupancy identity.
