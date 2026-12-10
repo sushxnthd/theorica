@@ -14,14 +14,27 @@ For `q=2m`, `m>=10`, define
 
 ```text
 Q_m = 4/(2m-3),       R_m = 4/(2m-4),
-F_m = m/(2(2m-1)),    D_m = binom(2m-2,m-1).
+S_m = 5/(2m-1),       F_m = m/(2(2m-1)),
+D_m = binom(2m-2,m-1).
 ```
 
 The frozen endpoint prediction is
 
 ```text
-4/(2m-2) < Q_m < R_m < F_m < 5/(2m-1).
+4/(2m-2) < Q_m < R_m < S_m <= F_m.
 ```
+
+The last inequality is an equality only at `m=10` and is strict for `m>10`.
+
+### Pre-outcome protocol correction
+
+The first durable protocol commit `786952326626fb15639e069b21c84b7a374f150e`
+incorrectly reversed `S_m` and `F_m`. The error was found by symbolic endpoint
+comparison before any exhaustive-grid or sealed-case execution. It does not
+change the frozen chamber `Q_m<=eta<=R_m`, hinge coefficient, state signatures,
+or fixed-budget prediction because `R_m<F_m` still holds for every `m>=10`.
+The original prediction remains preserved in Git history rather than being
+silently rewritten after outcomes.
 
 Throughout `Q_m<=eta<=R_m`, the unique best fixed budget is predicted to
 remain `m`, and the adaptive advantage is predicted to equal the proved
