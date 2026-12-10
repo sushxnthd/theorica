@@ -1,0 +1,15 @@
+{
+  "arities_reconstructed": 132,
+  "bellman_states": 4153866,
+  "entries_reconstructed": 4903,
+  "grid_entries": 4897,
+  "grid_sha256": "ea399d9691552ede3be1656e0c4c7cc38af22f950ee9abd546a456843f8b68d3",
+  "out_of_scope_refusals": 1,
+  "pathwise_monotonicity_checks": 804204,
+  "primary_imported": false,
+  "prior_chamber_checks": 279,
+  "schema": "theorica.qary-height-two-global-adaptivity-hinge-sum-audit/1",
+  "sealed_cases": 6,
+  "status": "passed",
+  "transition_states": 419902
+}

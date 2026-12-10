@@ -505,3 +505,33 @@ preserved in Git history.
 The theorem remains bounded to the fixed-`q` height-two quotient. It does not
 claim a tenth chamber, practical materiality, noisy-support robustness,
 higher-height transfer, or standalone novelty for the occupancy identity.
+
+## 2026-12-10 — Draft v2.6: global adaptivity hinge-sum theorem
+
+The chamber-by-chamber sequence is replaced by one exact theorem over the
+complete regime `0<=eta<=m/[2(2m-1)]`. The adaptive advantage over the best
+fixed policy is the occupancy-weighted sum of all negative fixed-path
+marginals, and the optimal policy is the executable threshold rule “continue
+iff current discovery probability exceeds price.” The fixed marginal law
+proves the upper comparator boundary exactly.
+
+The frozen run passed 4,897 grid settings, six sealed cases through `m=197`,
+279 explicit recoveries of the preceding nine chamber laws, and the sharp
+above-boundary refusal. The independent audit imported no primary code and
+reconstructed all 4,903 entries, 4,153,866 Bellman states, 419,902 transition
+states, and 804,204 pathwise monotonicity checks. Normal and optimized outputs
+were byte-identical; all 445 repository tests passed.
+
+- Protocol commit: `be98e1bfa3e8403640314d2ce3c4686104a04fc8`.
+- Full result SHA-256:
+  `90489ea02b5efd5b38b406a4a1e0938de0b60d938f89e8277ebc1da6d7f1179e`.
+- Deterministic gzip SHA-256:
+  `3b89829c3ecb5d2c014acf0dcbc64aa2bb18f7a4ab3fa71dffeb27232a86dd71`.
+- Summary SHA-256:
+  `d93bf8e40331417caf38e71f85b7af6b06dded7db438ebedc3644d6605ed2da3`.
+- Independent audit SHA-256:
+  `c9d9b2159f841766b0eb8e80fe0b1f8dfddb37956e880e70a80e9e934de3b231`.
+
+The result remains bounded to exact height two. External mathematical review,
+prior-art audit, noisy-support robustness, and higher-height transfer remain
+open. No external submission is authorized.

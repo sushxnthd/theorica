@@ -1114,6 +1114,32 @@ outputs were byte-identical.  Before outcomes were opened, the first durable
 protocol's order of $S_m$ and $F_m$ was corrected; the original prediction is
 preserved in history.  No formula is claimed above $R_m$.
 
+The chamber sequence admits a global collapse.  Let
+$\pi_{m,n,r}=\Pr(R_n=r)$,
+$p_{m,n,r}=(m-r)/(m+n)$, and $F_m=m/[2(2m-1)]$.  For every $m\geq2$ and
+$0\leq\eta\leq F_m$, the exact adaptive advantage over the best fixed policy
+is
+\[
+ \sum_{n=0}^{m-1}\sum_r
+ \pi_{m,n,r}\,[\eta-p_{m,n,r}]_+.
+\]
+The optimal state-feedback policy continues exactly while
+$p_{m,n,r}>\eta$.  Both successor probabilities are strictly smaller than
+$p_{m,n,r}$, so the first nonpositive marginal is absorbing and the displayed
+sum is the expected negative suffix removed from a full $m$-query reference
+path.  Moreover
+\[
+ V_n-V_{n-1}=\frac{m(m-1)}{(m+n-1)(m+n-2)}-\eta
+\]
+decreases in $n$.  Thus budget $m$ is uniquely optimal below $F_m$, while
+budgets $m-1,m$ tie at $F_m$; this boundary is sharp.  The theorem subsumes
+all nine chamber laws.  A frozen sweep covered every chamber through $m=40$,
+six prices for every $41\leq m\leq128$, six sealed cases through $m=197$,
+and 279 prior-chamber recovery checks.  All 4,903 settings passed.  A
+zero-primary-import audit reconstructed 4,153,866 Bellman states and 419,902
+transition states; normal and optimized outputs were byte-identical.  Above
+$F_m$ the best fixed comparator changes, so no extrapolation is claimed.
+
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on
 real decision problems, robustness to noisy or missing queries, or novelty of
@@ -1186,6 +1212,9 @@ pytest -q tests/test_qary_height_two_adaptivity_seventh_chamber.py
 python scripts/verify_qary_height_two_adaptivity_eighth_chamber.py --output results/qary_height_two_adaptivity_eighth_chamber/results.json --summary-output results/qary_height_two_adaptivity_eighth_chamber/summary.json
 python scripts/audit_qary_height_two_adaptivity_eighth_chamber.py results/qary_height_two_adaptivity_eighth_chamber/results.json --output results/qary_height_two_adaptivity_eighth_chamber/audit.json
 pytest -q tests/test_qary_height_two_adaptivity_eighth_chamber.py
+python scripts/verify_qary_height_two_global_adaptivity_hinge_sum.py --output results/qary_height_two_global_adaptivity_hinge_sum/results.json --summary-output results/qary_height_two_global_adaptivity_hinge_sum/summary.json
+python scripts/audit_qary_height_two_global_adaptivity_hinge_sum.py results/qary_height_two_global_adaptivity_hinge_sum/results.json --output results/qary_height_two_global_adaptivity_hinge_sum/audit.json
+pytest -q tests/test_qary_height_two_global_adaptivity_hinge_sum.py
 \end{verbatim}
 The result and audit JSON files contain deterministic SHA-256 commitments.
 

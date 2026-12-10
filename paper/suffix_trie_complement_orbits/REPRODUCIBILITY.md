@@ -321,3 +321,29 @@ The primary implementation propagates exact stopped state mass and enumerates
 every fixed budget. The audit imports no primary code and independently
 reconstructs recursive transition rows, Bellman values, state signatures,
 and the sharp `m=9` comparator-change control.
+
+## Global height-two adaptivity hinge sum
+
+```bash
+python scripts/verify_qary_height_two_global_adaptivity_hinge_sum.py \
+  --output results/qary_height_two_global_adaptivity_hinge_sum/results.json \
+  --summary-output results/qary_height_two_global_adaptivity_hinge_sum/summary.json
+gzip -n -9 -c results/qary_height_two_global_adaptivity_hinge_sum/results.json \
+  > results/qary_height_two_global_adaptivity_hinge_sum/results.json.gz
+python scripts/audit_qary_height_two_global_adaptivity_hinge_sum.py \
+  results/qary_height_two_global_adaptivity_hinge_sum/results.json \
+  --output results/qary_height_two_global_adaptivity_hinge_sum/audit.json
+python -O scripts/audit_qary_height_two_global_adaptivity_hinge_sum.py \
+  results/qary_height_two_global_adaptivity_hinge_sum/results.json \
+  --output /tmp/global-hinge-audit-optimized.json
+cmp results/qary_height_two_global_adaptivity_hinge_sum/audit.json \
+  /tmp/global-hinge-audit-optimized.json
+pytest -q tests/test_qary_height_two_global_adaptivity_hinge_sum.py
+pytest -q
+```
+
+The primary implementation uses exact rational stopped-state propagation and
+the closed occupancy support law. The audit imports no primary or chamber
+checker and independently builds recursive transition rows, solves the finite
+Bellman recursion, enumerates every fixed budget, and reproduces signatures
+and the above-boundary refusal.

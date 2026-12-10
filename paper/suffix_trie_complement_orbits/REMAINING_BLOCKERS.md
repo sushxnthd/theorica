@@ -107,3 +107,10 @@ submitted.
   `(m-4,m-4)` upper boundary, the `m=9` unique-budget comparator change,
   and the refusal to extrapolate above `4/(2m-4)`. Occupancy masses and
   finite optimal stopping are explicitly treated as classical.
+- External review and focused prior-art audit of the global hinge-sum theorem,
+  especially the pathwise decreasing-discovery argument, conversion of the
+  removed suffix to an occupancy-weighted positive-part sum, the sharp
+  `F_m=m/[2(2m-1)]` fixed-comparator boundary, and the refusal above it.
+  Occupancy laws and finite optimal stopping are explicitly treated as
+  classical; novelty is claimed only for the assembled bounded theorem if it
+  survives that audit.
