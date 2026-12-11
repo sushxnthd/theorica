@@ -5,6 +5,20 @@ Date: 2026-12-11 UTC
 Status: frozen before enumerating any height-three support cell, running any
 new policy grid, or opening any sealed outcome.
 
+## Pre-outcome feasibility correction
+
+Before any enumeration or policy evaluation, the frozen synthetic matrix
+exposed a boundary case that the theorem statement must not silently treat as
+a sequential process.  If `F=0`, a complement-fixed parent of size `2m` can
+exist only at paired mass `n=m`: for every `n<m`, the required fixed-type
+multiset has positive size but no available type.  Thus the conditional law is
+defined only on nonempty strata, and the sequential policy theorem requires
+`F>=1`.  The `F=0` synthetic cases remain frozen as refusal/feasibility
+controls: the verifier must reject all nonterminal strata and confirm the
+terminal `n=m` stratum.  This correction was recorded before observing any
+height-three or sealed outcome; the original overbroad prediction remains in
+Git history.
+
 ## Decisive question
 
 The current theorem is confined to height two, where the child-type
@@ -20,10 +34,10 @@ with positive multiplicity.
 
 ## Frozen theorem prediction
 
-For every `0<=n<=m`, conditioning a uniformly sampled complement-fixed parent
-class on paired mass `n` makes the `P` common pair multiplicities a uniform
-weak composition of `n`. The fixed-type multiset is independent of those
-multiplicities. Consequently
+For every nonempty paired-mass stratum, conditioning a uniformly sampled
+complement-fixed parent class on paired mass `n` makes the `P` common pair
+multiplicities a uniform weak composition of `n`. The fixed-type multiset is
+independent of those multiplicities. Consequently
 
 ```text
 Pr(R_n=r) = C(P,r) C(n-1,r-1) / C(P+n-1,n),
@@ -32,8 +46,8 @@ Pr(new pair | n,r) = (P-r)/(P+n).
 
 The second formula supplies an exact sufficient state `(n,r)` and both
 successors have strictly smaller discovery probability whenever they exist.
-For unit reward per newly instantiated pair, nonnegative price `eta`, and
-horizon `H=m`, predict:
+For `F>=1`, unit reward per newly instantiated pair, nonnegative price `eta`,
+and horizon `H=m`, predict:
 
 ```text
 optimal adaptive action: continue iff (P-r)/(P+n) > eta;
