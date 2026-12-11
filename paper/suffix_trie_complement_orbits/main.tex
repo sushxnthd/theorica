@@ -1170,6 +1170,41 @@ pathwise inequalities; normal and optimized outputs were byte-identical.
 The first audit run exposed and preserved a noncanonical state-signature
 ordering defect before the corrected audit passed.
 
+This policy law is not intrinsically height two.  Let an arbitrary child-type
+complement involution have (P) non-fixed pairs and (Fgeq1) fixed types.
+In a complement-fixed parent of size (2m), write (x_i) for the common
+multiplicity of pair (i), (n=sum_i x_i), and
+(R_n=|{i:x_i>0}|).  Conditional on (n), the vector (x) is uniform over
+weak compositions of (n) into (P) parts and is independent of the
+fixed-type multiset.  Consequently
+[
+ Pr(R_n=r)=rac{inom{P}{r}inom{n-1}{r-1}}
+                  {inom{P+n-1}{n}},
+ qquad
+ Pr(	ext{new pair}mid n,r)=rac{P-r}{P+n}.
+]
+The discovery probability decreases strictly along both successors until
+support saturates, after which zero is absorbing.  Thus the globally optimal
+adaptive policy continues exactly when ((P-r)/(P+n)>eta).  For (Pgeq2),
+the fixed-budget marginals are (d(P,1)=1) and
+[
+ d(P,j)=rac{P(P-1)}{(P+j-1)(P+j-2)},qquad jgeq2,
+]
+so the best fixed budget and the two-sided hinge decomposition transfer
+unchanged to every complete-tree height after the complement recurrence
+supplies (P,F).
+
+The frozen broad statement was falsified at the exact endpoint
+(P=1,H=2,eta=0): both positive budgets tie, and for general (H) every
+budget (1,ldots,H) ties.  The corrected theorem states this degenerate
+policy separately.  A second feasibility boundary is (F=0), where only the
+terminal stratum (n=m) exists and no sequential policy starts at (n=0).
+The primary verifier scanned all (1{,}088{,}430) parents in the explicit
+(q=4,h=3) catalogue and matched all (1{,}326) fixed parents.  A
+zero-primary-import audit agreed on five complete-tree families, 756 synthetic
+involutions, and 1,810 exact price settings, including sealed
+(P=6{,}400) and (P=439{,}243{,}762{,}050{,}048) cases.
+
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on
 real decision problems, robustness to noisy or missing queries, or novelty of
@@ -1248,6 +1283,9 @@ pytest -q tests/test_qary_height_two_global_adaptivity_hinge_sum.py
 python scripts/verify_qary_height_two_global_best_fixed_hinge_decomposition.py --output results/qary_height_two_global_best_fixed_hinge_decomposition/results.json --summary-output results/qary_height_two_global_best_fixed_hinge_decomposition/summary.json --prior-result results/qary_height_two_global_adaptivity_hinge_sum/results.json.gz
 python scripts/audit_qary_height_two_global_best_fixed_hinge_decomposition.py results/qary_height_two_global_best_fixed_hinge_decomposition/results.json --output results/qary_height_two_global_best_fixed_hinge_decomposition/audit.json
 pytest -q tests/test_qary_height_two_global_best_fixed_hinge_decomposition.py
+python scripts/verify_involution_paired_support_global_policy.py
+python scripts/audit_involution_paired_support_global_policy.py
+pytest -q tests/test_involution_paired_support_global_policy.py
 \end{verbatim}
 The result and audit JSON files contain deterministic SHA-256 commitments.
 

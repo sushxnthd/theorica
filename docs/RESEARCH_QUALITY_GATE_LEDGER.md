@@ -2,146 +2,131 @@
 
 Last updated: 2026-12-11 UTC
 
-Active kernel: exact height-two support-query planning under the complete
-explicit-sentinel quotient.
+Active kernel: arbitrary-height complement-fixed paired-support planning.
 
 Active branch: `breakthrough-engine/additive-product-minimax-law-20261021`.
 
 Draft PR: #13.
 
-This ledger distinguishes mathematical validity inside the frozen model from
-field-level significance and novelty. A passing theorem experiment is not by
-itself a claim of broad importance, venue competitiveness, or prior-art
-novelty.
+This ledger separates mathematical validity inside the frozen quotient from
+field-level significance and novelty. No acceptance or broad-impact claim is
+implied.
 
 ## Current central result
 
-For every arity `q=2m`, finite horizon `m`, and nonnegative query price
-`eta`, the best fixed query budget is obtained by thresholding the exact
-decreasing marginal ladder
+For any child-type complement involution with `P` non-fixed pairs and `F>=1`
+fixed types, conditioning a complement-fixed size-`2m` parent on paired mass
+`n` makes the pair multiplicities a uniform weak composition. Therefore
 
 ```text
-d(m,j)=m(m-1)/[(m+j-1)(m+j-2)].
+Pr(R_n=r)=C(P,r)C(n-1,r-1)/C(P+n-1,n),
+Pr(new pair | n,r)=(P-r)/(P+n).
 ```
 
-The optimal adaptive policy continues exactly while current discovery
-probability exceeds `eta`. Its advantage over the best fixed budget is the
-sum of negative state hinges before an optimal fixed cutoff and positive
-state hinges after it. Adjacent-cutoff formulas agree exactly when two fixed
-budgets tie.
+The height-two threshold, fixed-budget ladder, and two-sided hinge theorem
+transfer to every complete-tree height. For `P>=2`, continue exactly while
+`(P-r)/(P+n)>eta`, and threshold the strict marginal ladder
+
+```text
+d(P,1)=1,
+d(P,j)=P(P-1)/[(P+j-1)(P+j-2)]  (j>=2).
+```
+
+The frozen claim was correctly falsified at `P=1,H=2,eta=0`, where all
+positive budgets tie rather than at most two adjacent budgets. The exact
+degenerate `P=1` policy is now stated separately. `F=0` is a second sharp
+boundary: only the terminal stratum exists, so no sequential policy is
+defined.
 
 Evidence:
 
-- frozen protocol: `c4b897a406ce39cbb0f411603764fa632a401754`;
-- result report:
-  `docs/QARY_HEIGHT_TWO_GLOBAL_BEST_FIXED_HINGE_DECOMPOSITION_RESULT.md`;
-- compressed raw grid:
-  six closed parts under
-  `results/qary_height_two_global_best_fixed_hinge_decomposition/`, bound by
-  `chunk_manifest.json` and full gzip SHA-256
-  `15c1f61d47bc6fd01efadbf47e40c5fbd3b129389cd95faf0ff16d83297d099c`;
-- independent audit:
-  `results/qary_height_two_global_best_fixed_hinge_decomposition/audit.json`;
-- grid commitment:
-  `172a300c0ffe70b95aebe329f65fe5fb9ad7c2ccfe12e1976c06e7fdf4a91483`.
+- protocol lineage: `b9ccfd2`, `83aabda`, `87c5282`;
+- result: `docs/INVOLUTION_PAIRED_SUPPORT_GLOBAL_POLICY_RESULT.md`;
+- raw evidence SHA-256:
+  `bc3b14eb7fbfde5e2f726554a5556d20ecd7a1c43469c56f60b71a9bc7cfc3f8`;
+- independent audit SHA-256:
+  `0c6634e8f85c5c6ac9ea828182bfb1da8a4b45ae41a98ac5a59c846ee7e85223`.
 
 ## Significance gate
 
-Status: **PASS inside the active kernel; UNKNOWN outside it**.
+Status: **PASS for theorem-level consequence; external practical significance
+UNKNOWN**.
 
-Exact change: the prior result required nine local chamber proofs and then
-stopped at the first fixed-comparator change. The new theorem replaces that
-boundary refusal with one exact law over the entire nonnegative price axis.
-It eliminates both dynamic-program policy-table synthesis and fixed-budget
-enumeration after the theorem is known.
+Exact change: the prior theorem was confined to height two. The new result
+shows height is irrelevant after quotienting the child complement involution:
+the exact planning state is `(P,n,r)` even when the child catalogue is huge.
+For the sealed height-four case this compresses a child catalogue of
+`878,487,565,272,240` types to the same two observed counters plus the derived
+constant `P=439,243,762,050,048`.
 
-What existing practice it changes: inside this quotient, planning can use one
-closed comparator rule and one state threshold instead of chamber search or
-Bellman recomputation. The decomposition also attributes the value of feedback
-to saved pre-cutoff losses and captured post-cutoff gains.
+What changes: a planner no longer needs to derive a new Bellman table at each
+tree height. The complement recurrence supplies `(P,F)` and one closed
+threshold policy applies. The theorem also gives sharp impossibility/refusal
+boundaries at `F=0` and the exact fixed-budget degeneracy at `P=1`.
 
-Who would care: researchers studying exact policy reuse in hierarchical query
-systems, sequential discovery under reinforced occupancy, or analytically
-solvable adaptivity gaps. The result is not yet shown to affect a deployed
-planner or a standard benchmark.
+Who cares: researchers in exact query planning, hierarchical symmetry
+reduction, reinforced occupancy, and analytic adaptivity gaps. No deployed
+system consequence has been demonstrated.
 
-Incrementality/failure criterion: the field-level contribution is too narrow
-if prior work already contains this exact support-reward model and two-sided
-hinge law, or if the mechanism fails immediately outside height two and exact
-support observation. No broad-impact claim is authorized until one of those
-risks is resolved.
+Too-incremental criterion: the contribution is too narrow if prior work
+already proves this exact involution-quotient transfer and two-sided hinge
+identity, or if the complete-tree/query-policy interpretation fails external
+mathematical review. Classical weak-composition, Polya, and stopping
+ingredients are not claimed as novel.
 
 ## Competitive gate
 
-Status: **UNKNOWN; focused prior-art audit required**.
+Status: **UNKNOWN; focused primary-source audit remains the largest blocker**.
 
-Strongest internal baselines:
+Strongest internal baselines are exact full-state Bellman recursion, exact
+fixed-budget enumeration, and the previous height-two theorem. The new closed
+law matches both exact algorithms and strictly extends height scope.
 
-1. exact backward Bellman recursion at every state;
-2. exact enumeration of all fixed budgets;
-3. the preceding global one-sided hinge theorem, which refused prices above
-   `m/[2(2m-1)]`; and
-4. the nine earlier chamber-specific formulas.
+External comparators inspected remain Shepp (1969), Chen and Starr (1980),
+and Dehghanian and Kharoufeh (2019). They establish strong urn/optimal-stopping
+structure for different dynamics and rewards. The present audit has not
+verified an exact uniform-composition support-discovery theorem over arbitrary
+involution quotients. Absence found so far is not evidence of novelty.
 
-The new theorem matches both exact algorithms on every tested setting and
-strictly dominates the preceding theorem's scope.
-
-Directly relevant external work inspected so far:
-
-- Shepp (1969) gives explicit threshold structure for classical optimal
-  stopping problems, including an urn formulation with plus/minus rewards.
-- Chen and Starr (1980) study optimal stopping in an urn and derive structural
-  properties for that without-replacement payoff model.
-- Dehghanian and Kharoufeh (2019) generalize Shepp's urn with capacity
-  constraints, use an MDP, and prove a monotone threshold policy.
-
-These are stronger field comparators than a generic dynamic-program baseline,
-but their inspected claims use different urn dynamics and reward structures.
-The current audit has not verified a paper proving the exact reinforced
-support-discovery comparator ladder or the two-sided hinge decomposition.
-That absence is not evidence of novelty; the novelty status remains unknown.
-
-Competitive weakness: the theorem currently lives in a bespoke height-two
-policy quotient, whereas outstanding optimal-stopping work typically resolves
-a recognized stochastic model, a broad structural class, or an asymptotic
-boundary. The present result needs either a higher-height structural theorem,
-a minimal impossibility boundary, or a compelling standard-model translation.
+Competitive weakness: the result is still a bounded specialization rather
+than a recognized general stochastic-control class. The next audit must
+compare the theorem explicitly with exchangeable partition/occupancy stopping
+and symmetry-reduced MDP literature, not merely broad urn papers.
 
 ## Evidence gate
 
-Status: **PASS within frozen scope**.
+Status: **PASS for the reformulated frozen scope**.
 
-- Prospective exact grid: 36,790 settings, including every adaptive and fixed
-  chamber through `m=48`.
-- Sealed tests: six unseen regimes through `m=197`.
-- Prior-result recovery: all 4,903 preceding settings.
-- Independent reconstruction: 36,796 entries and 27,468,895 Bellman states,
-  importing no primary implementation.
-- Adversarial boundaries: interior fixed-budget changes, 1,498 exact ties,
-  root tie at `eta=1`, immediate stopping above one, and negative-price
-  refusal.
-- Full regression: 451 tests passed; targeted Ruff and manifest validation
-  passed.
-- Preserved failure: the first audit exposed noncanonical signature ordering;
-  the audit-only defect was corrected without changing primary evidence.
+- Full explicit height-three catalogue: 1,088,430 ambient parents and 1,326
+  fixed parents; every support cell matched.
+- Five complete-tree cases, including sealed arity and depth.
+- 756 synthetic involutions and 84 preserved `F=0` refusal controls.
+- 88 policy families and 1,810 exact boundary/chamber prices.
+- Independent constructive catalogue, recurrence, Bellman, fixed-budget, and
+  hinge reconstruction with zero primary imports.
+- Preserved negative: frozen adjacent-tie prediction fails at
+  `P=1,H=2,eta=0`.
+- Six targeted regressions passed, including unseen `q=4,h=4` transfer.
+- Negative price is refused; immediate stopping and all exact ties are tested.
 
-Strongest remaining rival explanation: the result may be a direct classical
-consequence of pathwise-decreasing marginal reward rather than a distinctive
-query-policy theorem. The manuscript therefore treats optimal-stopping and
-occupancy ingredients as classical and claims only the assembled bounded
-specialization pending external review.
+Strongest rival explanation: the policy law may be a direct classical
+occupancy-stopping corollary. That would reduce novelty but not invalidate the
+exact complement-involution reduction or executable recurrence-to-policy map.
 
 ## Next decisive test
 
-Priority: **height-three transfer-or-counterexample**.
+Priority: **focused novelty/significance discriminator, then noisy-observation
+boundary only if novelty survives**.
 
-Freeze the smallest nontrivial height-three explicit-sentinel family before
-enumeration. Test whether every successor state still has nonincreasing
-discovery probability under the exact sufficient state. If yes, derive the
-corresponding global comparator/hinge theorem and validate it on an unseen
-family. If no, preserve the lexicographically first minimal counterexample and
-reformulate the height-two result as a sharp impossibility boundary.
+Compare the exact arbitrary-height theorem against primary work on
+Dirichlet-multinomial occupancy stopping, exchangeable partition discovery,
+and symmetry-reduced MDPs. Record whether existing results already imply the
+same state quotient, strict fixed ladder, and two-sided hinge decomposition.
+If yes, reformulate around the sharp complement-recursion-to-policy compiler
+or close the kernel as a correct bounded specialization. If no, freeze the
+smallest noisy/coarsened-support observation model and seek a sharp transfer
+or impossibility boundary.
 
-Kill/reformulate rule: two substantive runs that add only more height-two
-checks without resolving field novelty or higher-height transfer trigger a
-change of experiment; a third kills the current expansion direction.
+Kill/reformulate rule: one more substantive run that only expands exact grids
+without resolving competitive novelty changes the experiment; two such runs
+kill the current expansion direction.

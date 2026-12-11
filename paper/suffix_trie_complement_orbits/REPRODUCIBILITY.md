@@ -379,3 +379,19 @@ recursion, all fixed budgets, and both hinge decompositions. The audit imports
 no primary or prior checker and reconstructs transition rows, Bellman values,
 fixed comparators, tied-cutoff identities, state signatures, and the
 negative-price refusal independently.
+
+## Arbitrary-height paired-support transfer
+
+```bash
+python scripts/verify_involution_paired_support_global_policy.py
+python scripts/audit_involution_paired_support_global_policy.py
+pytest -q tests/test_involution_paired_support_global_policy.py
+sha256sum results/involution_paired_support_global_policy/*
+```
+
+The primary verifier scans the full 1,088,430-parent `q=4,h=3` catalogue,
+checks every exact policy boundary and chamber, and preserves the frozen
+`P=1,H=2,eta=0` counterexample.  The audit imports no primary implementation:
+it constructively rebuilds the height-three fixed catalogue, independently
+derives the complete-tree recurrence, and recomputes Bellman values, fixed
+optima, and hinge decompositions from the compressed raw evidence.

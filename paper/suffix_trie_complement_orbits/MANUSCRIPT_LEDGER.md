@@ -1,6 +1,6 @@
 # Manuscript evidence ledger
 
-Version: v2.4 draft, 2026-12-04 UTC.
+Version: v2.5 draft, 2026-12-11 UTC.
 
 ## Central bounded claim
 
@@ -97,6 +97,20 @@ including a constructed equality at state `(17,1)`. Closed row sums,
 zero-import forward propagation, and backward Bellman recursion agreed over
 580 settings, 113,954 active row terms, and 325,528 Bellman states.
 
+The height-two restriction is now removed.  For an arbitrary child
+complement involution with `P` non-fixed pairs and `F>=1` fixed types,
+conditioning on paired mass makes the common pair multiplicities a uniform
+weak composition.  The exact discovery probability is `(P-r)/(P+n)`, so the
+threshold policy, strict fixed-budget ladder for `P>=2`, and two-sided hinge
+decomposition transfer to every complete-tree height.  The frozen broad
+prediction was falsified at `P=1,H=2,eta=0`, where all positive budgets tie;
+the exact degenerate policy is stated separately.  `F=0` is terminal-only
+and cannot define the proposed sequential process.  Primary and zero-import
+checkers agreed on all 1,326 explicit `q=4,h=3` fixed parents, five
+complete-tree families, 756 synthetic involutions, and 1,810 exact price
+settings, including sealed `P=6,400` and
+`P=439,243,762,050,048` cases.  Six targeted regressions passed.
+
 ## Evidence lineage
 
 - Frozen protocol commit: `28b7d80fdbfa105202a2630f4d1e2631bffc875c`.
@@ -117,6 +131,13 @@ zero-import forward propagation, and backward Bellman recursion agreed over
 - Hypergeometric stopping-collapse protocol commit: `f33a3f8ea52fa0ebffc1b88c3747cf1b516a86b7`.
 - Hypergeometric stopping-collapse result SHA-256: `ef2b974fcc60944f1a3e763197f13f651f8bf2d4ec7a9fc7447fda007b9bafa3`.
 - Hypergeometric stopping-collapse audit SHA-256: `5192fa4f2bb92e6b135bc68ecf4a4465485d284113816a0bc71deb3ddfb84541`.
+- Arbitrary-height paired-support protocol commits: `b9ccfd2e06e8f09662b6dc20b9d4600e2919ca91`,
+  `83aabdaf1f648e2fe6deaa01b348ffeae8ec111b`, and
+  `87c52820f2b4a5669cca45de7805abb6ebdb6e5b`.
+- Arbitrary-height paired-support raw SHA-256:
+  `bc3b14eb7fbfde5e2f726554a5556d20ecd7a1c43469c56f60b71a9bc7cfc3f8`.
+- Arbitrary-height paired-support audit SHA-256:
+  `0c6634e8f85c5c6ac9ea828182bfb1da8a4b45ae41a98ac5a59c846ee7e85223`.
 - Adaptive-stopping result SHA-256: `c6b91ec9cd01b60c9049a28e7cddd757f6643c08477d426ae133bf61f1cf23ed`.
 - Adaptive-stopping audit SHA-256: `1612f4b177d4fed29e5fee7dd88053ba5c37931ec5a4b4c26cba7a3bbe8270ac`.
 - Prior theorem chain head: `0fe697c7224e00d39634dada5e56b4e2e6a8e6b4`.

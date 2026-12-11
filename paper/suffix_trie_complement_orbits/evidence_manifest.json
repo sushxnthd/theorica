@@ -477,5 +477,22 @@
   "adaptive_onset_gap_result_sha256": "3ce0c6d3eb49c233b524bf7953e7051dbcb82de7107b4f869e45bd99b8d4411a",
   "adaptive_onset_gap_audit_sha256": "be0fa4fe0c9805f68fcd5d3d18006c0b1a20b1c05aa750235f0e257abd7131b8",
   "adaptive_onset_gap_independent_audit_matches": true,
-  "adaptive_onset_gap_scope": "m>=3 first chamber only; m=3 fixed-marginal ceiling; m=4 coincident ceilings"
+  "adaptive_onset_gap_scope": "m>=3 first chamber only; m=3 fixed-marginal ceiling; m=4 coincident ceilings",
+  "involution_paired_support_protocol_commits": [
+    "b9ccfd2e06e8f09662b6dc20b9d4600e2919ca91",
+    "83aabdaf1f648e2fe6deaa01b348ffeae8ec111b",
+    "87c52820f2b4a5669cca45de7805abb6ebdb6e5b"
+  ],
+  "involution_paired_support_status": "reformulated_pass_after_frozen_P1_zero_price_falsification",
+  "involution_paired_support_explicit_fixed_parents": 1326,
+  "involution_paired_support_complete_tree_cases": 5,
+  "involution_paired_support_synthetic_cases": 756,
+  "involution_paired_support_f_zero_controls": 84,
+  "involution_paired_support_policy_cases": 88,
+  "involution_paired_support_exact_price_settings": 1810,
+  "involution_paired_support_raw_gzip_sha256": "bc3b14eb7fbfde5e2f726554a5556d20ecd7a1c43469c56f60b71a9bc7cfc3f8",
+  "involution_paired_support_summary_sha256": "2c24e731daa7532030ce198e726224dfc80b18f0d37b5b376df616a5abb5e3f3",
+  "involution_paired_support_audit_sha256": "0c6634e8f85c5c6ac9ea828182bfb1da8a4b45ae41a98ac5a59c846ee7e85223",
+  "involution_paired_support_independent_audit_matches": true,
+  "involution_paired_support_scope": "P>=2 strict ladder; P=1 exact degenerate policy; F>=1 sequential strata; exact support and nonnegative price"
 }
