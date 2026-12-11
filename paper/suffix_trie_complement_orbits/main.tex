@@ -8,7 +8,7 @@
 \newcommand{\Fix}{\operatorname{Fix}}
 \title{Complement-Fixed Orbits in Hierarchical Query Families:\\Exact Wreath Recurrences and Executable Policy Quotients}
 \author{THEORICA research program}
-\date{Draft v2.4 --- 4 December 2026}
+\date{Draft v2.7 --- 10 December 2026}
 
 \begin{document}
 \maketitle
@@ -885,6 +885,9 @@ Discrete concavity and thresholding decreasing marginal rewards are classical.
 The bounded claim is their exact algebraic specialization into an executable
 central-mass policy, with frozen zero, full, interior, and tie tests.
 Monotone optimal-stopping arguments and one-step reward bounds are classical.
+Classical urn stopping already has threshold-policy and structural results
+under different sampling and payoff models
+\cite{shepp1969explicit,chen1980urn,dehghanian2019capacity}.
 The bounded claim is the exact state-feedback specialization inside the proved
 height-two quotient, its integer certificate, the preserved zero-price
 counterexample, and prospectively sealed cross-arity Bellman validation.
@@ -1140,6 +1143,33 @@ zero-primary-import audit reconstructed 4,153,866 Bellman states and 419,902
 transition states; normal and optimized outputs were byte-identical.  Above
 $F_m$ the best fixed comparator changes, so no extrapolation is claimed.
 
+That final refusal can itself be removed by changing the reference budget
+exactly.  Define
+\[
+ d_{m,j}=\frac{m(m-1)}{(m+j-1)(m+j-2)},\qquad 1\leq j\leq m.
+\]
+For every nonnegative price $\eta$, let $k$ be the number of indices $j$ for
+which $d_{m,j}>\eta$.  The best fixed budget is uniquely $k$, except when
+$\eta=d_{m,k+1}$, when $k$ and $k+1$ tie.  For either optimal tied budget,
+the exact adaptive advantage is
+\[
+ \sum_{n<k}\sum_r\pi_{m,n,r}[\eta-p_{m,n,r}]_+
+ +\sum_{n\geq k}\sum_r\pi_{m,n,r}[p_{m,n,r}-\eta]_+.
+\]
+The adjacent-cutoff formulas agree at a fixed-budget tie because their
+difference is $\mathbb{E}[p_{m,k,R_k}-\eta]=d_{m,k+1}-\eta=0$.
+Pathwise decrease of $p_{m,n,r}$ proves globally that the adaptive policy
+continues exactly when $p_{m,n,r}>\eta$; thus the theorem covers the complete
+nonnegative price axis, including the root tie at $\eta=1$ and immediate
+stopping above it.  The frozen run covered every adaptive and fixed-policy
+chamber through $m=48$, eight prices for every $49\leq m\leq128$, and six
+sealed cases through $m=197$.  All 36,796 entries passed, and all 4,903 prior
+settings were recovered.  A zero-primary-import audit reconstructed
+27,468,895 Bellman states, 1,498 exact fixed-budget ties, and 804,204
+pathwise inequalities; normal and optimized outputs were byte-identical.
+The first audit run exposed and preserved a noncanonical state-signature
+ordering defect before the corrected audit passed.
+
 The present evidence is exact but finite.  It does not establish asymptotic
 runtime bounds for arbitrary group representations, empirical advantages on
 real decision problems, robustness to noisy or missing queries, or novelty of
@@ -1215,6 +1245,9 @@ pytest -q tests/test_qary_height_two_adaptivity_eighth_chamber.py
 python scripts/verify_qary_height_two_global_adaptivity_hinge_sum.py --output results/qary_height_two_global_adaptivity_hinge_sum/results.json --summary-output results/qary_height_two_global_adaptivity_hinge_sum/summary.json
 python scripts/audit_qary_height_two_global_adaptivity_hinge_sum.py results/qary_height_two_global_adaptivity_hinge_sum/results.json --output results/qary_height_two_global_adaptivity_hinge_sum/audit.json
 pytest -q tests/test_qary_height_two_global_adaptivity_hinge_sum.py
+python scripts/verify_qary_height_two_global_best_fixed_hinge_decomposition.py --output results/qary_height_two_global_best_fixed_hinge_decomposition/results.json --summary-output results/qary_height_two_global_best_fixed_hinge_decomposition/summary.json --prior-result results/qary_height_two_global_adaptivity_hinge_sum/results.json.gz
+python scripts/audit_qary_height_two_global_best_fixed_hinge_decomposition.py results/qary_height_two_global_best_fixed_hinge_decomposition/results.json --output results/qary_height_two_global_best_fixed_hinge_decomposition/audit.json
+pytest -q tests/test_qary_height_two_global_best_fixed_hinge_decomposition.py
 \end{verbatim}
 The result and audit JSON files contain deterministic SHA-256 commitments.
 

@@ -114,3 +114,9 @@ submitted.
   Occupancy laws and finite optimal stopping are explicitly treated as
   classical; novelty is claimed only for the assembled bounded theorem if it
   survives that audit.
+- External review and focused prior-art audit of the global best-fixed hinge
+  decomposition, especially the decreasing fixed-marginal comparator rule,
+  the two-sided hinge split, adjacent-cutoff equality at ties, and extension
+  through the root stop boundary. Occupancy and finite optimal stopping
+  ingredients are explicitly classical; no standalone novelty is claimed for
+  those ingredients.

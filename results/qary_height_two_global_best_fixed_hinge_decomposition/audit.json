@@ -1,0 +1,16 @@
+{
+  "arities_reconstructed": 132,
+  "bellman_states": 27468895,
+  "entries_reconstructed": 36796,
+  "fixed_tie_entries": 1498,
+  "grid_entries": 36790,
+  "grid_sha256": "172a300c0ffe70b95aebe329f65fe5fb9ad7c2ccfe12e1976c06e7fdf4a91483",
+  "out_of_scope_refusals": 1,
+  "pathwise_monotonicity_checks": 804204,
+  "primary_imported": false,
+  "prior_settings_recovered": 4903,
+  "schema": "theorica.qary-height-two-global-best-fixed-hinge-decomposition-audit/1",
+  "sealed_cases": 6,
+  "status": "passed",
+  "transition_states": 419902
+}

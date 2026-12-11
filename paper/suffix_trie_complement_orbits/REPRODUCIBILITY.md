@@ -347,3 +347,35 @@ the closed occupancy support law. The audit imports no primary or chamber
 checker and independently builds recursive transition rows, solves the finite
 Bellman recursion, enumerates every fixed budget, and reproduces signatures
 and the above-boundary refusal.
+
+## Global best-fixed hinge decomposition
+
+```bash
+python scripts/verify_qary_height_two_global_best_fixed_hinge_decomposition.py \
+  --output results/qary_height_two_global_best_fixed_hinge_decomposition/results.json \
+  --summary-output results/qary_height_two_global_best_fixed_hinge_decomposition/summary.json \
+  --prior-result results/qary_height_two_global_adaptivity_hinge_sum/results.json.gz
+gzip -n -9 -c results/qary_height_two_global_best_fixed_hinge_decomposition/results.json \
+  > results/qary_height_two_global_best_fixed_hinge_decomposition/results.json.gz
+cat results/qary_height_two_global_best_fixed_hinge_decomposition/results.json.gz.part* \
+  > /tmp/global-best-fixed-results.json.gz
+sha256sum /tmp/global-best-fixed-results.json.gz
+gzip -dc /tmp/global-best-fixed-results.json.gz \
+  > results/qary_height_two_global_best_fixed_hinge_decomposition/results.json
+python scripts/audit_qary_height_two_global_best_fixed_hinge_decomposition.py \
+  results/qary_height_two_global_best_fixed_hinge_decomposition/results.json \
+  --output results/qary_height_two_global_best_fixed_hinge_decomposition/audit.json
+python -O scripts/audit_qary_height_two_global_best_fixed_hinge_decomposition.py \
+  results/qary_height_two_global_best_fixed_hinge_decomposition/results.json \
+  --output /tmp/global-best-fixed-audit-optimized.json
+cmp results/qary_height_two_global_best_fixed_hinge_decomposition/audit.json \
+  /tmp/global-best-fixed-audit-optimized.json
+pytest -q tests/test_qary_height_two_global_best_fixed_hinge_decomposition.py
+pytest -q
+```
+
+The primary implementation compares exact forward stopping, backward Bellman
+recursion, all fixed budgets, and both hinge decompositions. The audit imports
+no primary or prior checker and reconstructs transition rows, Bellman values,
+fixed comparators, tied-cutoff identities, state signatures, and the
+negative-price refusal independently.

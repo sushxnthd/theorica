@@ -535,3 +535,38 @@ were byte-identical; all 445 repository tests passed.
 The result remains bounded to exact height two. External mathematical review,
 prior-art audit, noisy-support robustness, and higher-height transfer remain
 open. No external submission is authorized.
+
+## 2026-12-10 — Draft v2.7: global best-fixed hinge decomposition
+
+The preceding above-boundary refusal is replaced by one exact theorem over
+the complete nonnegative price axis. The decreasing fixed-marginal ladder
+gives the best fixed budget or adjacent tie in closed form, while the adaptive
+advantage is the sum of negative state hinges before an optimal fixed cutoff
+and positive state hinges after it. The same myopic state-feedback policy is
+optimal globally: continue exactly while discovery probability exceeds price.
+
+The frozen run passed 36,790 grid settings and six sealed cases, including
+interior comparator changes, the root tie, and immediate stopping. It exactly
+recovered all 4,903 settings from v2.6. The independent audit imported no
+primary code and reconstructed 36,796 entries, 27,468,895 Bellman states,
+1,498 fixed-budget ties, and 804,204 pathwise inequalities. Normal and
+optimized outputs were byte-identical.
+
+The first audit execution exposed noncanonical ordering in its state-signature
+serialization. That audit-only defect was corrected without changing the
+protocol, primary evidence, theorem, sealed outcomes, or primary hashes.
+
+- Protocol commit: `c4b897a406ce39cbb0f411603764fa632a401754`.
+- Full result SHA-256:
+  `7f0a996730a8bcc02d00bf883745d83c846a81d10f64dff8af71d90b89813749`.
+- Deterministic gzip SHA-256:
+  `15c1f61d47bc6fd01efadbf47e40c5fbd3b129389cd95faf0ff16d83297d099c`.
+- Summary SHA-256:
+  `f091eab9bea52c59cef15fe6b55241e3152860022429b70dbe1d80cf740fe5c4`.
+- Independent audit SHA-256:
+  `7e9cc26d29c78b7de41981739f0a140edf3f4e5b657561c0d20f2d0e401f851c`.
+
+The claim remains bounded to exact height two, finite horizon, unit discovery
+reward, and nonnegative linear query price. External review, focused prior-art
+audit, noisy-support robustness, higher-height transfer, and PDF compilation
+remain open. No external submission is authorized.
