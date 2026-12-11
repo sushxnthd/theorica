@@ -395,3 +395,19 @@ checks every exact policy boundary and chamber, and preserves the frozen
 it constructively rebuilds the height-three fixed catalogue, independently
 derives the complete-tree recurrence, and recomputes Bellman values, fixed
 optima, and hinge decompositions from the compressed raw evidence.
+
+## Sparse paired-support first passage
+
+```bash
+python scripts/verify_involution_paired_support_first_passage.py
+python scripts/audit_involution_paired_support_first_passage.py
+pytest -q tests/test_involution_paired_support_first_passage.py
+sha256sum results/involution_paired_support_first_passage/*
+```
+
+The primary implementation evaluates the closed first-stop law and compares
+every distribution and moment with direct state propagation and backward
+Bellman recursion.  The audit imports no primary implementation and
+independently reconstructs all occupancy rows, stopped processes, Bellman
+values, complete-tree recurrences, digests, and aggregates.  Deterministic
+gzip output uses an empty filename and timestamp zero.

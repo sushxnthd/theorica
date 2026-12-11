@@ -14,6 +14,35 @@ implied.
 
 ## Current central result
 
+The optimal paired-support policy has an exact sparse first-passage law.  If
+`pi_n(r)=C(P,r)C(n-1,r-1)/C(P+n-1,n)` and
+`p(n,r)=(P-r)/(P+n)`, the first-stop mass at `(n,r)` is the sum of the two
+incoming occupancy-transition masses whose predecessor still satisfies
+`p>eta`.  Every nonzero stop lies in
+
+```text
+P-eta(P+n) <= r < P-eta(P+n)+eta+1,
+```
+
+so each draw count has at most two stopping supports.  This yields an exact
+`O(H)` evaluator for the full stopped distribution, expected draws, expected
+support, and optimal value, independent of catalogue size.  The frozen matrix
+covered 32,542 boundary/chamber settings, 408 opened and 24 unseen `(P,H)`
+families, and sealed catalogues with `P=6,400` and
+`P=439,243,762,050,048`; direct forward propagation, Bellman recursion, and a
+zero-import audit all agreed.
+
+Evidence:
+
+- frozen protocol commit: `816cb0cde46b2f9a77ce1b6940666761c0d1fc43`;
+- result: `docs/INVOLUTION_PAIRED_SUPPORT_FIRST_PASSAGE_RESULT.md`;
+- raw evidence SHA-256:
+  `b4e13b0c86a4d660ab33b477fe25991c3c75d401023371cca10e2545af79d290`;
+- independent audit SHA-256:
+  `73b608f43ac46e625122065b6f09020a8774eef75e613f33fdcbd8d071eae3e3`.
+
+## Prior arbitrary-height policy result
+
 For any child-type complement involution with `P` non-fixed pairs and `F>=1`
 fixed types, conditioning a complement-fixed size-`2m` parent on paired mass
 `n` makes the pair multiplicities a uniform weak composition. Therefore
@@ -52,6 +81,13 @@ Evidence:
 Status: **PASS for theorem-level consequence; external practical significance
 UNKNOWN**.
 
+The new exact change is distributional and algorithmic: a statewise optimal
+rule that naively suggests a triangular Bellman table now has a full
+first-passage distribution evaluable with at most two stop cells per draw.
+For the sealed height-four case the running time depends on horizon four, not
+on the `439,243,762,050,048` paired child types.  This is an executable
+reasoning capability, while any deployed-system consequence remains unproved.
+
 Exact change: the prior theorem was confined to height two. The new result
 shows height is irrelevant after quotienting the child complement involution:
 the exact planning state is `(P,n,r)` even when the child catalogue is huge.
@@ -78,6 +114,13 @@ ingredients are not claimed as novel.
 
 Status: **UNKNOWN; focused primary-source audit remains the largest blocker**.
 
+The exact sparse law is competitively stronger than the prior statewise
+threshold because it returns first-stop probabilities and moments in `O(H)`.
+Its strongest internal comparators are exact forward propagation and backward
+Bellman recursion.  Classical occupancy and monotone-boundary ingredients are
+not claimed as novel, and no primary-source audit yet establishes novelty of
+the two-support sparsity or quotient-to-planner compiler.
+
 Strongest internal baselines are exact full-state Bellman recursion, exact
 fixed-budget enumeration, and the previous height-two theorem. The new closed
 law matches both exact algorithms and strictly extends height scope.
@@ -96,6 +139,16 @@ and symmetry-reduced MDP literature, not merely broad urn papers.
 ## Evidence gate
 
 Status: **PASS for the reformulated frozen scope**.
+
+- 32,542 exact first-passage price settings across 432 opened/unseen families.
+- Maximum of two stopping supports per draw, including all endpoints.
+- Exact stopped distributions, terminal mass, moments, and Bellman value
+  matched; an independent implementation reconstructed every aggregate.
+- Five complete-tree transfers included `P=6,400` and
+  `P=439,243,762,050,048` without catalogue enumeration.
+- Preserved implementation negatives: the initial `H=0` classification and a
+  zero-probability direct-check transition were wrong and are now regression
+  tested.
 
 - Full explicit height-three catalogue: 1,088,430 ambient parents and 1,326
   fixed parents; every support cell matched.
@@ -118,10 +171,12 @@ exact complement-involution reduction or executable recurrence-to-policy map.
 Priority: **focused novelty/significance discriminator, then noisy-observation
 boundary only if novelty survives**.
 
-Compare the exact arbitrary-height theorem against primary work on
+Compare the exact arbitrary-height and two-support first-passage theorems
+against primary work on
 Dirichlet-multinomial occupancy stopping, exchangeable partition discovery,
-and symmetry-reduced MDPs. Record whether existing results already imply the
-same state quotient, strict fixed ladder, and two-sided hinge decomposition.
+boundary crossing, and symmetry-reduced MDPs. Record whether existing results
+already imply the same state quotient, strict fixed ladder, two-sided hinge
+decomposition, and two-cell first-passage sparsity.
 If yes, reformulate around the sharp complement-recursion-to-policy compiler
 or close the kernel as a correct bounded specialization. If no, freeze the
 smallest noisy/coarsened-support observation model and seek a sharp transfer

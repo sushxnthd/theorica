@@ -1,12 +1,17 @@
 # Remaining completion blockers
 
 - Focused primary-source audit for the arbitrary-height involution quotient
-  against Dirichlet-multinomial occupancy stopping, exchangeable discovery
-  processes, and symmetry-reduced MDPs.  Classical weak-composition, Polya,
+  and its two-support first-passage sparsity against Dirichlet-multinomial
+  occupancy stopping, exchangeable discovery and boundary-crossing processes,
+  and symmetry-reduced MDPs.  Classical weak-composition, Polya, occupancy,
   and optimal-stopping ingredients are not claimed as novel.
 - External review of the arbitrary-height transfer proof, including the
   preserved `P=1,eta=0` fixed-budget plateau and the `F=0` terminal-only
   feasibility boundary.
+- External review of the sparse first-passage proof, especially the claim that
+  a continuing predecessor certifies all earlier continuation, the half-open
+  interval giving at most two stop supports, and the `H=0`/`eta>=1` endpoint
+  distinction.
 - External mathematical review of the suffix-trie/query-system equivalence and
   the wreath plethysm proof.
 - Broader novelty audit beyond the cited subset-orbit, rooted-tree, and
