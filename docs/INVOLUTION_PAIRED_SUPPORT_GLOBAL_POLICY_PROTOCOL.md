@@ -19,6 +19,14 @@ terminal `n=m` stratum.  This correction was recorded before observing any
 height-three or sealed outcome; the original overbroad prediction remains in
 Git history.
 
+The same pre-outcome edge audit records two endpoint conventions.  At support
+saturation `r=P`, discovery is already zero: a repeat successor leaves it zero
+rather than making it strictly smaller.  Required monotonicity is therefore
+strict while discovery is positive and absorbing at zero.  Also, the displayed
+closed form for `d(P,j)` has a removable `0/0` singularity at `P=j=1`; define
+`d(P,1)=1` for every `P>=1`, with the displayed formula applying otherwise.
+The synthetic `P=1` cases are retained specifically to test these endpoints.
+
 ## Decisive question
 
 The current theorem is confined to height two, where the child-type
