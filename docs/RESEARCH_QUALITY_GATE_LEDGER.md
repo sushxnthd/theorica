@@ -14,27 +14,27 @@ implied.
 
 ## Current central result
 
-The one-query endpoint law survived its frozen two-query information-value
-test: all 70,928 opened exact price cases over 2,860 support intervals and all
-408 sealed cases admitted an endpoint-optimal policy whose regret at every
-interior state was no larger than the endpoint value.  A zero-production-
-import reconstruction agreed.  This is a bounded transfer certificate, not a
-universal theorem; the fast endpoint solver must retain fail-closed interior
-validation.
+The endpoint law has a sharp horizon boundary.  It survived the frozen
+two-query information-value experiment but fails exactly at three queries.
+The lexicographically first opened witness is
+`(P,n,L,U,eta)=(7,6,1,6,1/13)`: endpoint regret is `147/5200`, while the full
+six-state optimum is `4872/172315`, a strict gap of `63/13785200`.  Interior
+support `r=2` is active together with endpoints `r=1,6`.
 
-Two prospective falsifiers also show that no fixed ordering between the
-outcome-contingent continuation probabilities explains transfer.  Exact
-endpoint optima require `q_N>q_R` at `(P,n,L,U,eta)=(2,2,0,2,1/10)` and
-`q_N<q_R` at `(3,2,0,2,1/12)`.
+All 2,651 preceding three-query cases transferred exactly.  Independent
+zero-production-import reconstruction verified the prefix, both rational
+primal/dual certificates, and the strict gap.  Endpoint-only compilation must
+therefore fail closed after two queries unless interior constraints are
+certified.
 
 Evidence:
 
-- frozen protocol commit: `f3c1beced9df4e20de28b82b5335351800806da4`;
-- result: `docs/TWO_QUERY_COARSENED_SUPPORT_RESULT.md`;
+- frozen three-query protocol: `docs/THREE_QUERY_COARSENED_SUPPORT_PROTOCOL.md`;
+- result: `docs/THREE_QUERY_COARSENED_SUPPORT_RESULT.md`;
 - primary evidence SHA-256:
-  `eea919ddafd78ab88f3479597f215210a38693c1e685cb41e2baa2a671dc91cb`;
+  `4a1e00eba52c85e59d0be6be6c046dacbd9bea8f396736f11700510c1fe4c359`;
 - independent audit SHA-256:
-  `3418cb6cfb14106de0a8bf8fa60ac80b5be8604ac958468642b450a6736df7e4`.
+  `55d1668c8012b6b40d2654f04477f4f03a0fcf86fd19bc45efc1fb2efd54a1b3`.
 
 ## Prior one-query coarsened-support result
 
@@ -120,11 +120,12 @@ Evidence:
 Status: **PASS for a sharp theorem-level impossibility/policy consequence;
 external practical significance UNKNOWN**.
 
-The two-query run materially strengthens the scope of the endpoint mechanism
-but does not yet strengthen the theorem: exact transfer held on 71,336 frozen
-cases, while both possible fixed orderings of the contingent continuation
-probabilities were falsified.  Significance remains contingent on an analytic
-transfer proof or a smallest higher-horizon counterexample.
+The three-query run supplies the missing higher-horizon counterexample.  It
+changes the exact planner: two endpoint constraints can certify the completed
+two-query scope, but at horizon three they understate worst-case regret even
+with exact observations and a six-state interval.  The result is significant
+as a theorem-level impossibility boundary; practical prevalence remains
+unproved.
 
 The new result states exactly when coarsened algebraic state loses action
 identifiability, quantifies the irreducible regret, and returns the optimal
@@ -202,7 +203,15 @@ and symmetry-reduced MDP literature, not merely broad urn papers.
 
 ## Evidence gate
 
-Status: **PASS for the frozen one-query theorem and bounded two-query scope**.
+Status: **PASS for the exact horizon-three endpoint-sufficiency falsification**.
+
+- Three-query falsifier: endpoint optimum `147/5200`, full optimum
+  `4872/172315`, exact gap `63/13785200` at `(7,6,1,6,1/13)`.
+- Interior `r=2` joins endpoints `r=1,6` as an active full-problem constraint.
+- All 2,651 preceding cases transferred exactly; both LPs have rational
+  primal/dual certificates.
+- Independent zero-import audit reproduced the ordering, certificates, and
+  gap.  Sealed holdouts remained unopened after falsification.
 
 - Two-query extension: 70,928 opened exact price cases over 2,860 intervals
   and 408 sealed cases; every endpoint optimum had a full-state certificate.
@@ -245,13 +254,12 @@ exact complement-involution reduction or executable recurrence-to-policy map.
 
 ## Next decisive test
 
-Priority: **execute the frozen horizon-three endpoint-transfer falsification**.
+Priority: **derive and prospectively test the active-support chamber law**.
 
-`docs/THREE_QUERY_COARSENED_SUPPORT_PROTOCOL.md` fixes the smallest untested
-process, seven-variable path-flow polytope, exact full-state oracle, opened
-grid, sealed holdouts, strict-gap falsifier, and independent primal/dual
-checks before any outcome is opened.  Do not enlarge or retune the grid after
-seeing results.  A strict interior-state gap falsifies endpoint sufficiency;
-bounded equality triggers an analytic dual-certificate proof attempt rather
-than more enumeration.  Two substantive runs without a falsifier or proof
-lemma kill or reformulate this transfer direction.
+Endpoint transfer is falsified and that universal direction is closed.  Do
+not enlarge the completed grid.  Derive exact inequalities explaining when
+the first interior support becomes active, turn them into a compact
+constraint-generation rule, and freeze unseen `(P,n,L,U)` predictions before
+testing them.  If the next substantive run yields neither a chamber lemma nor
+an unseen prediction, reformulate the kernel around certified constraint
+generation rather than endpoint sufficiency.
