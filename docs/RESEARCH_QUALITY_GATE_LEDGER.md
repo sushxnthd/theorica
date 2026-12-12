@@ -14,31 +14,42 @@ implied.
 
 ## Current central result
 
-When an algebraic quotient reveals only `r in [L,U]`, the exact support-state
-threshold is not identifiable if the bin straddles the query price.  Put
-`p_max=(P-L)/(P+n)` and `p_min=(P-U)/(P+n)`.  Outside a strict straddle, the
-exact minimax action is deterministic with zero regret.  Inside it, the unique
-minimax probability of continuing and unavoidable oracle regret are
+The one-query endpoint law survived its frozen two-query information-value
+test: all 70,928 opened exact price cases over 2,860 support intervals and all
+408 sealed cases admitted an endpoint-optimal policy whose regret at every
+interior state was no larger than the endpoint value.  A zero-production-
+import reconstruction agreed.  This is a bounded transfer certificate, not a
+universal theorem; the fast endpoint solver must retain fail-closed interior
+validation.
+
+Two prospective falsifiers also show that no fixed ordering between the
+outcome-contingent continuation probabilities explains transfer.  Exact
+endpoint optima require `q_N>q_R` at `(P,n,L,U,eta)=(2,2,0,2,1/10)` and
+`q_N<q_R` at `(3,2,0,2,1/12)`.
+
+Evidence:
+
+- frozen protocol commit: `f3c1beced9df4e20de28b82b5335351800806da4`;
+- result: `docs/TWO_QUERY_COARSENED_SUPPORT_RESULT.md`;
+- primary evidence SHA-256:
+  `eea919ddafd78ab88f3479597f215210a38693c1e685cb41e2baa2a671dc91cb`;
+- independent audit SHA-256:
+  `3418cb6cfb14106de0a8bf8fa60ac80b5be8604ac958468642b450a6736df7e4`.
+
+## Prior one-query coarsened-support result
+
+For `r in [L,U]`, put `p_max=(P-L)/(P+n)` and
+`p_min=(P-U)/(P+n)`.  The exact one-query minimax continuation probability is
+deterministic outside a strict price straddle and, inside it,
 
 ```text
 q* = (p_max-eta)/(p_max-p_min),
 R* = (p_max-eta)(eta-p_min)/(p_max-p_min).
 ```
 
-Only the interval endpoints control regret.  This is a sharp identifiability
-boundary and a constant-time executable robust policy.  It passed 240,764
-opened exact cases over 37,904 bins, 195 sealed cases on eight unseen large
-families, and a zero-import reconstruction.
-
-Evidence:
-
-- frozen protocol commit: `bdcc7e6ebb5aae8c555a051a399a0043273a3de1`;
-- result: `docs/COARSENED_SUPPORT_MINIMAX_RESULT.md`;
-- novelty correction: `docs/INVOLUTION_PAIRED_SUPPORT_NOVELTY_AUDIT.md`;
-- primary evidence SHA-256:
-  `d86d3ea372afb05e131f1ea0125cfd533f1a6f5a55a9482da5c559d0edaf6c28`;
-- independent audit SHA-256:
-  `8414d9fc3fdbc119bc6ef19fcbb2c28cfcebf5d3d54188160ed403a1f34c754a`.
+Only the interval endpoints control regret.  The law passed 240,764 opened
+exact cases, 195 sealed cases, and an independent reconstruction.  The broad
+missing-mass threshold is classical and is not claimed as novel.
 
 ## Prior exact first-passage result
 
@@ -109,6 +120,12 @@ Evidence:
 Status: **PASS for a sharp theorem-level impossibility/policy consequence;
 external practical significance UNKNOWN**.
 
+The two-query run materially strengthens the scope of the endpoint mechanism
+but does not yet strengthen the theorem: exact transfer held on 71,336 frozen
+cases, while both possible fixed orderings of the contingent continuation
+probabilities were falsified.  Significance remains contingent on an analytic
+transfer proof or a smallest higher-horizon counterexample.
+
 The new result states exactly when coarsened algebraic state loses action
 identifiability, quantifies the irreducible regret, and returns the optimal
 randomized action.  It changes the prior exact-state planner from a brittle
@@ -149,6 +166,10 @@ ingredients are not claimed as novel.
 
 Status: **UNKNOWN after a decisive negative novelty audit**.
 
+No new novelty claim follows from the bounded two-query pass.  It must be
+positioned against robust partially observed stopping and interval MDPs only
+after an analytic statement is proved.
+
 Rasmussen and Starr (1979) already prove the general missing-mass stopping
 principle; the exact-state threshold is not novel.  Symmetric
 Dirichlet-multinomial occupancy is also classical.  The audit did not locate
@@ -181,7 +202,13 @@ and symmetry-reduced MDP literature, not merely broad urn papers.
 
 ## Evidence gate
 
-Status: **PASS for the reformulated frozen one-query scope**.
+Status: **PASS for the frozen one-query theorem and bounded two-query scope**.
+
+- Two-query extension: 70,928 opened exact price cases over 2,860 intervals
+  and 408 sealed cases; every endpoint optimum had a full-state certificate.
+- Independent zero-import reconstruction reproduced all counts and values.
+- Preserved structural negatives: one exact optimum has `q_N>q_R`, and a
+  second has `q_N<q_R`; neither monotonicity restriction is sound.
 
 - 240,764 exact opened coarsening/price cases over 37,904 bins.
 - 195 sealed cases across eight unseen `(P,n)` families through `P=65,537`.
@@ -218,11 +245,12 @@ exact complement-involution reduction or executable recurrence-to-policy map.
 
 ## Next decisive test
 
-Priority: **two-step partially observed transfer or smallest counterexample**.
+Priority: **prove horizon-two endpoint transfer or find a horizon-three
+counterexample**.
 
-Do not expand the one-query grid.  Freeze a two-step interval-observation
-process and test whether endpoint-only randomization remains minimax once a
-query has information value.  A transfer theorem would yield a dynamic robust
-planner; a counterexample would sharply delimit the current theorem and expose
-the missing belief-state statistic.  One run without either transfer or
-counterexample changes the experiment; two kill this expansion direction.
+Do not expand either completed grid.  First seek a proof that an endpoint-
+optimal horizon-two policy always has a full-state certificate without any
+ordering assumption on its contingent actions.  If that proof does not close,
+freeze the smallest horizon-three process and seek an interior-state
+counterexample.  One substantive run without proof or falsifier changes the
+experiment; two kill this transfer direction.

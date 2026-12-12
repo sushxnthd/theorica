@@ -1,0 +1,8 @@
+{
+  "certificate_digest": "96fae01250d66cabb1da3134dc0fb4a840823f9ea635ebc274e1a744c8ebdb86",
+  "opened_cases": 70928,
+  "opened_intervals": 2860,
+  "production_imports": [],
+  "sealed_cases": 408,
+  "status": "PASS_INDEPENDENT_RECONSTRUCTION"
+}
