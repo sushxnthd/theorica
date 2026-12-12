@@ -203,7 +203,20 @@ and symmetry-reduced MDP literature, not merely broad urn papers.
 
 ## Evidence gate
 
-Status: **PASS for the exact horizon-three endpoint-sufficiency falsification**.
+Status: **PASS for certified constraint generation and prospective falsification of its two-addition law**.
+
+- Exact endpoint-initialized constraint generation returned the full minimax
+  optimum in every `P=7,...,18` case, with a primal/dual certificate at every
+  iteration and a final global no-violation certificate.
+- The frozen unseen active-support staircase passed for every `P=13,...,18`:
+  the final active set was `{k,k+1,U}` for `k=floor((P-4)/3)`.
+- The frozen two-addition prediction failed first at `P=16`: the unique exact
+  sequence was `5,3,4`, while state `3` was absent from the final active set
+  `{4,5,15}`. The same transient pattern recurred at `P=17,18`.
+- A zero-primary-import audit reconstructed all 12 traces, exact LP
+  certificates, violation tables, selections, terminal feasibility, and active
+  supports. Final-support sparsity therefore cannot be used as an exchange
+  iteration bound. Sealed holdouts remained unopened.
 
 - Prospectively frozen family
   `n=P-1,L=1,U=P-1,eta=1/(2P-1)`: transfer holds at `P=6` and
@@ -267,11 +280,11 @@ exact complement-involution reduction or executable recurrence-to-policy map.
 
 ## Next decisive test
 
-Priority: **prove a certified constraint-generation law**.
+Priority: **bound or safely prune transient exchange constraints**.
 
-The fixed-interior chamber prediction is prospectively falsified and must not
-be rescued. Derive an exact oracle for the maximally violated omitted support,
-bound the number of added constraints, and freeze a new unseen algebraic family
-before testing it. The executable target is endpoint relaxation plus dynamic
-constraint addition and a global no-violation certificate, not another fixed
-coarsening rule.
+The generic exact exchange theorem now passes, but its two-addition law is
+prospectively falsified and must not be rescued. Derive a certified deletion
+rule or a nontrivial algebraic upper bound on transient additions, and freeze a
+new unseen family before testing it. Until then, the executable planner must
+retain every added state, report transient additions, use the safe `U-L-1`
+bound, and stop only on a global exact no-violation certificate.
