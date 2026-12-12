@@ -205,6 +205,19 @@ and symmetry-reduced MDP literature, not merely broad urn papers.
 
 Status: **PASS for the exact horizon-three endpoint-sufficiency falsification**.
 
+- Prospectively frozen family
+  `n=P-1,L=1,U=P-1,eta=1/(2P-1)`: transfer holds at `P=6` and
+  fails strictly for every `P=7,...,12`, including all five unseen cases.
+- The fixed `{1,2,U}` active-support prediction was falsified: `P=8,9` use
+  `{1,2,U}`, but `P=10,11,12` use `{2,3,U}`.
+- Exact transition certificate: the old chamber's `r=3` slack changes from
+  `74454/101851267` at `P=9` to a violation of `15/99617` at `P=10`; the
+  competing chamber changes from an `r=1` violation to global feasibility.
+- Independent zero-import audit verified seven endpoint/full certificate pairs,
+  five unseen gaps, every regret/slack row, and all four transition diagnostics.
+- Fixed-interior chamber law: **FAIL**. Constraint-generation reformulation:
+  **REQUIRED**. Sealed holdouts remained unopened.
+
 - Three-query falsifier: endpoint optimum `147/5200`, full optimum
   `4872/172315`, exact gap `63/13785200` at `(7,6,1,6,1/13)`.
 - Interior `r=2` joins endpoints `r=1,6` as an active full-problem constraint.
@@ -254,12 +267,11 @@ exact complement-involution reduction or executable recurrence-to-policy map.
 
 ## Next decisive test
 
-Priority: **derive and prospectively test the active-support chamber law**.
+Priority: **prove a certified constraint-generation law**.
 
-Endpoint transfer is falsified and that universal direction is closed.  Do
-not enlarge the completed grid.  Derive exact inequalities explaining when
-the first interior support becomes active, turn them into a compact
-constraint-generation rule, and freeze unseen `(P,n,L,U)` predictions before
-testing them.  If the next substantive run yields neither a chamber lemma nor
-an unseen prediction, reformulate the kernel around certified constraint
-generation rather than endpoint sufficiency.
+The fixed-interior chamber prediction is prospectively falsified and must not
+be rescued. Derive an exact oracle for the maximally violated omitted support,
+bound the number of added constraints, and freeze a new unseen algebraic family
+before testing it. The executable target is endpoint relaxation plus dynamic
+constraint addition and a global no-violation certificate, not another fixed
+coarsening rule.
