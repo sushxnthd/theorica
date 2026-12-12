@@ -245,12 +245,13 @@ exact complement-involution reduction or executable recurrence-to-policy map.
 
 ## Next decisive test
 
-Priority: **prove horizon-two endpoint transfer or find a horizon-three
-counterexample**.
+Priority: **execute the frozen horizon-three endpoint-transfer falsification**.
 
-Do not expand either completed grid.  First seek a proof that an endpoint-
-optimal horizon-two policy always has a full-state certificate without any
-ordering assumption on its contingent actions.  If that proof does not close,
-freeze the smallest horizon-three process and seek an interior-state
-counterexample.  One substantive run without proof or falsifier changes the
-experiment; two kill this transfer direction.
+`docs/THREE_QUERY_COARSENED_SUPPORT_PROTOCOL.md` fixes the smallest untested
+process, seven-variable path-flow polytope, exact full-state oracle, opened
+grid, sealed holdouts, strict-gap falsifier, and independent primal/dual
+checks before any outcome is opened.  Do not enlarge or retune the grid after
+seeing results.  A strict interior-state gap falsifies endpoint sufficiency;
+bounded equality triggers an analytic dual-certificate proof attempt rather
+than more enumeration.  Two substantive runs without a falsifier or proof
+lemma kill or reformulate this transfer direction.
