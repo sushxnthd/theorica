@@ -1,7 +1,22 @@
+import importlib.util
 from fractions import Fraction
+from pathlib import Path
 
-from scripts.audit_two_query_coarsened_support import endpoint_vertices, terms
-from scripts.verify_two_query_coarsened_support import check_case
+
+def load_script(name: str):
+    path = Path(__file__).parents[1] / "scripts" / f"{name}.py"
+    spec = importlib.util.spec_from_file_location(name, path)
+    assert spec is not None and spec.loader is not None
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+AUDIT = load_script("audit_two_query_coarsened_support")
+VERIFY = load_script("verify_two_query_coarsened_support")
+endpoint_vertices = AUDIT.endpoint_vertices
+terms = AUDIT.terms
+check_case = VERIFY.check_case
 
 
 def test_novel_heavier_policy_is_exact() -> None:
