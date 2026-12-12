@@ -1,8 +1,8 @@
 # THEORICA research-quality gate ledger
 
-Last updated: 2026-12-11 UTC
+Last updated: 2026-12-12 UTC
 
-Active kernel: arbitrary-height complement-fixed paired-support planning.
+Active kernel: coarsened-observation paired-support minimax planning.
 
 Active branch: `breakthrough-engine/additive-product-minimax-law-20261021`.
 
@@ -13,6 +13,34 @@ field-level significance and novelty. No acceptance or broad-impact claim is
 implied.
 
 ## Current central result
+
+When an algebraic quotient reveals only `r in [L,U]`, the exact support-state
+threshold is not identifiable if the bin straddles the query price.  Put
+`p_max=(P-L)/(P+n)` and `p_min=(P-U)/(P+n)`.  Outside a strict straddle, the
+exact minimax action is deterministic with zero regret.  Inside it, the unique
+minimax probability of continuing and unavoidable oracle regret are
+
+```text
+q* = (p_max-eta)/(p_max-p_min),
+R* = (p_max-eta)(eta-p_min)/(p_max-p_min).
+```
+
+Only the interval endpoints control regret.  This is a sharp identifiability
+boundary and a constant-time executable robust policy.  It passed 240,764
+opened exact cases over 37,904 bins, 195 sealed cases on eight unseen large
+families, and a zero-import reconstruction.
+
+Evidence:
+
+- frozen protocol commit: `bdcc7e6ebb5aae8c555a051a399a0043273a3de1`;
+- result: `docs/COARSENED_SUPPORT_MINIMAX_RESULT.md`;
+- novelty correction: `docs/INVOLUTION_PAIRED_SUPPORT_NOVELTY_AUDIT.md`;
+- primary evidence SHA-256:
+  `d86d3ea372afb05e131f1ea0125cfd533f1a6f5a55a9482da5c559d0edaf6c28`;
+- independent audit SHA-256:
+  `8414d9fc3fdbc119bc6ef19fcbb2c28cfcebf5d3d54188160ed403a1f34c754a`.
+
+## Prior exact first-passage result
 
 The optimal paired-support policy has an exact sparse first-passage law.  If
 `pi_n(r)=C(P,r)C(n-1,r-1)/C(P+n-1,n)` and
@@ -78,8 +106,15 @@ Evidence:
 
 ## Significance gate
 
-Status: **PASS for theorem-level consequence; external practical significance
-UNKNOWN**.
+Status: **PASS for a sharp theorem-level impossibility/policy consequence;
+external practical significance UNKNOWN**.
+
+The new result states exactly when coarsened algebraic state loses action
+identifiability, quantifies the irreducible regret, and returns the optimal
+randomized action.  It changes the prior exact-state planner from a brittle
+point threshold into a certified interval planner.  Its significance fails if
+it remains an elementary one-query calculation without a multi-step transfer
+or a concrete algebraic-observation consequence.
 
 The new exact change is distributional and algorithmic: a statewise optimal
 rule that naively suggests a triangular Bellman table now has a full
@@ -112,7 +147,15 @@ ingredients are not claimed as novel.
 
 ## Competitive gate
 
-Status: **UNKNOWN; focused primary-source audit remains the largest blocker**.
+Status: **UNKNOWN after a decisive negative novelty audit**.
+
+Rasmussen and Starr (1979) already prove the general missing-mass stopping
+principle; the exact-state threshold is not novel.  Symmetric
+Dirichlet-multinomial occupancy is also classical.  The audit did not locate
+the exact two-cell first-passage sparsity, complement-involution compiler, or
+coarsened-support minimax statement, but bounded non-discovery is not evidence
+of novelty.  The new result must be compared with robust partially observed
+stopping and interval MDP work.
 
 The exact sparse law is competitively stronger than the prior statewise
 threshold because it returns first-stop probabilities and moments in `O(H)`.
@@ -138,7 +181,14 @@ and symmetry-reduced MDP literature, not merely broad urn papers.
 
 ## Evidence gate
 
-Status: **PASS for the reformulated frozen scope**.
+Status: **PASS for the reformulated frozen one-query scope**.
+
+- 240,764 exact opened coarsening/price cases over 37,904 bins.
+- 195 sealed cases across eight unseen `(P,n)` families through `P=65,537`.
+- Exact enumeration of every latent support and affine-regret intersection
+  matched the closed law; a zero-import audit reconstructed every opened case.
+- Preserved negative: at all-zero gain the minimax action is not unique; the
+  checker now distinguishes value optimality from strict-straddle uniqueness.
 
 - 32,542 exact first-passage price settings across 432 opened/unseen families.
 - Maximum of two stopping supports per draw, including all endpoints.
@@ -168,20 +218,11 @@ exact complement-involution reduction or executable recurrence-to-policy map.
 
 ## Next decisive test
 
-Priority: **focused novelty/significance discriminator, then noisy-observation
-boundary only if novelty survives**.
+Priority: **two-step partially observed transfer or smallest counterexample**.
 
-Compare the exact arbitrary-height and two-support first-passage theorems
-against primary work on
-Dirichlet-multinomial occupancy stopping, exchangeable partition discovery,
-boundary crossing, and symmetry-reduced MDPs. Record whether existing results
-already imply the same state quotient, strict fixed ladder, two-sided hinge
-decomposition, and two-cell first-passage sparsity.
-If yes, reformulate around the sharp complement-recursion-to-policy compiler
-or close the kernel as a correct bounded specialization. If no, freeze the
-smallest noisy/coarsened-support observation model and seek a sharp transfer
-or impossibility boundary.
-
-Kill/reformulate rule: one more substantive run that only expands exact grids
-without resolving competitive novelty changes the experiment; two such runs
-kill the current expansion direction.
+Do not expand the one-query grid.  Freeze a two-step interval-observation
+process and test whether endpoint-only randomization remains minimax once a
+query has information value.  A transfer theorem would yield a dynamic robust
+planner; a counterexample would sharply delimit the current theorem and expose
+the missing belief-state statistic.  One run without either transfer or
+counterexample changes the experiment; two kill this expansion direction.

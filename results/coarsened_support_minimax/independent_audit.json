@@ -1,0 +1,12 @@
+{
+  "opened_bins": 37904,
+  "opened_exact_cases": 240764,
+  "primary_sha256": "d86d3ea372afb05e131f1ea0125cfd533f1a6f5a55a9482da5c559d0edaf6c28",
+  "production_imports": 0,
+  "regimes": {
+    "CONTINUE": 72956,
+    "RANDOMIZE": 97428,
+    "STOP": 70380
+  },
+  "status": "INDEPENDENT_PASS"
+}
