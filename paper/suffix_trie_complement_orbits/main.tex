@@ -1,0 +1,367 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref,microtype}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\title{Complement-Fixed Orbits in Hierarchical Query Families:\\Exact Wreath Recurrences and Executable Policy Quotients}
+\author{THEORICA research program}
+\date{Draft v2.7 --- 10 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study families of leaves in complete rooted trees under tree
+automorphisms, motivated by exact query-policy reuse in complete hierarchical
+prefix systems with a distinct outside response.  We separate classical
+machinery from the application: Burnside counting, P\'olya cycle indices,
+rooted-tree wreath products, and the even-cycle test for complement-twisted
+fixed subsets are prior art.  Our bounded contribution is an exact recursive
+evaluator for the complete-tree specialization, its integration with a proved
+suffix-trie policy quotient, and a two-scalar closed recurrence that replaces
+both group-cycle and shape enumeration.  Prospectively frozen tests include
+unseen depth, unseen arity, and an odd-arity structural zero.  At height two
+the recurrence has the sharp closed form $F_{q,2}=0$ for odd $q$ and
+$F_{q,2}=\binom{q}{q/2}$ for even $q$, among
+$N_{q,2}=\binom{2q}{q}$ classes.  Hence the reusable fraction is asymptotic
+to $\sqrt{2}\,2^{-q}$ along even arities.  Independent wreath-cycle and
+explicit-shape audits agree, including exhaustive sealed tests through
+$q=12$.  A constructive stars-and-bars bijection additionally ranks and
+unranks every reusable height-two class without rejection; an independent
+audit exhausts 3,409,588 unseen ambient classes and round-trips all 3,432
+classes at $q=14$.  Conditioning the bijection on central multiplicity gives
+an exact stratified index and a geometric limiting law; a zero-import audit
+regenerates all 246,246 fixed classes at $q=16,18,20$.  The result gives an
+exact child-type resource law as well: the support distribution is symmetric,
+exactly half the reusable classes use at most $q/2$ child types, and a
+factorized index samples directly under any hard support budget.  Independent
+implementations reconstruct and rank all 13,810,188 unseen classes at
+$q=22,24,26$.  Jointly, central multiplicity $C$ and support $D$ obey the
+sharp positive-central frontier $C+D\le q+1$.  Every feasible lattice point
+occurs, the equality frontier has $2^{q/2}-1$ classes, and a direct index
+samples under simultaneous lower and upper resource bounds.  Independent
+algorithms match every sealed cell and dual-budget count at $q=28,30,32$.
+Conditioned on central mass, the support row is log-concave and has an exact
+constant-time mode: with $n=m-t$ and $x=mn/(m+n+1)$, the unique mode is
+$\lfloor x\rfloor+1$ unless $x$ is integral, when $x$ and $x+1$ tie.  Ten
+sealed rows at $q=34,36,40$, including an exact two-cell plateau, match an
+independent dynamic program.  More strongly, the complete conditional law is
+hypergeometric with population $m+n-1$, $m$ marked objects, and $n$ draws.
+This gives exact rational moments and a direct without-replacement sampler;
+seven sealed rows at $q=42,46,50$ match an independent dynamic program.
+All conditional rows further admit one pathwise P\'olya-urn coupling.  Its
+support chain has only stay/grow transitions, is monotone almost surely, and
+turns every support-cap risk into a monotone chance constraint.  Four sealed
+families at $q=52,54,58,60$ match an independent integer-weight path audit.
+The result gives an
+executable impossibility test and
+determines exactly when a family's complement remains in its query-policy
+class under the stated model.
+\end{abstract}
+
+\section{Model and claim boundary}
+Let $T_{q,h}$ be the complete rooted $q$-ary tree of height $h$, with leaf
+set $U_{q,h}$ of size $q^h$, and let $W_{q,h}=\Aut(T_{q,h})$ act on subsets
+$A\subseteq U_{q,h}$.  Complement is $C(A)=U_{q,h}\setminus A$.
+
+The combinatorial results below concern this finite action.  Their query-policy
+corollary additionally assumes the earlier THEORICA model: a binary-cube base,
+a common added leading symbol, the complete prefix-query library, a response
+token distinct from all in-alphabet symbols, and positive costs depending only
+on query level.  We make no claim for incomplete libraries, aliased outside
+responses, non-level costs, or cross-branch DAG sharing.
+
+\section{Suffix tries as the exact policy quotient}
+A subset of leaves has a recursively unordered rooted shape: at every internal
+node, sort the multiset of its child shapes.  Two leaf families have the same
+shape exactly when a rooted-tree automorphism maps one to the other.  In the
+query model above, such an automorphism preserves completions, same-level
+prefix queries, response cells, and costs.  It therefore conjugates the finite
+Bellman game and transports every optimal policy.
+
+For a shape $S$ with $m$ occupied child shapes and multiplicities $a_i$, the
+number of labelled embeddings obeys
+\[
+ E_q(S)=\frac{(q)_m}{\prod_i a_i!}\prod_{B\text{ child of }S} E_q(B).
+\]
+Thus one policy per shape suffices; the issue addressed here is when complement
+fixes a shape and hence admits an internal policy transport.
+
+\section{Complement duality and transporters}
+Complement commutes with every $g\in W_{q,h}$, so it induces an involution on
+shape classes and pairs the $k$-leaf and $(q^h-k)$-leaf layers.  A fixed class
+can occur only at half density.  If $\tau A=A^c$, then all complement
+transporters form the coset
+\[
+ \{g:gA=A^c\}=\tau\operatorname{Stab}(A),
+\]
+and hence have cardinality $|\operatorname{Stab}(A)|$.  Combined with
+orbit--stabilizer, each fixed orbit contributes exactly $|W_{q,h}|$ pairs
+$(g,A)$ satisfying $gA=A^c$.
+
+\begin{theorem}[Twisted Burnside specialization]
+Let $G$ be any finite permutation group on $U$ commuting with complement.
+The number $F$ of $G$-orbits fixed by complement is
+\[
+ F=\frac1{|G|}\sum_{g\in G}|\Fix(Cg)|.
+\]
+If the leaf cycles of $g$ include an odd cycle, then $|\Fix(Cg)|=0$.
+If all cycles are even, then $|\Fix(Cg)|=2^{c(g)}$.
+\end{theorem}
+\begin{proof}
+Double-count pairs $(g,A)$ with $gA=A^c$.  The transporter-coset identity and
+orbit--stabilizer show that each complement-fixed orbit contributes $|G|$
+pairs.  On a cycle of $g$, membership in $A$ must alternate.  This is
+inconsistent around an odd cycle and has two choices around an even cycle;
+distinct cycles are independent.
+\end{proof}
+
+This theorem is classical in substance.  Dover's Proposition 3.3 gives the
+same even-cycle and $2^{o(g)}$ criterion for complement-extended subset orbits
+arising in Andr\'e-plane enumeration \cite{dover2021andre}.  General subset
+cycle-index formulas also appear in \cite{feinsilver2017zeons}.  We therefore
+do not claim novelty for this identity.
+
+\section{Complete-tree cycle-index recurrence}
+Write $c_j(g)$ for the number of $j$-cycles of $g$ on leaves and define
+\[
+ Z_{q,h}(p_1,p_2,\ldots)=\frac1{|W_{q,h}|}
+ \sum_{g\in W_{q,h}}\prod_{j\ge1}p_j^{c_j(g)}.
+\]
+
+\begin{theorem}[Exact recursive evaluator]
+With $Z(S_q)$ the cycle index of the symmetric group,
+\[
+ Z_{q,0}=p_1,
+\qquad
+ Z_{q,h+1}=Z(S_q)\left[
+ Z_{q,h}(p_j),Z_{q,h}(p_{2j}),\ldots,Z_{q,h}(p_{qj})
+ \right].
+\]
+Consequently,
+\[
+ F_{q,h}=Z_{q,h}\bigl(p_j=0\text{ for odd }j,
+                         p_j=2\text{ for even }j\bigr).
+\]
+\end{theorem}
+\begin{proof}
+Use $W_{q,h+1}=W_{q,h}^{q}\rtimes S_q$.  For a root permutation cycle of
+length $r$, the product of the $r$ child automorphisms determines the leaf
+cycles traversing those branches, and every such child product has exactly
+$|W_{q,h}|^{r-1}$ factorizations.  A child cycle of length $s$ becomes one
+leaf cycle of length $rs$.  Multiplication across root cycles is precisely the
+displayed plethysm.  The final specialization is the preceding theorem.
+\end{proof}
+
+The recurrence aggregates by cycle type.  It avoids enumerating either the
+group, whose order is $(q!)^{(q^h-1)/(q-1)}$, or the labelled power set.
+
+\section{Closed recurrence on shape counts}
+Let $N_{q,h}$ be the total number of subset shapes and $F_{q,h}$ the number
+fixed by complement.  Put $P_{q,h}=(N_{q,h}-F_{q,h})/2$.  For nonnegative
+integers $a,m$, write
+\[
+ B(a,m)=\begin{cases}
+ \binom{a+m-1}{m},&a>0,\\
+ 1,&a=m=0,\\
+ 0,&a=0<m.
+ \end{cases}
+\]
+
+\begin{theorem}[Two-scalar complement recurrence]
+For every $q\ge2$ and $h\ge0$,
+\[
+ N_{q,0}=2,\quad F_{q,0}=0,\qquad
+ N_{q,h+1}=B(N_{q,h},q),
+\]
+and
+\[
+ F_{q,h+1}=\sum_{r=0}^{\lfloor q/2\rfloor}
+ B(P_{q,h},r)B(F_{q,h},q-2r).
+\]
+For $q=2$ this simplifies to
+\[
+ F_{2,h+1}=\frac{F_{2,h}^2+N_{2,h}}{2}.
+\]
+If $q$ is odd, then $F_{q,h}=0$ for every $h$.
+\end{theorem}
+\begin{proof}
+A height-$(h+1)$ shape is a size-$q$ multiset of height-$h$ shapes, proving
+the recurrence for $N$.  Complement partitions the height-$h$ types into $F$
+fixed singletons and $P$ non-fixed pairs.  A child multiset is fixed exactly
+when the two members of each non-fixed pair have equal multiplicity.  If these
+pairs consume $2r$ positions, their common multiplicities form a size-$r$
+multiset from $P$ pair types, while the remaining $q-2r$ positions form an
+arbitrary multiset from the $F$ fixed types.  This gives the displayed sum.
+Substitution yields the binary identity.  For odd $q$, $F_{q,0}=0$ and every
+summand has $q-2r>0$, so induction gives the structural zero.
+\end{proof}
+
+This evaluator stores only $(N,F)$ at each level and performs $O(hq)$
+big-integer binomial evaluations.  It is therefore an executable
+classification boundary even when the cycle-type distribution or explicit
+shape set is too large to retain.
+
+\begin{corollary}[Sharp height-two law]
+For every $q\ge2$,
+\[
+ N_{q,2}=\binom{2q}{q},\qquad
+ F_{q,2}=\begin{cases}
+ 0,&q\text{ odd},\\
+ \binom{q}{q/2},&q\text{ even}.
+ \end{cases}
+\]
+Consequently the exact complement-reusable fraction is zero for odd $q$ and
+\[
+ \rho_q=\frac{\binom{q}{q/2}}{\binom{2q}{q}}
+ \sim \sqrt{2}\,2^{-q}
+\]
+along the even arities.
+\end{corollary}
+\begin{proof}
+A height-one shape is its occupied-leaf count $k\in\{0,\ldots,q\}$, and
+complement sends $k$ to $q-k$.  Thus height-two shapes are size-$q$ multisets
+from $q+1$ types, giving $N_{q,2}=\binom{2q}{q}$.  If $q=2m$, complement has
+$m$ non-fixed pairs and one fixed singleton.  The fixed-multiset count is
+\[
+ \sum_{r=0}^{m}\binom{m+r-1}{r}=\binom{2m}{m}
+\]
+by the hockey-stick identity.  If $q$ is odd there is no fixed singleton and
+an invariant multiset has even cardinality.  The asymptotic follows from the
+standard central-binomial estimates.
+\end{proof}
+
+\begin{theorem}[Constructive height-two indexing]
+Let $q=2m$.  Complement-fixed height-two shapes are in bijection with weak
+compositions
+\[
+ y_0+\cdots+y_m=m,\qquad y_i\ge0.
+\]
+If $a_k$ is the multiplicity of height-one child type $k$, the bijection is
+\[
+ a_i=a_{2m-i}=y_i\quad(0\le i<m),\qquad a_m=2y_m.
+\]
+Encoding a composition by its $m$ bar positions among $2m$ star--bar slots
+gives a gap-free rank and unrank map on
+$\{0,\ldots,\binom{2m}{m}-1\}$.
+\end{theorem}
+\begin{proof}
+Complement sends child type $k$ to $2m-k$.  A fixed multiset must therefore
+have equal multiplicity on every non-central pair.  Its central multiplicity
+is the remaining value
+$2m-2\sum_{i<m}a_i$, hence is even.  Setting $y_i=a_i$ for $i<m$ and
+$y_m=a_m/2$ gives a weak composition of $m$.  The displayed construction is
+its inverse.  The standard stars-and-bars encoding uses $m$ bars and $m$
+stars, so lexicographic combination rank is an explicit bijection with the
+claimed integer interval.
+\end{proof}
+
+Unlike rejection sampling from all $\binom{2q}{q}$ shapes, this construction
+enumerates or samples only the $\binom{q}{q/2}$ reusable classes.  It is an
+executable policy-synthesis front end rather than only a cardinality formula.
+
+\begin{theorem}[Central-multiplicity stratification]
+Let $q=2m$, choose a complement-fixed height-two shape uniformly, and let
+$C=2T$ be the multiplicity of the central child type.  Then, for
+$0\le t\le m$,
+\[
+ \#\{T=t\}=\binom{2m-t-1}{m-1},\qquad
+ \Pr(T\ge t)=\frac{\binom{2m-t}{m}}{\binom{2m}{m}}.
+\]
+Moreover
+\[
+ \mathbb E C=\frac{2m}{m+1},\qquad
+ \operatorname{Var}(C)=
+ \frac{4m^2(2m+1)}{(m+1)^2(m+2)},
+\]
+and for fixed $t$, $\Pr(T=t)\to 2^{-t-1}$.  Each stratum has a
+gap-free rank/unrank map obtained from weak compositions of $m-t$ into $m$
+parts.
+\end{theorem}
+\begin{proof}
+In the preceding bijection $T=y_m$.  Fixing $T=t$ leaves a weak composition
+of $m-t$ into the other $m$ parts, giving the first formula.  Requiring
+$T\ge t$ and subtracting $t$ from the last part gives a weak composition of
+$m-t$ into $m+1$ parts, giving the tail.  Symmetry of the uniform weak
+composition, or its beta--binomial marginal, gives the two moments.  The
+factorial ratio in the point-mass formula tends to $2^{-t-1}$ for fixed $t$.
+The usual stars-and-bars combination rank applied after fixing $t$ is the
+claimed local index.
+\end{proof}
+
+\begin{theorem}[Exact child-type support law]
+Let $q=2m$ and use the preceding weak composition.  Let
+$R=|\{i<m:y_i>0\}|$, $Z=\mathbf 1[y_m>0]$, and let $D=2R+Z$ be the
+number of distinct height-one child types instantiated by the class.  Then
+\[
+ \#\{R=r,Z=0\}=\binom mr\binom{m-1}{r-1},\qquad
+ \#\{R=r,Z=1\}=\binom mr\binom{m-1}{r}.
+\]
+Consequently $\#\{D=d\}=\#\{D=2m+1-d\}$,
+\[
+ \mathbb E D=\frac{2m+1}{2},\qquad
+ \operatorname{Var}(D)=\frac{4m^2-2m-1}{4(2m-1)},
+\]
+and exactly half the reusable classes satisfy $D\le m$.  For any child-type
+budget $B$, prefixing the support cells with $D\le B$ gives a gap-free direct
+rank/unrank catalogue of size $M(2m,B)=\sum_{d\le B}\#\{D=d\}$.
+\end{theorem}
+\begin{proof}
+Choose the $r$ positive noncentral coordinates in $\binom mr$ ways.  If the
+central coordinate is zero, their positive values compose $m$ into $r$ parts,
+giving $\binom{m-1}{r-1}$.  If it is positive, the $r+1$ positive values give
+$\binom{m-1}{r}$.  Binomial symmetry pairs support $d$ with $2m+1-d$,
+which yields the mean and exact half-catalogue boundary.  Each positivity
+indicator has probability $1/2$, and two distinct indicators have covariance
+$-1/(4(2m-1))$; applying weights two to the noncentral indicators and one to
+the central indicator gives the variance.  Within a cell, independently rank
+the active coordinate subset and the positive composition; concatenating the
+Cartesian cells proves the constructive claim.
+\end{proof}
+
+\begin{theorem}[Joint resource frontier]
+Let $q=2m$, $T=y_m$, $R=|\{i<m:y_i>0\}|$, $C=2T$, and
+$D=2R+\mathbf 1[T>0]$.  For $0\le t<m$ and $1\le r\le m-t$,
+\[
+ \#\{T=t,R=r\}=\binom mr\binom{m-t-1}{r-1}.
+\]
+The terminal cell $(t,r)=(m,0)$ has size one, and every other cell is empty.
+Consequently, when $C>0$, the exact feasible region is
+\[
+ C+D\le q+1,
+\]
+and every odd-support lattice point in that region occurs.  The equality
+frontier contains exactly $2^m-1$ classes.  Conditional on $T=t<m$, put
+$n=m-t$, $p=n/(n+m-1)$, and
+$p_2=n(n-1)/((n+m-1)(n+m-2))$, with $p_2=0$ for $n=1$.  Then
+\[
+ \mathbb E[D\mid T=t]=2mp+\mathbf 1[t>0],
+\]
+\[
+ \operatorname{Var}(D\mid T=t)=
+ 4\{mp(1-p)+m(m-1)(p_2-p^2)\}.
+\]
+At $t=m$, $D=1$ deterministically.  Concatenating the joint-cell indices
+gives a gap-free rank/unrank catalogue under simultaneous constraints
+$C\ge L$ and $D\le B$.
+\end{theorem}
+\begin{proof}
+After fixing $T=t$, choose the $r$ positive noncentral coordinates and then
+positively compose the residual mass $m-t$ among them.  This gives the joint
+cell formula and forces $r\le m-t$, which is equivalent to the displayed
+frontier when $t>0$.  Equality requires $r=m-t$; summing its cell sizes over
+$t=1,\ldots,m$ gives $\sum_{t=1}^m\binom m{m-t}=2^m-1$.
+For the moments, a specified residual coordinate is positive with probability
+$p$, while a specified pair is jointly positive with probability $p_2$.
+The occupancy-indicator variance gives the formulas.  Ranking the active
+subset and positive composition separately, then prefixing feasible cells,
+proves the constructive claim.
+\end{proof}
+
+\begin{theorem}[Pathwise conditional-support coupling]
+Fix $q=2m$.  Start a P\'olya urn with one ball of each of $m$ colours and,
+after $n$ reinforced draws, let $R_n$ be the number of colours drawn at least
+once.  Then the colour-count vector is uniform over we

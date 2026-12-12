@@ -1,0 +1,14 @@
+{
+  "claim": "exact first-passage law with at most two stop supports per draw and O(H) evaluation",
+  "complete_tree_cases": 5,
+  "exact_price_settings": 32542,
+  "maximum_stop_supports_per_draw": 2,
+  "negative_price_classification": "refused-negative-price",
+  "opened_pair_horizon_cases": 408,
+  "protocol_sha256": "bbc1c1cbe311155075588aabdd18757fe6bb07dd60ffe860956e489d69e058df",
+  "raw_results_sha256": "b4e13b0c86a4d660ab33b477fe25991c3c75d401023371cca10e2545af79d290",
+  "sealed_arity_pairs": 6400,
+  "sealed_depth_pairs": 439243762050048,
+  "status": "PASS",
+  "unseen_pair_horizon_cases": 24
+}

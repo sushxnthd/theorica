@@ -1,0 +1,37 @@
+{
+  "full_gzip_sha256": "15c1f61d47bc6fd01efadbf47e40c5fbd3b129389cd95faf0ff16d83297d099c",
+  "full_gzip_size": 3994289,
+  "parts": [
+    {
+      "path": "results.json.gz.part00",
+      "sha256": "f232152b8145d3ac8a4e26c388c0ddea84fc140dfa296df336c72e6229f97dd5",
+      "size": 700000
+    },
+    {
+      "path": "results.json.gz.part01",
+      "sha256": "3bc3a5107a6389f98b78ce7f454b27b4679c973c4a443fe29481c0c39614ce91",
+      "size": 700000
+    },
+    {
+      "path": "results.json.gz.part02",
+      "sha256": "90ce01fce57a4082c7cf46e9749f4013b61f2629c86d061358ee03e79680870c",
+      "size": 700000
+    },
+    {
+      "path": "results.json.gz.part03",
+      "sha256": "b64f45864b63d42804aaefb55898b417514700ab2b2b85c6ccd79a1a171eb97d",
+      "size": 700000
+    },
+    {
+      "path": "results.json.gz.part04",
+      "sha256": "e11f44447a67e5f0f42d2206ae333f890e7fdceaddbe2bc25cffdb848e987b5e",
+      "size": 700000
+    },
+    {
+      "path": "results.json.gz.part05",
+      "sha256": "8071685dbdeb52d21eba4ea89e0bc5942fc9198f7f6544313d38b32079ef757e",
+      "size": 494289
+    }
+  ],
+  "schema": "theorica.chunked-deterministic-gzip/1"
+}

@@ -1,0 +1,277 @@
+# THEORICA research-quality gate ledger
+
+Last updated: 2026-12-12 UTC
+
+Active kernel: coarsened-observation paired-support minimax planning.
+
+Active branch: `breakthrough-engine/additive-product-minimax-law-20261021`.
+
+Draft PR: #13.
+
+This ledger separates mathematical validity inside the frozen quotient from
+field-level significance and novelty. No acceptance or broad-impact claim is
+implied.
+
+## Current central result
+
+The endpoint law has a sharp horizon boundary.  It survived the frozen
+two-query information-value experiment but fails exactly at three queries.
+The lexicographically first opened witness is
+`(P,n,L,U,eta)=(7,6,1,6,1/13)`: endpoint regret is `147/5200`, while the full
+six-state optimum is `4872/172315`, a strict gap of `63/13785200`.  Interior
+support `r=2` is active together with endpoints `r=1,6`.
+
+All 2,651 preceding three-query cases transferred exactly.  Independent
+zero-production-import reconstruction verified the prefix, both rational
+primal/dual certificates, and the strict gap.  Endpoint-only compilation must
+therefore fail closed after two queries unless interior constraints are
+certified.
+
+Evidence:
+
+- frozen three-query protocol: `docs/THREE_QUERY_COARSENED_SUPPORT_PROTOCOL.md`;
+- result: `docs/THREE_QUERY_COARSENED_SUPPORT_RESULT.md`;
+- primary evidence SHA-256:
+  `4a1e00eba52c85e59d0be6be6c046dacbd9bea8f396736f11700510c1fe4c359`;
+- independent audit SHA-256:
+  `55d1668c8012b6b40d2654f04477f4f03a0fcf86fd19bc45efc1fb2efd54a1b3`.
+
+## Prior one-query coarsened-support result
+
+For `r in [L,U]`, put `p_max=(P-L)/(P+n)` and
+`p_min=(P-U)/(P+n)`.  The exact one-query minimax continuation probability is
+deterministic outside a strict price straddle and, inside it,
+
+```text
+q* = (p_max-eta)/(p_max-p_min),
+R* = (p_max-eta)(eta-p_min)/(p_max-p_min).
+```
+
+Only the interval endpoints control regret.  The law passed 240,764 opened
+exact cases, 195 sealed cases, and an independent reconstruction.  The broad
+missing-mass threshold is classical and is not claimed as novel.
+
+## Prior exact first-passage result
+
+The optimal paired-support policy has an exact sparse first-passage law.  If
+`pi_n(r)=C(P,r)C(n-1,r-1)/C(P+n-1,n)` and
+`p(n,r)=(P-r)/(P+n)`, the first-stop mass at `(n,r)` is the sum of the two
+incoming occupancy-transition masses whose predecessor still satisfies
+`p>eta`.  Every nonzero stop lies in
+
+```text
+P-eta(P+n) <= r < P-eta(P+n)+eta+1,
+```
+
+so each draw count has at most two stopping supports.  This yields an exact
+`O(H)` evaluator for the full stopped distribution, expected draws, expected
+support, and optimal value, independent of catalogue size.  The frozen matrix
+covered 32,542 boundary/chamber settings, 408 opened and 24 unseen `(P,H)`
+families, and sealed catalogues with `P=6,400` and
+`P=439,243,762,050,048`; direct forward propagation, Bellman recursion, and a
+zero-import audit all agreed.
+
+Evidence:
+
+- frozen protocol commit: `816cb0cde46b2f9a77ce1b6940666761c0d1fc43`;
+- result: `docs/INVOLUTION_PAIRED_SUPPORT_FIRST_PASSAGE_RESULT.md`;
+- raw evidence SHA-256:
+  `b4e13b0c86a4d660ab33b477fe25991c3c75d401023371cca10e2545af79d290`;
+- independent audit SHA-256:
+  `73b608f43ac46e625122065b6f09020a8774eef75e613f33fdcbd8d071eae3e3`.
+
+## Prior arbitrary-height policy result
+
+For any child-type complement involution with `P` non-fixed pairs and `F>=1`
+fixed types, conditioning a complement-fixed size-`2m` parent on paired mass
+`n` makes the pair multiplicities a uniform weak composition. Therefore
+
+```text
+Pr(R_n=r)=C(P,r)C(n-1,r-1)/C(P+n-1,n),
+Pr(new pair | n,r)=(P-r)/(P+n).
+```
+
+The height-two threshold, fixed-budget ladder, and two-sided hinge theorem
+transfer to every complete-tree height. For `P>=2`, continue exactly while
+`(P-r)/(P+n)>eta`, and threshold the strict marginal ladder
+
+```text
+d(P,1)=1,
+d(P,j)=P(P-1)/[(P+j-1)(P+j-2)]  (j>=2).
+```
+
+The frozen claim was correctly falsified at `P=1,H=2,eta=0`, where all
+positive budgets tie rather than at most two adjacent budgets. The exact
+degenerate `P=1` policy is now stated separately. `F=0` is a second sharp
+boundary: only the terminal stratum exists, so no sequential policy is
+defined.
+
+Evidence:
+
+- protocol lineage: `b9ccfd2`, `83aabda`, `87c5282`;
+- result: `docs/INVOLUTION_PAIRED_SUPPORT_GLOBAL_POLICY_RESULT.md`;
+- raw evidence SHA-256:
+  `bc3b14eb7fbfde5e2f726554a5556d20ecd7a1c43469c56f60b71a9bc7cfc3f8`;
+- independent audit SHA-256:
+  `0c6634e8f85c5c6ac9ea828182bfb1da8a4b45ae41a98ac5a59c846ee7e85223`.
+
+## Significance gate
+
+Status: **PASS for a sharp theorem-level impossibility/policy consequence;
+external practical significance UNKNOWN**.
+
+The three-query run supplies the missing higher-horizon counterexample.  It
+changes the exact planner: two endpoint constraints can certify the completed
+two-query scope, but at horizon three they understate worst-case regret even
+with exact observations and a six-state interval.  The result is significant
+as a theorem-level impossibility boundary; practical prevalence remains
+unproved.
+
+The new result states exactly when coarsened algebraic state loses action
+identifiability, quantifies the irreducible regret, and returns the optimal
+randomized action.  It changes the prior exact-state planner from a brittle
+point threshold into a certified interval planner.  Its significance fails if
+it remains an elementary one-query calculation without a multi-step transfer
+or a concrete algebraic-observation consequence.
+
+The new exact change is distributional and algorithmic: a statewise optimal
+rule that naively suggests a triangular Bellman table now has a full
+first-passage distribution evaluable with at most two stop cells per draw.
+For the sealed height-four case the running time depends on horizon four, not
+on the `439,243,762,050,048` paired child types.  This is an executable
+reasoning capability, while any deployed-system consequence remains unproved.
+
+Exact change: the prior theorem was confined to height two. The new result
+shows height is irrelevant after quotienting the child complement involution:
+the exact planning state is `(P,n,r)` even when the child catalogue is huge.
+For the sealed height-four case this compresses a child catalogue of
+`878,487,565,272,240` types to the same two observed counters plus the derived
+constant `P=439,243,762,050,048`.
+
+What changes: a planner no longer needs to derive a new Bellman table at each
+tree height. The complement recurrence supplies `(P,F)` and one closed
+threshold policy applies. The theorem also gives sharp impossibility/refusal
+boundaries at `F=0` and the exact fixed-budget degeneracy at `P=1`.
+
+Who cares: researchers in exact query planning, hierarchical symmetry
+reduction, reinforced occupancy, and analytic adaptivity gaps. No deployed
+system consequence has been demonstrated.
+
+Too-incremental criterion: the contribution is too narrow if prior work
+already proves this exact involution-quotient transfer and two-sided hinge
+identity, or if the complete-tree/query-policy interpretation fails external
+mathematical review. Classical weak-composition, Polya, and stopping
+ingredients are not claimed as novel.
+
+## Competitive gate
+
+Status: **UNKNOWN after a decisive negative novelty audit**.
+
+No new novelty claim follows from the bounded two-query pass.  It must be
+positioned against robust partially observed stopping and interval MDPs only
+after an analytic statement is proved.
+
+Rasmussen and Starr (1979) already prove the general missing-mass stopping
+principle; the exact-state threshold is not novel.  Symmetric
+Dirichlet-multinomial occupancy is also classical.  The audit did not locate
+the exact two-cell first-passage sparsity, complement-involution compiler, or
+coarsened-support minimax statement, but bounded non-discovery is not evidence
+of novelty.  The new result must be compared with robust partially observed
+stopping and interval MDP work.
+
+The exact sparse law is competitively stronger than the prior statewise
+threshold because it returns first-stop probabilities and moments in `O(H)`.
+Its strongest internal comparators are exact forward propagation and backward
+Bellman recursion.  Classical occupancy and monotone-boundary ingredients are
+not claimed as novel, and no primary-source audit yet establishes novelty of
+the two-support sparsity or quotient-to-planner compiler.
+
+Strongest internal baselines are exact full-state Bellman recursion, exact
+fixed-budget enumeration, and the previous height-two theorem. The new closed
+law matches both exact algorithms and strictly extends height scope.
+
+External comparators inspected remain Shepp (1969), Chen and Starr (1980),
+and Dehghanian and Kharoufeh (2019). They establish strong urn/optimal-stopping
+structure for different dynamics and rewards. The present audit has not
+verified an exact uniform-composition support-discovery theorem over arbitrary
+involution quotients. Absence found so far is not evidence of novelty.
+
+Competitive weakness: the result is still a bounded specialization rather
+than a recognized general stochastic-control class. The next audit must
+compare the theorem explicitly with exchangeable partition/occupancy stopping
+and symmetry-reduced MDP literature, not merely broad urn papers.
+
+## Evidence gate
+
+Status: **PASS for the exact horizon-three endpoint-sufficiency falsification**.
+
+- Prospectively frozen family
+  `n=P-1,L=1,U=P-1,eta=1/(2P-1)`: transfer holds at `P=6` and
+  fails strictly for every `P=7,...,12`, including all five unseen cases.
+- The fixed `{1,2,U}` active-support prediction was falsified: `P=8,9` use
+  `{1,2,U}`, but `P=10,11,12` use `{2,3,U}`.
+- Exact transition certificate: the old chamber's `r=3` slack changes from
+  `74454/101851267` at `P=9` to a violation of `15/99617` at `P=10`; the
+  competing chamber changes from an `r=1` violation to global feasibility.
+- Independent zero-import audit verified seven endpoint/full certificate pairs,
+  five unseen gaps, every regret/slack row, and all four transition diagnostics.
+- Fixed-interior chamber law: **FAIL**. Constraint-generation reformulation:
+  **REQUIRED**. Sealed holdouts remained unopened.
+
+- Three-query falsifier: endpoint optimum `147/5200`, full optimum
+  `4872/172315`, exact gap `63/13785200` at `(7,6,1,6,1/13)`.
+- Interior `r=2` joins endpoints `r=1,6` as an active full-problem constraint.
+- All 2,651 preceding cases transferred exactly; both LPs have rational
+  primal/dual certificates.
+- Independent zero-import audit reproduced the ordering, certificates, and
+  gap.  Sealed holdouts remained unopened after falsification.
+
+- Two-query extension: 70,928 opened exact price cases over 2,860 intervals
+  and 408 sealed cases; every endpoint optimum had a full-state certificate.
+- Independent zero-import reconstruction reproduced all counts and values.
+- Preserved structural negatives: one exact optimum has `q_N>q_R`, and a
+  second has `q_N<q_R`; neither monotonicity restriction is sound.
+
+- 240,764 exact opened coarsening/price cases over 37,904 bins.
+- 195 sealed cases across eight unseen `(P,n)` families through `P=65,537`.
+- Exact enumeration of every latent support and affine-regret intersection
+  matched the closed law; a zero-import audit reconstructed every opened case.
+- Preserved negative: at all-zero gain the minimax action is not unique; the
+  checker now distinguishes value optimality from strict-straddle uniqueness.
+
+- 32,542 exact first-passage price settings across 432 opened/unseen families.
+- Maximum of two stopping supports per draw, including all endpoints.
+- Exact stopped distributions, terminal mass, moments, and Bellman value
+  matched; an independent implementation reconstructed every aggregate.
+- Five complete-tree transfers included `P=6,400` and
+  `P=439,243,762,050,048` without catalogue enumeration.
+- Preserved implementation negatives: the initial `H=0` classification and a
+  zero-probability direct-check transition were wrong and are now regression
+  tested.
+
+- Full explicit height-three catalogue: 1,088,430 ambient parents and 1,326
+  fixed parents; every support cell matched.
+- Five complete-tree cases, including sealed arity and depth.
+- 756 synthetic involutions and 84 preserved `F=0` refusal controls.
+- 88 policy families and 1,810 exact boundary/chamber prices.
+- Independent constructive catalogue, recurrence, Bellman, fixed-budget, and
+  hinge reconstruction with zero primary imports.
+- Preserved negative: frozen adjacent-tie prediction fails at
+  `P=1,H=2,eta=0`.
+- Six targeted regressions passed, including unseen `q=4,h=4` transfer.
+- Negative price is refused; immediate stopping and all exact ties are tested.
+
+Strongest rival explanation: the policy law may be a direct classical
+occupancy-stopping corollary. That would reduce novelty but not invalidate the
+exact complement-involution reduction or executable recurrence-to-policy map.
+
+## Next decisive test
+
+Priority: **prove a certified constraint-generation law**.
+
+The fixed-interior chamber prediction is prospectively falsified and must not
+be rescued. Derive an exact oracle for the maximally violated omitted support,
+bound the number of added constraints, and freeze a new unseen algebraic family
+before testing it. The executable target is endpoint relaxation plus dynamic
+constraint addition and a global no-violation certificate, not another fixed
+coarsening rule.

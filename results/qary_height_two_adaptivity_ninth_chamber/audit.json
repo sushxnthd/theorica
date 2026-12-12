@@ -1,0 +1,11 @@
+{
+  "bellman_states": 3606373,
+  "entries_reconstructed": 760,
+  "excluded_scope_controls": 1,
+  "grid_sha256": "57587437d45558794275ce79327ae3e50907683379e23c5b6b503c6c439b5026",
+  "primary_imported": false,
+  "schema": "theorica.qary-height-two-adaptivity-ninth-chamber-audit/1",
+  "sealed_cases": 5,
+  "status": "passed",
+  "transition_states": 3541476
+}

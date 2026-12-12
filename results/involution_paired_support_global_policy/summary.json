@@ -1,0 +1,15 @@
+{
+  "claim_scope": "exact support, uniform conditional classes, unit discovery reward, finite horizon, nonnegative linear price",
+  "complete_tree_cases": 5,
+  "exact_price_settings": 1810,
+  "explicit_fixed_parents": 1326,
+  "f_zero_refusal_controls": 84,
+  "frozen_prediction": "FALSIFIED_AT_P1_ZERO_PRICE",
+  "protocol_sha256": "7737a6019c8bfffc21ed1993e4c7f6739dd3ea0f2118418a7d1d7d61089e0016",
+  "raw_results_sha256": "bc3b14eb7fbfde5e2f726554a5556d20ecd7a1c43469c56f60b71a9bc7cfc3f8",
+  "sealed_arity_pairs": 6400,
+  "sealed_depth_pairs": 439243762050048,
+  "status": "REFORMULATED_PASS",
+  "synthetic_involutions": 756,
+  "unique_policy_cases": 88
+}

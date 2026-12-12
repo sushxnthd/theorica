@@ -1,0 +1,45 @@
+{
+  "active_supports": {
+    "10": [
+      2,
+      3,
+      9
+    ],
+    "11": [
+      2,
+      3,
+      10
+    ],
+    "12": [
+      2,
+      3,
+      11
+    ],
+    "6": [
+      1,
+      5
+    ],
+    "7": [
+      1,
+      2,
+      6
+    ],
+    "8": [
+      1,
+      2,
+      7
+    ],
+    "9": [
+      1,
+      2,
+      8
+    ]
+  },
+  "cases_verified": 7,
+  "first_transition": "P=9->{1,2,8}; P=10->{2,3,9}",
+  "production_imports": [],
+  "prospective_cases_verified": 5,
+  "protocol_commit": "8998a72f1da657e83b55c3fb5cf50337845ce5fa",
+  "sealed_holdouts_opened": false,
+  "status": "PASS_INDEPENDENT_FALSIFICATION_AUDIT"
+}

@@ -1,0 +1,45 @@
+{
+  "cases": [
+    {
+      "dual_budget_counts": {
+        "L=12,B=13": 289311,
+        "L=4,B=5": 6175,
+        "L=8,B=9": 258126
+      },
+      "dynamic_programming_checks_passed": true,
+      "fixed_classes": 40116600,
+      "frontier_classes": 16383,
+      "nonempty_joint_cells": 106,
+      "q": 28
+    },
+    {
+      "dual_budget_counts": {
+        "L=12,B=13": 1012924,
+        "L=4,B=5": 8386,
+        "L=8,B=9": 531466
+      },
+      "dynamic_programming_checks_passed": true,
+      "fixed_classes": 155117520,
+      "frontier_classes": 32767,
+      "nonempty_joint_cells": 121,
+      "q": 30
+    },
+    {
+      "dual_budget_counts": {
+        "L=12,B=13": 3237377,
+        "L=4,B=5": 11145,
+        "L=8,B=9": 1032213
+      },
+      "dynamic_programming_checks_passed": true,
+      "fixed_classes": 601080390,
+      "frontier_classes": 65535,
+      "nonempty_joint_cells": 137,
+      "q": 32
+    }
+  ],
+  "overall_passed": true,
+  "production_imports": 0,
+  "protocol_commit": "0a318bd436cd3ac0db1d920d8d1d96b2dc5022fd",
+  "schema": "theorica.height-two-complement-fixed-joint-frontier-audit/1",
+  "small_arities_exhaustively_checked_through_q": 12
+}

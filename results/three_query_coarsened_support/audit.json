@@ -1,0 +1,18 @@
+{
+  "endpoint_optimum": "147/5200",
+  "full_optimum": "4872/172315",
+  "opened_cases": 2652,
+  "opened_intervals": 110,
+  "preceding_certificate_digest": "0ee754855d81761b26dd8904ae020da2344f2a0538cad81c018dcfb93694f348",
+  "production_imports": [],
+  "sealed_holdouts_opened": false,
+  "status": "PASS_INDEPENDENT_COUNTEREXAMPLE_AUDIT",
+  "strict_gap": "63/13785200",
+  "witness": [
+    7,
+    6,
+    1,
+    6,
+    "1/13"
+  ]
+}
