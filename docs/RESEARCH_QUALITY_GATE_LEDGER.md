@@ -12,6 +12,20 @@ This ledger separates mathematical validity inside the frozen quotient from
 field-level significance and novelty. No acceptance or broad-impact claim is
 implied.
 
+## 2026-12-13 — exact second-pivot envelope and phase transition
+
+| Gate | Status | Current evidence | Consequence / next decisive test |
+|---|---|---|---|
+| Significance | PASS for an executable bounded theorem | After the first exchange pivot, the exact omitted-state violation is a closed rational envelope with strictly decreasing forward differences.  It replaces an `O(P)` scan by an exact `O(1)` second-pivot rule in the certified chamber. | The result changes the executable planner at its second pivot, but makes no claim about later pivots or deployed prevalence. |
+| Competitive | UNKNOWN | The theorem and prospective phase transition are exact, but have not yet been compared with the strongest directly relevant exchange/cutting-plane pivot laws. | Conduct a focused primary-source audit of whether this family-specific closed pivot law or an equivalent sensitivity formula is known. |
+| Evidence | PASS for the frozen bounded claim | Protocol commit `cfcb335a...d2101` preceded all `P=122..129` LP traces.  All eight frozen first/second pivots matched; every interior envelope value equalled the exact solver violation; all global second maximizers were unique; an independent zero-planner-import checker verified 16 primal/dual certificates and every omitted violation.  Primary SHA-256 `1b0a41be...df0fa`; audit SHA-256 `962b88f9...6ffe9`. | Stress the symbolic rule on a separately frozen family or derive the exact residue-dependent breakpoint sequence; do not infer a later-pivot law from this result. |
+
+The midpoint heuristic first fails in the frozen block at `P=124`: it predicts
+`21`, while the exact difference changes sign around `22` and the unique
+global second pivot is `22`.  The same shift persists through `P=126` and
+resets at `P=127`.  The previously falsified transient staircase remains
+closed; it is not revived by this second-pivot theorem.
+
 ## 2026-12-13 — prospective transient-staircase falsification
 
 | Gate | Status | Current evidence | Consequence / next decisive test |
