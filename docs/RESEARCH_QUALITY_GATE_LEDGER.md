@@ -12,6 +12,19 @@ This ledger separates mathematical validity inside the frozen quotient from
 field-level significance and novelty. No acceptance or broad-impact claim is
 implied.
 
+## 2026-12-13 — adjacent-denominator price phase transition
+
+| Gate | Status | Current evidence | Consequence / next decisive test |
+|---|---|---|---|
+| Significance | PASS for an exact instability boundary | On the prospectively frozen `P=241..246` block, changing `eta=1/(2P-2)` to `1/(2P-1)` preserves the first pivot but moves the second by at least 37; the next denominator increment moves the first pivot by at least 78.  At `P=241` the exact price gaps are only `1/230880` and `1/231842`, forcing pivot-to-price ratios of at least `8,542,560` and `18,083,676`. | Price regime is decision-critical hidden state: the first pivot cannot certify the next pivot across an adjacent price chamber.  A planner must select an exact regime rule or recompute/refuse. |
+| Competitive | UNKNOWN | This is an exact prospective parametric-LP separation, but equivalence to known basis-instability or cutting-plane sensitivity results has not been ruled out. | Compare the separation and executable refusal consequence with primary parametric-LP and exchange-method literature before claiming novelty. |
+| Evidence | PASS for the frozen bounded claim | Protocol commit `4f4decd2...e9465c` preceded all 18 exact traces.  All pivots were unique and matched; an independent zero-primary-import checker validated 36 primal/dual certificates, all 8,640 omitted violations, every maximizer, and both exact sensitivity bounds.  Primary SHA-256 `13a3a207...25c71b`; audit SHA-256 `ec52136c...f638c`. | Derive symbolic all-`P` chamber conditions for the `k=-2` and `k=0` laws or find the smallest counterexample; do not extrapolate the finite block. |
+
+This result falsifies local robustness of the radical second-pivot law across
+adjacent denominator prices without invalidating that law inside its certified
+`k=-1` chamber.  Later pivots and practical perturbation prevalence remain
+unknown.
+
 ## 2026-12-13 — residue-dependent radical second-pivot law
 
 | Gate | Status | Current evidence | Consequence / next decisive test |
