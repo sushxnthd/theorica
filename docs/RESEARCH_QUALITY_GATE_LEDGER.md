@@ -1,6 +1,6 @@
 # THEORICA research-quality gate ledger
 
-Last updated: 2026-12-12 UTC
+Last updated: 2026-12-13 UTC
 
 Active kernel: coarsened-observation paired-support minimax planning.
 
@@ -11,6 +11,18 @@ Draft PR: #13.
 This ledger separates mathematical validity inside the frozen quotient from
 field-level significance and novelty. No acceptance or broad-impact claim is
 implied.
+
+## 2026-12-13 — prospective transient-staircase falsification
+
+| Gate | Status | Current evidence | Consequence / next decisive test |
+|---|---|---|---|
+| Significance | PASS for an exact impossibility boundary | The frozen `[k+1,3,4,...,k]` exchange-path mechanism failed in all six unseen `P=19..24` cases. At `P=22` the unique-maximizer path is `[7,4,6]`: it is non-monotone, state `4` is transient, and intermediate state `5` is never selected, although the final active support is `{6,7,21}`. | Final support and distance do not determine the exchange path. Do not use a contiguous-staircase iteration estimator. |
+| Competitive | UNKNOWN | This run establishes exact algebraic evidence and an executable failure boundary, but does not yet compare the pivot law against the strongest exchange/cutting-plane theory. | Derive the second-iteration violation envelope before conducting a focused primary-source novelty audit. |
+| Evidence | PASS for the frozen bounded claim | The protocol was committed before opening `P=19..24`; all selected maximizers were unique; all terminal values equalled the full exact optimum; a zero-primary-import audit reconstructed six complete rational traces. Primary SHA-256 `acfb6883...45f97`; audit SHA-256 `e958a00d...19aac`. | Seek a symbolic breakpoint law for the second maximizer and test it on a separately frozen block. |
+
+The active-support staircase `{k,k+1,P-1}` survived all six cases, but the
+predicted transient count and sequence did not.  No three-addition theorem or
+asymptotic claim is made from the observed constant count on these blocks.
 
 ## Current central result
 
