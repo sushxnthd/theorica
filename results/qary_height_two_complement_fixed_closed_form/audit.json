@@ -1,0 +1,42 @@
+{
+  "cases": [
+    {
+      "all_shape_stream_sha256": "923d7c52962065082d81b161233e1a0bd0b9e5e263262dc77befc15498874b97",
+      "expected_fixed": 70,
+      "expected_total": 12870,
+      "explicit_complement_fixed_shapes": 70,
+      "explicit_shapes_visited": 12870,
+      "fixed_shape_stream_sha256": "19b264218be6caa7d2878e58f7f9fb55e123403612044892b2ba6f80640dc5fa",
+      "height": 2,
+      "passed": true,
+      "q": 8
+    },
+    {
+      "all_shape_stream_sha256": "788495105895c478a4cd46aaf06ba66b3e4a9af2655e90351a765d1e30dc8a7d",
+      "expected_fixed": 0,
+      "expected_total": 48620,
+      "explicit_complement_fixed_shapes": 0,
+      "explicit_shapes_visited": 48620,
+      "fixed_shape_stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "height": 2,
+      "passed": true,
+      "q": 9
+    },
+    {
+      "all_shape_stream_sha256": "0ff6f22b6cc1d0e1454e32a1fb8e1cef193162860aafe0a6f6aa6bd4d52aac94",
+      "expected_fixed": 252,
+      "expected_total": 184756,
+      "explicit_complement_fixed_shapes": 252,
+      "explicit_shapes_visited": 184756,
+      "fixed_shape_stream_sha256": "002455731dd25da6c0248467969b9935095aad7458557690bcfb5618ba72fdaa",
+      "height": 2,
+      "passed": true,
+      "q": 10
+    }
+  ],
+  "method": "explicit unordered child-type multisets; zero production imports",
+  "overall_passed": true,
+  "protocol_commit": "794efc52d4babe622283d09572c927af7a22cff1",
+  "schema": "theorica.height-two-complement-fixed-explicit-audit/1",
+  "total_explicit_shapes_visited": 246246
+}

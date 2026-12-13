@@ -1,0 +1,61 @@
+{
+  "bijection": "weak compositions of q/2 into q/2+1 parts",
+  "cases": [
+    {
+      "all_images_complement_fixed": true,
+      "all_rank_round_trips_passed": true,
+      "ambient_shape_classes": 12870,
+      "height": 2,
+      "indexed_fixed_shape_classes": 70,
+      "q": 8,
+      "rank_max": 69,
+      "rank_min": 0,
+      "rank_shape_stream_sha256": "fe85fb0c0911c4606b06a202bfff29324e9d4955f165538bdaeaa5d20b8dae1a",
+      "role": "regression"
+    },
+    {
+      "all_images_complement_fixed": true,
+      "all_rank_round_trips_passed": true,
+      "ambient_shape_classes": 184756,
+      "height": 2,
+      "indexed_fixed_shape_classes": 252,
+      "q": 10,
+      "rank_max": 251,
+      "rank_min": 0,
+      "rank_shape_stream_sha256": "ee70c3e14b1688d6e76b6e1e7881a64ef2cc7cdd798f7e60b5e5b566d8c32dd2",
+      "role": "regression"
+    },
+    {
+      "all_images_complement_fixed": true,
+      "all_rank_round_trips_passed": true,
+      "ambient_shape_classes": 2704156,
+      "height": 2,
+      "indexed_fixed_shape_classes": 924,
+      "q": 12,
+      "rank_max": 923,
+      "rank_min": 0,
+      "rank_shape_stream_sha256": "c252f12493862cb4cc995ad88376d7bef869ea9419b3482f33e03620424b7662",
+      "role": "sealed-exhaustive-holdout"
+    },
+    {
+      "all_images_complement_fixed": true,
+      "all_rank_round_trips_passed": true,
+      "ambient_shape_classes": 40116600,
+      "height": 2,
+      "indexed_fixed_shape_classes": 3432,
+      "q": 14,
+      "rank_max": 3431,
+      "rank_min": 0,
+      "rank_shape_stream_sha256": "51adec86488629c42f9277302e35ae6498f77093539f730d6bc9f7450d3f25b7",
+      "role": "sealed-indexing-holdout"
+    }
+  ],
+  "odd_q_boundary": {
+    "predicted_fixed_shape_classes": 0,
+    "q": 11
+  },
+  "overall_passed": true,
+  "protocol_commit": "043c9f23de9252679255742f87c968b3300fc3e3",
+  "ranking": "lexicographic combinatorial rank of q/2 bars among q slots",
+  "schema": "theorica.height-two-complement-fixed-indexing/1"
+}

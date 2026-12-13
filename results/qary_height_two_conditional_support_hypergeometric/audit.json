@@ -1,0 +1,107 @@
+{
+  "falsifications": [],
+  "method": "coordinate dynamic programming with exact rational moments",
+  "production_imports": 0,
+  "schema_version": 1,
+  "sealed_rows": [
+    {
+      "conditional_total": 269128937220,
+      "mean": [
+        441,
+        41
+      ],
+      "q": 42,
+      "row_digest": "9d4b9194639b592e8da4e4b8d86ed1a19fe409fb43ea65d2c31def749c5b70d4",
+      "t": 0,
+      "variance": [
+        4410,
+        1681
+      ]
+    },
+    {
+      "conditional_total": 84672315,
+      "mean": [
+        231,
+        31
+      ],
+      "q": 42,
+      "row_digest": "969d1285b082679b1cb1c8a112eca7bfcc23138ce98767982aff0519f9b53626",
+      "t": 10,
+      "variance": [
+        1540,
+        961
+      ]
+    },
+    {
+      "conditional_total": 21,
+      "mean": [
+        1,
+        1
+      ],
+      "q": 42,
+      "row_digest": "3db4e2d15128484c18e33cde50510caf0a36044278b0f9e265f49f31e9bb1ee0",
+      "t": 20,
+      "variance": [
+        0,
+        1
+      ]
+    },
+    {
+      "conditional_total": 113380261800,
+      "mean": [
+        207,
+        20
+      ],
+      "q": 46,
+      "row_digest": "688892cc548a914f6045f9241a02253f1c2e071749e46a5c2bad27c3ac79f1b7",
+      "t": 5,
+      "variance": [
+        12903,
+        5200
+      ]
+    },
+    {
+      "conditional_total": 376740,
+      "mean": [
+        69,
+        14
+      ],
+      "q": 46,
+      "row_digest": "2beedeb76589d73264fa4d9290cd424c7cc7bd448b72351fb3a06b4d1ba284a1",
+      "t": 17,
+      "variance": [
+        1265,
+        1764
+      ]
+    },
+    {
+      "conditional_total": 151584480450,
+      "mean": [
+        425,
+        41
+      ],
+      "q": 50,
+      "row_digest": "5616ffd936916f67ec62f665091c1e0a60ec190f7d0db0d6776c0e86d1c69f0a",
+      "t": 8,
+      "variance": [
+        4080,
+        1681
+      ]
+    },
+    {
+      "conditional_total": 25,
+      "mean": [
+        1,
+        1
+      ],
+      "q": 50,
+      "row_digest": "b022d439d70bbd7c48638504f94de6a5d91eb216409998615123bfba895f6287",
+      "t": 24,
+      "variance": [
+        0,
+        1
+      ]
+    }
+  ],
+  "status": "passed"
+}

@@ -1,0 +1,177 @@
+{
+  "cases": [
+    {
+      "all_rank_round_trips_passed": true,
+      "budget_counts": {
+        "11": 352716,
+        "5": 3147,
+        "7": 30372,
+        "9": 139272
+      },
+      "fixed_classes": 705432,
+      "full_catalogue_stream_sha256": "9324536bcaf2e14ac0f9a0fe28b2833c98eb36f1378ece553e51a28514d1f443",
+      "half_catalogue_budget": 11,
+      "histogram_symmetric": true,
+      "m": 11,
+      "mean_distinct_child_types": {
+        "denominator": 2,
+        "numerator": 23
+      },
+      "q": 22,
+      "selected_budget_stream_sha256": {
+        "11": "c49b540652271d466c25887afc3c060d113028b825c0f301f445a06e48247671",
+        "5": "0868fea2bd24f3b5c39e32a51a3bab4035ae87aee4fb359c265c9bd4b414cb26",
+        "7": "e873c3d654297d47b80f600400433e267c905b72419fcb7645824206fddf0abb",
+        "9": "3da9c7093a84f21ee5583049657bacd5e98cbf42f21ec25824f9cc0dd9e7946f"
+      },
+      "support_histogram": [
+        1,
+        11,
+        110,
+        550,
+        2475,
+        7425,
+        19800,
+        39600,
+        69300,
+        97020,
+        116424,
+        116424,
+        97020,
+        69300,
+        39600,
+        19800,
+        7425,
+        2475,
+        550,
+        110,
+        11,
+        1
+      ],
+      "variance_distinct_child_types": {
+        "denominator": 84,
+        "numerator": 461
+      }
+    },
+    {
+      "all_rank_round_trips_passed": true,
+      "budget_counts": {
+        "12": 1352078,
+        "5": 4501,
+        "7": 52901,
+        "9": 297926
+      },
+      "fixed_classes": 2704156,
+      "full_catalogue_stream_sha256": "517cf280d67f42886d135092fd9d8b6bdb6634a817880ae1f67d51c7563b5371",
+      "half_catalogue_budget": 12,
+      "histogram_symmetric": true,
+      "m": 12,
+      "mean_distinct_child_types": {
+        "denominator": 2,
+        "numerator": 25
+      },
+      "q": 24,
+      "selected_budget_stream_sha256": {
+        "12": "238c1be4f77c81c6e424f0f5a4ecdb7e4fe7147344e7fc03d7d657916e78ff3f",
+        "5": "63bc54d2088c6bc9eb39447598404d41b75db14948de65811b034e63aa18b989",
+        "7": "27bfd9b3cffe066ecbed590775812d7df0b6d4f4c9ff71f0c482bc97c9e73206",
+        "9": "e5080e6c3c8c03252e2fa6abdca38e63193eb938f9dc079ac9a483a039fe3b30"
+      },
+      "support_histogram": [
+        1,
+        12,
+        132,
+        726,
+        3630,
+        12100,
+        36300,
+        81675,
+        163350,
+        261360,
+        365904,
+        426888,
+        426888,
+        365904,
+        261360,
+        163350,
+        81675,
+        36300,
+        12100,
+        3630,
+        726,
+        132,
+        12,
+        1
+      ],
+      "variance_distinct_child_types": {
+        "denominator": 92,
+        "numerator": 551
+      }
+    },
+    {
+      "all_rank_round_trips_passed": true,
+      "budget_counts": {
+        "13": 5200300,
+        "5": 6254,
+        "7": 88050,
+        "9": 599275
+      },
+      "fixed_classes": 10400600,
+      "full_catalogue_stream_sha256": "9f3f33db18634e3717aa2c01ac826cd57fbea84ebdbb1b9459764154d5bc90a5",
+      "half_catalogue_budget": 13,
+      "histogram_symmetric": true,
+      "m": 13,
+      "mean_distinct_child_types": {
+        "denominator": 2,
+        "numerator": 27
+      },
+      "q": 26,
+      "selected_budget_stream_sha256": {
+        "13": "8e9c8cd79d2bb4def5f0f30a17a0f7b42634bf28c9ba0c1467c84a0626634134",
+        "5": "feb0c8f214f488c0a9be3daafa5bad1cdc5e630f5a547478fcd78be278e87b80",
+        "7": "5cf584a8f52d0fe3f6895bec34a00b1afab2d1bc50c6a675dd5fae27bb2fd0ca",
+        "9": "f9860b3b27c7acbe96618439988d87795838e66d0f4b9e90f208610fc244e863"
+      },
+      "support_histogram": [
+        1,
+        13,
+        156,
+        936,
+        5148,
+        18876,
+        62920,
+        157300,
+        353925,
+        637065,
+        1019304,
+        1359072,
+        1585584,
+        1585584,
+        1359072,
+        1019304,
+        637065,
+        353925,
+        157300,
+        62920,
+        18876,
+        5148,
+        936,
+        156,
+        13,
+        1
+      ],
+      "variance_distinct_child_types": {
+        "denominator": 100,
+        "numerator": 649
+      }
+    }
+  ],
+  "joint_law": {
+    "z=0": "binom(m,r)*binom(m-1,r-1)",
+    "z=1": "binom(m,r)*binom(m-1,r)"
+  },
+  "overall_passed": true,
+  "protocol_commit": "8817fffdf8b177168a0e71475c26d3d8894be3a9",
+  "schema": "theorica.height-two-complement-fixed-support/1",
+  "total_classes_round_tripped": 13810188
+}

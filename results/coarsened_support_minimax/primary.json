@@ -1,0 +1,56 @@
+{
+  "claim": "exact coarsened-support one-query minimax law",
+  "heldout_exact_cases": 195,
+  "heldout_families": [
+    [
+      31,
+      3
+    ],
+    [
+      31,
+      17
+    ],
+    [
+      257,
+      3
+    ],
+    [
+      257,
+      17
+    ],
+    [
+      257,
+      40
+    ],
+    [
+      65537,
+      3
+    ],
+    [
+      65537,
+      17
+    ],
+    [
+      65537,
+      40
+    ]
+  ],
+  "heldout_regimes": {
+    "CONTINUE": 74,
+    "RANDOMIZE": 63,
+    "STOP": 58
+  },
+  "opened_bins": 37904,
+  "opened_exact_cases": 240764,
+  "opened_regimes": {
+    "CONTINUE": 72956,
+    "RANDOMIZE": 97428,
+    "STOP": 70380
+  },
+  "regimes": {
+    "CONTINUE": 73030,
+    "RANDOMIZE": 97491,
+    "STOP": 70438
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,11 @@
+{
+  "bellman_states": 4088126,
+  "entries_reconstructed": 800,
+  "excluded_scope_collisions": 1,
+  "grid_sha256": "ae91f85c6f5435653d8bcc2ac7731e348601b806cbc7b165eb7a8be11b9dff8b",
+  "independence": "zero-primary-import backward Bellman and recursive transition rows",
+  "schema": "theorica.qary-height-two-adaptivity-seventh-chamber-audit/1",
+  "sealed_cases": 5,
+  "status": "passed",
+  "transition_row_states": 4017433
+}

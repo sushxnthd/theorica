@@ -1,0 +1,213 @@
+{
+  "cases": [
+    {
+      "complement_fixed_shape_classes": 23,
+      "height": 4,
+      "leaf_count": 16,
+      "lineage": [
+        {
+          "complement_fixed_shape_classes": 0,
+          "height": 0,
+          "total_shape_classes": 2
+        },
+        {
+          "complement_fixed_shape_classes": 1,
+          "height": 1,
+          "total_shape_classes": 3
+        },
+        {
+          "complement_fixed_shape_classes": 2,
+          "height": 2,
+          "total_shape_classes": 6
+        },
+        {
+          "complement_fixed_shape_classes": 5,
+          "height": 3,
+          "total_shape_classes": 21
+        },
+        {
+          "complement_fixed_shape_classes": 23,
+          "height": 4,
+          "total_shape_classes": 231
+        }
+      ],
+      "lineage_sha256": "dc18e553786df24f6e26eea2ca3f9df383a74391940f7c54cebe494ee199c1c7",
+      "q": 2,
+      "total_shape_classes": 231
+    },
+    {
+      "complement_fixed_shape_classes": 380,
+      "height": 5,
+      "leaf_count": 32,
+      "lineage": [
+        {
+          "complement_fixed_shape_classes": 0,
+          "height": 0,
+          "total_shape_classes": 2
+        },
+        {
+          "complement_fixed_shape_classes": 1,
+          "height": 1,
+          "total_shape_classes": 3
+        },
+        {
+          "complement_fixed_shape_classes": 2,
+          "height": 2,
+          "total_shape_classes": 6
+        },
+        {
+          "complement_fixed_shape_classes": 5,
+          "height": 3,
+          "total_shape_classes": 21
+        },
+        {
+          "complement_fixed_shape_classes": 23,
+          "height": 4,
+          "total_shape_classes": 231
+        },
+        {
+          "complement_fixed_shape_classes": 380,
+          "height": 5,
+          "total_shape_classes": 26796
+        }
+      ],
+      "lineage_sha256": "18adb4e4d59cafa336bea3f64b593a95a6282cac064a7c78a79d0267702b1334",
+      "q": 2,
+      "total_shape_classes": 26796
+    },
+    {
+      "complement_fixed_shape_classes": 85598,
+      "height": 6,
+      "leaf_count": 64,
+      "lineage": [
+        {
+          "complement_fixed_shape_classes": 0,
+          "height": 0,
+          "total_shape_classes": 2
+        },
+        {
+          "complement_fixed_shape_classes": 1,
+          "height": 1,
+          "total_shape_classes": 3
+        },
+        {
+          "complement_fixed_shape_classes": 2,
+          "height": 2,
+          "total_shape_classes": 6
+        },
+        {
+          "complement_fixed_shape_classes": 5,
+          "height": 3,
+          "total_shape_classes": 21
+        },
+        {
+          "complement_fixed_shape_classes": 23,
+          "height": 4,
+          "total_shape_classes": 231
+        },
+        {
+          "complement_fixed_shape_classes": 380,
+          "height": 5,
+          "total_shape_classes": 26796
+        },
+        {
+          "complement_fixed_shape_classes": 85598,
+          "height": 6,
+          "total_shape_classes": 359026206
+        }
+      ],
+      "lineage_sha256": "a903949ffb3da456e23db6af9c89035c55a85c43bd37b241fe6c78c131e44be1",
+      "q": 2,
+      "total_shape_classes": 359026206
+    },
+    {
+      "complement_fixed_shape_classes": 6,
+      "height": 2,
+      "leaf_count": 16,
+      "lineage": [
+        {
+          "complement_fixed_shape_classes": 0,
+          "height": 0,
+          "total_shape_classes": 2
+        },
+        {
+          "complement_fixed_shape_classes": 1,
+          "height": 1,
+          "total_shape_classes": 5
+        },
+        {
+          "complement_fixed_shape_classes": 6,
+          "height": 2,
+          "total_shape_classes": 70
+        }
+      ],
+      "lineage_sha256": "6a9312b134ca28cbaaf078b89d4f54407888d07189eb54f6daafb8bc5748470c",
+      "q": 4,
+      "total_shape_classes": 70
+    },
+    {
+      "complement_fixed_shape_classes": 20,
+      "height": 2,
+      "leaf_count": 36,
+      "lineage": [
+        {
+          "complement_fixed_shape_classes": 0,
+          "height": 0,
+          "total_shape_classes": 2
+        },
+        {
+          "complement_fixed_shape_classes": 1,
+          "height": 1,
+          "total_shape_classes": 7
+        },
+        {
+          "complement_fixed_shape_classes": 20,
+          "height": 2,
+          "total_shape_classes": 924
+        }
+      ],
+      "lineage_sha256": "04b853ddc0f99d53b9632909a1c50075fe6d1055037f7af9f71dc7f62d89e4ed",
+      "q": 6,
+      "total_shape_classes": 924
+    },
+    {
+      "complement_fixed_shape_classes": 0,
+      "height": 4,
+      "leaf_count": 81,
+      "lineage": [
+        {
+          "complement_fixed_shape_classes": 0,
+          "height": 0,
+          "total_shape_classes": 2
+        },
+        {
+          "complement_fixed_shape_classes": 0,
+          "height": 1,
+          "total_shape_classes": 4
+        },
+        {
+          "complement_fixed_shape_classes": 0,
+          "height": 2,
+          "total_shape_classes": 20
+        },
+        {
+          "complement_fixed_shape_classes": 0,
+          "height": 3,
+          "total_shape_classes": 1540
+        },
+        {
+          "complement_fixed_shape_classes": 0,
+          "height": 4,
+          "total_shape_classes": 609896980
+        }
+      ],
+      "lineage_sha256": "0a5850c790e49f55c020ea9df7aab52ff48375fe94c8d4c80bcb7997d7a37ed0",
+      "q": 3,
+      "total_shape_classes": 609896980
+    }
+  ],
+  "method": "involution-fixed multiset recurrence",
+  "overall_passed": true,
+  "protocol_commit": "41f8d75a6781a22f48e573ae1831e4964d8cb289",
+  "schema": "theorica.complement-fixed-shape-recurrence/1"
+}

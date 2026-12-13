@@ -1,0 +1,105 @@
+{
+  "cases": [
+    {
+      "canonical_shape_set_sha256": "0cc284c02beb6028543b23abf1967dfbe8b23ac31642822e107d69c3e9cfa581",
+      "global_classes_regenerated": 12870,
+      "mean_central_multiplicity": "16/9",
+      "partition_and_moments_matched": true,
+      "q": 16,
+      "stratum_counts": [
+        6435,
+        3432,
+        1716,
+        792,
+        330,
+        120,
+        36,
+        8,
+        1
+      ],
+      "stratum_stream_sha256": [
+        "dbc03b3cca24e3b42585b841db265d96c439f99745f3feaf88b5a508b2fbb202",
+        "f8a2b4e8bbe1a6c3f0bbf5d64701ceffc1fad01da7714d9da317282529469d85",
+        "e0e239531bcd442cddd0bb0b5d1b292374f1eb376839d795b15940f9d0ae3254",
+        "c19bc396a19778d66c25b21a4babd91108dfa2259f6048105b1e622f8c790f68",
+        "258a0a16ba139e6905345074b0a12f897babb9bc4c5d809dd48c65858db5d52c",
+        "3ac9fcd59056b999361ccfadebf3dafb2b92cb56b3b756b1db0f379a91adb7e3",
+        "397d1a1d3cbc44360907db2be2c1cacca91cacc96c18c92f1b2d180a7f7ef522",
+        "bdeda95e3965ed3bba463a6a0ad1bb0f1e63e579ed1cdcbcf187ed43c76a3b4d",
+        "2fbb0d1c65ad921c2d0ef01d42173127121e03d52404f0fcfb431bfd1b315a9d"
+      ],
+      "variance_central_multiplicity": "2176/405"
+    },
+    {
+      "canonical_shape_set_sha256": "107b9eb6305af079a309972206ef0769eac2bac143ac4e6790b7fb56a7f1e7d9",
+      "global_classes_regenerated": 48620,
+      "mean_central_multiplicity": "9/5",
+      "partition_and_moments_matched": true,
+      "q": 18,
+      "stratum_counts": [
+        24310,
+        12870,
+        6435,
+        3003,
+        1287,
+        495,
+        165,
+        45,
+        9,
+        1
+      ],
+      "stratum_stream_sha256": [
+        "a9973ff5cace2a2fbd732750f730c95019661033fbaa5a5242250f1753677c1d",
+        "1e9bd3ac75211ec7c2c4f6bb7f7c66a68b4d867d53f70df01767986b8bf03a88",
+        "f5c1925306956493d95d3c6ec8cb3486dd2985427c9f06604a4bbadbdd433a12",
+        "3ac8f1966ecec7675404c44a18ae740414d37b1ec15ecaabd35f40fa4546e863",
+        "4bcffeae0367ebf2b0498b15d728f2ea295d1e21f68868034cd54bd6d4c557a8",
+        "313ac8c77bf64adf88cca4892e60e301f90ac67e10a8a48c280ca63b6edc9a75",
+        "ea33ffc6a07c2ea8c2ba3f5ca9d5f39516b20d407fd4594d6f0fce98af3e33b6",
+        "6fc1102dc51033a748672b1c6c403ccf4083da65c23350b09365e6691a371a8c",
+        "b57c113319c29382ec04947e956adf8534511c9cf96ab8996b4e5cc01e8b1b61",
+        "74ee2a6e8988b5e8b7e420ee20e6d43ee9d2d4040b1c3a0f6f32b5cf78d24949"
+      ],
+      "variance_central_multiplicity": "1539/275"
+    },
+    {
+      "canonical_shape_set_sha256": "1d3a375dbc62ecc6a175310ecc0ee2ba16f28e9da075e5daeedf9e7b0e125f8b",
+      "global_classes_regenerated": 184756,
+      "mean_central_multiplicity": "20/11",
+      "partition_and_moments_matched": true,
+      "q": 20,
+      "stratum_counts": [
+        92378,
+        48620,
+        24310,
+        11440,
+        5005,
+        2002,
+        715,
+        220,
+        55,
+        10,
+        1
+      ],
+      "stratum_stream_sha256": [
+        "242ba4200eb9c8eb180524cfbad0a68773c217484d9961b40435489af556624a",
+        "81e7dfb2a68c95622529358b6968368f5d52d400a16976f6e25175ea2e1af35d",
+        "32f3d69c0d20c6b1b38d28d0ba1385df2e587f1d28677001edf41480d6e14167",
+        "a3bd15ee554e9b8b85e52014dfb5164ccd14708230088cfc92e8b2df03b870bf",
+        "fe26ab18473996740bd765578c196e2ebabd9dfed7a45bc0e273dab92db2fe32",
+        "22b747bd0f67b90d79d99b4dda4eb5817cdb4533e04a151799f0aa0609481e47",
+        "15a89e6ee1741b4ffafd3eddbc9f32f9b8ed12628b71d624ebaa96a28016913f",
+        "bc9a9315d8e5388c22a89c314c257cc7233f859b42125aebe71e91ef617438e8",
+        "b506a79a969b9349d5cf0a8b3b4702af7505ebd0fc7575f785e44cf463c68814",
+        "af3989111d0f48b5ebd39eac15e1fab803e1e24dce2a8a2e8cbfb0c3a6b50fc8",
+        "9a89dc2aac2229d31e4e77ae6ce10130c5a2e42a4a318845ee6cf5d46b7ac42d"
+      ],
+      "variance_central_multiplicity": "700/121"
+    }
+  ],
+  "overall_passed": true,
+  "production_imports": 0,
+  "protocol_commit": "b9e4447eaae7a7484604199f3ec129b35d7896ec",
+  "schema": "theorica.height-two-complement-fixed-stratified-audit/1",
+  "total_fixed_classes_regenerated": 246246
+}

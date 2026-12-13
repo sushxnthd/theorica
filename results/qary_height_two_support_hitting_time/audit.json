@@ -1,0 +1,90 @@
+{
+  "falsifications": [],
+  "first_hit_checks": 22960,
+  "largest_regression_q": 80,
+  "method": "integer-weight reinforced-path propagation and first-hit differences",
+  "monotonicity_checks": 22140,
+  "preserved_negative": "all four prospectively sealed targets are infeasible inside n<=m",
+  "production_imports": 0,
+  "row_checks": 860,
+  "schema_version": 1,
+  "sealed_cases": [
+    {
+      "best_success": [
+        1,
+        232714176627630544
+      ],
+      "confidence": [
+        1,
+        2
+      ],
+      "feasible": false,
+      "full_support_success": [
+        1,
+        232714176627630544
+      ],
+      "largest_central_mass": null,
+      "least_n": null,
+      "q": 62,
+      "target_support": 31
+    },
+    {
+      "best_success": [
+        335554832057,
+        974281839948214
+      ],
+      "confidence": [
+        9,
+        10
+      ],
+      "feasible": false,
+      "full_support_success": [
+        1,
+        3609714217008132870
+      ],
+      "largest_central_mass": null,
+      "least_n": null,
+      "q": 66,
+      "target_support": 24
+    },
+    {
+      "best_success": [
+        15466424903,
+        9348856484721903786
+      ],
+      "confidence": [
+        1,
+        2
+      ],
+      "feasible": false,
+      "full_support_success": [
+        1,
+        56093138908331422716
+      ],
+      "largest_central_mass": null,
+      "least_n": null,
+      "q": 70,
+      "target_support": 30
+    },
+    {
+      "best_success": [
+        6485348209971775,
+        436532641083906552458
+      ],
+      "confidence": [
+        19,
+        20
+      ],
+      "feasible": false,
+      "full_support_success": [
+        1,
+        873065282167813104916
+      ],
+      "largest_central_mass": null,
+      "least_n": null,
+      "q": 74,
+      "target_support": 28
+    }
+  ],
+  "status": "passed"
+}

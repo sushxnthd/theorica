@@ -1,0 +1,260 @@
+{
+  "audit": {
+    "adaptive_dominance_checks": 660,
+    "exact_tie_states": 3207,
+    "state_checks": 1016441,
+    "strict_gain_cases": 478,
+    "value_checks": 660,
+    "zero_price_checks": 111687
+  },
+  "falsifications": [],
+  "protocol_commit": "5b6042b37cd242a90675744351fc7158c08ec0a7",
+  "schema_version": 1,
+  "sealed_cases": [
+    {
+      "adaptive_gain": [
+        108692777826982790062617964295698577981389583127450121128250405458270339117491,
+        1763135513167550605898916762699684937508609824267871873851283405813421258372000
+      ],
+      "best_fixed_budgets": [
+        49
+      ],
+      "best_fixed_value": [
+        4851,
+        388
+      ],
+      "case": "A",
+      "expected_draws": [
+        1620787704697057018322953912315703815005331074470506538628818935924331635262147,
+        33078022280194012239813883418885886698459957436090091874173292517442021863000
+      ],
+      "expected_final_support": [
+        154720969336216894438565755799792636334089887070602178492469534565664239913,
+        6235239605651729476228268172422672844613857753436646776107318776702423250
+      ],
+      "max_draws": 143,
+      "price": [
+        1,
+        4
+      ],
+      "q": 98,
+      "start_value": [
+        22152430856115096164329744809285831649770735607672415224356538553914214989536491,
+        1763135513167550605898916762699684937508609824267871873851283405813421258372000
+      ],
+      "state_checks": [
+        {
+          "bellman_value": [
+            22152430856115096164329744809285831649770735607672415224356538553914214989536491,
+            1763135513167550605898916762699684937508609824267871873851283405813421258372000
+          ],
+          "discovery_probability": [
+            1,
+            1
+          ],
+          "optimal_actions": [
+            "continue"
+          ],
+          "state": [
+            0,
+            0
+          ]
+        },
+        {
+          "bellman_value": [
+            0,
+            1
+          ],
+          "discovery_probability": [
+            19,
+            89
+          ],
+          "optimal_actions": [
+            "stop"
+          ],
+          "state": [
+            40,
+            30
+          ]
+        }
+      ],
+      "terminal_states": 143
+    },
+    {
+      "adaptive_gain": [
+        0,
+        1
+      ],
+      "best_fixed_budgets": [
+        0
+      ],
+      "best_fixed_value": [
+        0,
+        1
+      ],
+      "case": "B",
+      "expected_draws": [
+        0,
+        1
+      ],
+      "expected_final_support": [
+        0,
+        1
+      ],
+      "max_draws": 0,
+      "price": [
+        3,
+        2
+      ],
+      "q": 102,
+      "start_value": [
+        0,
+        1
+      ],
+      "state_checks": [
+        {
+          "bellman_value": [
+            0,
+            1
+          ],
+          "discovery_probability": [
+            1,
+            1
+          ],
+          "optimal_actions": [
+            "stop"
+          ],
+          "state": [
+            0,
+            0
+          ]
+        }
+      ],
+      "terminal_states": 1
+    },
+    {
+      "adaptive_gain": [
+        89372791217027047056280746938267684474594116901,
+        2727310399448068312388528128294876725634112820000
+      ],
+      "best_fixed_budgets": [
+        31
+      ],
+      "best_fixed_value": [
+        3069,
+        415
+      ],
+      "case": "C",
+      "expected_draws": [
+        10627917887096661939902128428978901404592181152393,
+        342499445512082997369722137041682193451725796000
+      ],
+      "expected_final_support": [
+        98216856639956575845592499049443944622966854391,
+        4950412153620023155259849375728515737285448480
+      ],
+      "max_draws": 77,
+      "price": [
+        2,
+        5
+      ],
+      "q": 106,
+      "start_value": [
+        20258326082557079217466865869196042795248310368901,
+        2727310399448068312388528128294876725634112820000
+      ],
+      "state_checks": [
+        {
+          "bellman_value": [
+            2166558892672781141791319717,
+            1504114766288586557779298625
+          ],
+          "discovery_probability": [
+            43,
+            73
+          ],
+          "optimal_actions": [
+            "continue"
+          ],
+          "state": [
+            20,
+            10
+          ]
+        },
+        {
+          "bellman_value": [
+            0,
+            1
+          ],
+          "discovery_probability": [
+            11,
+            31
+          ],
+          "optimal_actions": [
+            "stop"
+          ],
+          "state": [
+            40,
+            20
+          ]
+        }
+      ],
+      "terminal_states": 77
+    },
+    {
+      "adaptive_gain": [
+        1035953150490874359,
+        195507386995745712160
+      ],
+      "best_fixed_budgets": [
+        11
+      ],
+      "best_fixed_value": [
+        341,
+        221
+      ],
+      "case": "D",
+      "expected_draws": [
+        32119342646224642051,
+        2906703232645217440
+      ],
+      "expected_final_support": [
+        10011062088226418971,
+        1070890664658764320
+      ],
+      "max_draws": 22,
+      "price": [
+        12,
+        17
+      ],
+      "q": 110,
+      "start_value": [
+        23284707487576669363,
+        15039029768903516320
+      ],
+      "state_checks": [
+        {
+          "bellman_value": [
+            0,
+            1
+          ],
+          "discovery_probability": [
+            12,
+            17
+          ],
+          "optimal_actions": [
+            "continue",
+            "stop"
+          ],
+          "state": [
+            13,
+            7
+          ]
+        }
+      ],
+      "terminal_states": 22
+    }
+  ],
+  "status": "passed",
+  "theorem": "exact adaptive support-discovery stopping threshold"
+}

@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "complement_fixed_shape_classes": 23,
+      "half_density_shape_classes": 35,
+      "height": 4,
+      "q": 2,
+      "shape_stream_sha256": "30294eb3a6e4404ac24ffd03f01594bbc641c4a7d86fb4b7b57bf569afc83abe",
+      "total_shape_classes": 231
+    },
+    {
+      "complement_fixed_shape_classes": 380,
+      "half_density_shape_classes": 2682,
+      "height": 5,
+      "q": 2,
+      "shape_stream_sha256": "a06dd95a20036482c5177b1931c0bd441fefeea2d2ae47cb2509df672d951d79",
+      "total_shape_classes": 26796
+    },
+    {
+      "complement_fixed_shape_classes": 6,
+      "half_density_shape_classes": 8,
+      "height": 2,
+      "q": 4,
+      "shape_stream_sha256": "4ec328b42d5b30c94c2a5812afedc4b7c8c2a3019dced9df869ef3a375018a9e",
+      "total_shape_classes": 70
+    }
+  ],
+  "method": "zero-production-import canonical unordered child multisets",
+  "overall_passed": true,
+  "schema": "theorica.recursive-cycle-index-complement-audit/1",
+  "source_sha256": "55425d5f72decac69aef29fea0735920a974ff95f6cee51236a758b5507f418a"
+}

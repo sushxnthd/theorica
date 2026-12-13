@@ -1,0 +1,12 @@
+{
+  "complete_tree_cases": 5,
+  "constructive_q4_fixed_parents": 1326,
+  "exact_price_settings": 1810,
+  "frozen_prediction": "INDEPENDENTLY_FALSIFIED_AT_P1_ZERO_PRICE",
+  "policy_cases": 88,
+  "protocol_sha256": "7737a6019c8bfffc21ed1993e4c7f6739dd3ea0f2118418a7d1d7d61089e0016",
+  "raw_results_sha256": "bc3b14eb7fbfde5e2f726554a5556d20ecd7a1c43469c56f60b71a9bc7cfc3f8",
+  "status": "INDEPENDENT_REFORMULATED_PASS",
+  "synthetic_cases": 756,
+  "zero_primary_imports": true
+}

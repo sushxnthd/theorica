@@ -1,0 +1,52 @@
+{
+  "action_checks": 664947,
+  "audit_grid_digest_sha256": "4021a0781a96b5e256db0ecafccccffbd5f46b4b176446e5b15b7f80820bff5c",
+  "bellman_states": 693299,
+  "exhaustive_settings": 759,
+  "forward_active_states": 198099,
+  "method": "independent forward state-mass propagation plus finite-cap Bellman recursion",
+  "schema": "theorica.qary_height_two_adaptive_fixed_q_cap.audit.v1",
+  "sealed": [
+    {
+      "action_checks": 2080,
+      "bellman_states": 2145,
+      "case": "A",
+      "forward_states": 1608,
+      "max_draws": 64,
+      "price": "1/4",
+      "q": 128,
+      "value": "120743039084771942204435668400587727/7415807987253256715309354797824625"
+    },
+    {
+      "action_checks": 2145,
+      "bellman_states": 2211,
+      "case": "B",
+      "forward_states": 337,
+      "max_draws": 42,
+      "price": "3/5",
+      "q": 130,
+      "value": "28508781797929776260970456667828109/8164686424003736530095981434909025"
+    },
+    {
+      "action_checks": 2278,
+      "bellman_states": 2346,
+      "case": "C",
+      "forward_states": 1190,
+      "max_draws": 67,
+      "price": "2/5",
+      "q": 134,
+      "value": "680659860765181092998894959015045751743633/73041798447785855391033601915598789084250"
+    },
+    {
+      "action_checks": 2415,
+      "bellman_states": 2485,
+      "case": "D",
+      "forward_states": 0,
+      "max_draws": 0,
+      "price": "6/5",
+      "q": 138,
+      "value": "0/1"
+    }
+  ],
+  "status": "pass"
+}

@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "action_comparisons": 1493591,
+    "bellman_states": 1530849,
+    "fixed_values": 37258,
+    "row_states": 1494187
+  },
+  "entries": 596,
+  "independence": "finite Bellman recursion plus transition-row recurrence; no primary-code import",
+  "schema": "theorica.qary-height-two-adaptivity-onset-gap-audit/1",
+  "sealed_cases": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "status": "passed"
+}

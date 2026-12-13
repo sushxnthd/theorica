@@ -1,0 +1,12 @@
+{
+  "cases_reconstructed": 18,
+  "certificates_reconstructed": 36,
+  "independent_checker_disagreements": 0,
+  "minimum_first_ratio_second_step": "18083676",
+  "minimum_second_ratio_first_step": "8542560",
+  "omitted_violations_reconstructed": 8640,
+  "primary_sha256": "13a3a207247025ed761ece561aeea849bd4a878347369199b08580f36625c71b",
+  "release_authorized": false,
+  "schema": "theorica.three-query-price-phase-transition-audit/1",
+  "status": "PASS_INDEPENDENT_PRICE_PHASE_TRANSITION_AUDIT"
+}

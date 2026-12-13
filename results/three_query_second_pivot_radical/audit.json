@@ -1,0 +1,51 @@
+{
+  "all_omitted_violations_reconstructed": true,
+  "all_primal_dual_certificates_valid": true,
+  "all_radical_tie_checks_reconstructed": true,
+  "cases_verified": 9,
+  "production_imports": [],
+  "protocol_commit": "a1945af66b72e3da34006f62f1b06e5e95080415",
+  "same_first_pivot_residue_split_verified": true,
+  "schema": "theorica.three-query-second-pivot-radical-audit/1",
+  "sealed_holdouts_opened": false,
+  "shared_audit_module": "scripts/audit_three_query_constraint_generation.py",
+  "status": "PASS_INDEPENDENT_RADICAL_SECOND_PIVOT_AUDIT",
+  "transitions": {
+    "232": [
+      77,
+      40
+    ],
+    "233": [
+      77,
+      40
+    ],
+    "234": [
+      77,
+      40
+    ],
+    "235": [
+      78,
+      41
+    ],
+    "236": [
+      78,
+      41
+    ],
+    "237": [
+      78,
+      40
+    ],
+    "238": [
+      79,
+      41
+    ],
+    "239": [
+      79,
+      41
+    ],
+    "240": [
+      79,
+      41
+    ]
+  }
+}

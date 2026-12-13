@@ -1,0 +1,81 @@
+{
+  "all_interior_envelope_values_reconstructed": true,
+  "all_omitted_violations_reconstructed": true,
+  "all_primal_dual_certificates_valid": true,
+  "cases_verified": 8,
+  "local_delta_signs": {
+    "122": {
+      "at": "-55895723867/6796188633730585950",
+      "before": "4601306/559357089195933"
+    },
+    "123": {
+      "at": "-177222431196/21994981375518916765",
+      "before": "36926430/4725022851883763"
+    },
+    "124": {
+      "at": "-79480221433/5237889460663740179",
+      "before": "1784652475/5237889460663740179"
+    },
+    "125": {
+      "at": "-4901956765/331992871871475188",
+      "before": "210481853/995978615614425564"
+    },
+    "126": {
+      "at": "-130989402633/9116227417125922478",
+      "before": "60575067/651159101223280177"
+    },
+    "127": {
+      "at": "-10627221653/1625522545906008750",
+      "before": "229429/30595191904875"
+    },
+    "128": {
+      "at": "-134770288174/20981143867980021075",
+      "before": "5593684/783609481530533"
+    },
+    "129": {
+      "at": "-153832470/24382599615177839",
+      "before": "3409056/501476479022557"
+    }
+  },
+  "production_imports": [],
+  "protocol_commit": "cfcb335a991d2a8f384f79c4450bc425370d2101",
+  "schema": "theorica.three-query-second-pivot-envelope-audit/1",
+  "sealed_holdouts_opened": false,
+  "shared_audit_module": "scripts/audit_three_query_constraint_generation.py",
+  "status": "PASS_INDEPENDENT_SECOND_PIVOT_ENVELOPE_AUDIT",
+  "strict_discrete_concavity_verified": true,
+  "transitions": {
+    "122": [
+      40,
+      21
+    ],
+    "123": [
+      40,
+      21
+    ],
+    "124": [
+      41,
+      22
+    ],
+    "125": [
+      41,
+      22
+    ],
+    "126": [
+      41,
+      22
+    ],
+    "127": [
+      42,
+      22
+    ],
+    "128": [
+      42,
+      22
+    ],
+    "129": [
+      42,
+      22
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "action_comparisons": 3942524,
+    "bellman_states": 4013245,
+    "fixed_values": 70721,
+    "row_states": 3943330
+  },
+  "entries": 806,
+  "independence": "finite Bellman recursion plus transition-row recurrence; no primary import",
+  "optimized_mode_safe": true,
+  "schema": "theorica.qary-height-two-adaptivity-fourth-chamber-audit/1",
+  "sealed_cases": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "status": "passed"
+}

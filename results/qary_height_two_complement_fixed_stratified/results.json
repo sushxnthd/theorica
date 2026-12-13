@@ -1,0 +1,461 @@
+{
+  "cases": [
+    {
+      "all_local_ranks_gap_free": true,
+      "canonical_shape_set_sha256": "0cc284c02beb6028543b23abf1967dfbe8b23ac31642822e107d69c3e9cfa581",
+      "fixed_classes": 12870,
+      "mean_central_multiplicity": {
+        "denominator": 9,
+        "numerator": 16
+      },
+      "q": 16,
+      "role": "sealed-distribution-holdout",
+      "strata": [
+        {
+          "central_half_multiplicity": 0,
+          "central_multiplicity": 0,
+          "classes": 6435,
+          "local_rank_max": 6434,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "dbc03b3cca24e3b42585b841db265d96c439f99745f3feaf88b5a508b2fbb202",
+          "tail_probability": {
+            "denominator": 1,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 1,
+          "central_multiplicity": 2,
+          "classes": 3432,
+          "local_rank_max": 3431,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "f8a2b4e8bbe1a6c3f0bbf5d64701ceffc1fad01da7714d9da317282529469d85",
+          "tail_probability": {
+            "denominator": 2,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 2,
+          "central_multiplicity": 4,
+          "classes": 1716,
+          "local_rank_max": 1715,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "e0e239531bcd442cddd0bb0b5d1b292374f1eb376839d795b15940f9d0ae3254",
+          "tail_probability": {
+            "denominator": 30,
+            "numerator": 7
+          }
+        },
+        {
+          "central_half_multiplicity": 3,
+          "central_multiplicity": 6,
+          "classes": 792,
+          "local_rank_max": 791,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "c19bc396a19778d66c25b21a4babd91108dfa2259f6048105b1e622f8c790f68",
+          "tail_probability": {
+            "denominator": 10,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 4,
+          "central_multiplicity": 8,
+          "classes": 330,
+          "local_rank_max": 329,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "258a0a16ba139e6905345074b0a12f897babb9bc4c5d809dd48c65858db5d52c",
+          "tail_probability": {
+            "denominator": 26,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 5,
+          "central_multiplicity": 10,
+          "classes": 120,
+          "local_rank_max": 119,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "3ac9fcd59056b999361ccfadebf3dafb2b92cb56b3b756b1db0f379a91adb7e3",
+          "tail_probability": {
+            "denominator": 78,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 6,
+          "central_multiplicity": 12,
+          "classes": 36,
+          "local_rank_max": 35,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "397d1a1d3cbc44360907db2be2c1cacca91cacc96c18c92f1b2d180a7f7ef522",
+          "tail_probability": {
+            "denominator": 286,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 7,
+          "central_multiplicity": 14,
+          "classes": 8,
+          "local_rank_max": 7,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "bdeda95e3965ed3bba463a6a0ad1bb0f1e63e579ed1cdcbcf187ed43c76a3b4d",
+          "tail_probability": {
+            "denominator": 1430,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 8,
+          "central_multiplicity": 16,
+          "classes": 1,
+          "local_rank_max": 0,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "2fbb0d1c65ad921c2d0ef01d42173127121e03d52404f0fcfb431bfd1b315a9d",
+          "tail_probability": {
+            "denominator": 12870,
+            "numerator": 1
+          }
+        }
+      ],
+      "strata_partition_global_image": true,
+      "stratum_counts": [
+        6435,
+        3432,
+        1716,
+        792,
+        330,
+        120,
+        36,
+        8,
+        1
+      ],
+      "variance_central_multiplicity": {
+        "denominator": 405,
+        "numerator": 2176
+      }
+    },
+    {
+      "all_local_ranks_gap_free": true,
+      "canonical_shape_set_sha256": "107b9eb6305af079a309972206ef0769eac2bac143ac4e6790b7fb56a7f1e7d9",
+      "fixed_classes": 48620,
+      "mean_central_multiplicity": {
+        "denominator": 5,
+        "numerator": 9
+      },
+      "q": 18,
+      "role": "sealed-distribution-holdout",
+      "strata": [
+        {
+          "central_half_multiplicity": 0,
+          "central_multiplicity": 0,
+          "classes": 24310,
+          "local_rank_max": 24309,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "a9973ff5cace2a2fbd732750f730c95019661033fbaa5a5242250f1753677c1d",
+          "tail_probability": {
+            "denominator": 1,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 1,
+          "central_multiplicity": 2,
+          "classes": 12870,
+          "local_rank_max": 12869,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "1e9bd3ac75211ec7c2c4f6bb7f7c66a68b4d867d53f70df01767986b8bf03a88",
+          "tail_probability": {
+            "denominator": 2,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 2,
+          "central_multiplicity": 4,
+          "classes": 6435,
+          "local_rank_max": 6434,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "f5c1925306956493d95d3c6ec8cb3486dd2985427c9f06604a4bbadbdd433a12",
+          "tail_probability": {
+            "denominator": 17,
+            "numerator": 4
+          }
+        },
+        {
+          "central_half_multiplicity": 3,
+          "central_multiplicity": 6,
+          "classes": 3003,
+          "local_rank_max": 3002,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "3ac8f1966ecec7675404c44a18ae740414d37b1ec15ecaabd35f40fa4546e863",
+          "tail_probability": {
+            "denominator": 68,
+            "numerator": 7
+          }
+        },
+        {
+          "central_half_multiplicity": 4,
+          "central_multiplicity": 8,
+          "classes": 1287,
+          "local_rank_max": 1286,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "4bcffeae0367ebf2b0498b15d728f2ea295d1e21f68868034cd54bd6d4c557a8",
+          "tail_probability": {
+            "denominator": 170,
+            "numerator": 7
+          }
+        },
+        {
+          "central_half_multiplicity": 5,
+          "central_multiplicity": 10,
+          "classes": 495,
+          "local_rank_max": 494,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "313ac8c77bf64adf88cca4892e60e301f90ac67e10a8a48c280ca63b6edc9a75",
+          "tail_probability": {
+            "denominator": 68,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 6,
+          "central_multiplicity": 12,
+          "classes": 165,
+          "local_rank_max": 164,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "ea33ffc6a07c2ea8c2ba3f5ca9d5f39516b20d407fd4594d6f0fce98af3e33b6",
+          "tail_probability": {
+            "denominator": 221,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 7,
+          "central_multiplicity": 14,
+          "classes": 45,
+          "local_rank_max": 44,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "6fc1102dc51033a748672b1c6c403ccf4083da65c23350b09365e6691a371a8c",
+          "tail_probability": {
+            "denominator": 884,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 8,
+          "central_multiplicity": 16,
+          "classes": 9,
+          "local_rank_max": 8,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "b57c113319c29382ec04947e956adf8534511c9cf96ab8996b4e5cc01e8b1b61",
+          "tail_probability": {
+            "denominator": 4862,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 9,
+          "central_multiplicity": 18,
+          "classes": 1,
+          "local_rank_max": 0,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "74ee2a6e8988b5e8b7e420ee20e6d43ee9d2d4040b1c3a0f6f32b5cf78d24949",
+          "tail_probability": {
+            "denominator": 48620,
+            "numerator": 1
+          }
+        }
+      ],
+      "strata_partition_global_image": true,
+      "stratum_counts": [
+        24310,
+        12870,
+        6435,
+        3003,
+        1287,
+        495,
+        165,
+        45,
+        9,
+        1
+      ],
+      "variance_central_multiplicity": {
+        "denominator": 275,
+        "numerator": 1539
+      }
+    },
+    {
+      "all_local_ranks_gap_free": true,
+      "canonical_shape_set_sha256": "1d3a375dbc62ecc6a175310ecc0ee2ba16f28e9da075e5daeedf9e7b0e125f8b",
+      "fixed_classes": 184756,
+      "mean_central_multiplicity": {
+        "denominator": 11,
+        "numerator": 20
+      },
+      "q": 20,
+      "role": "sealed-stratified-index-holdout",
+      "strata": [
+        {
+          "central_half_multiplicity": 0,
+          "central_multiplicity": 0,
+          "classes": 92378,
+          "local_rank_max": 92377,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "242ba4200eb9c8eb180524cfbad0a68773c217484d9961b40435489af556624a",
+          "tail_probability": {
+            "denominator": 1,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 1,
+          "central_multiplicity": 2,
+          "classes": 48620,
+          "local_rank_max": 48619,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "81e7dfb2a68c95622529358b6968368f5d52d400a16976f6e25175ea2e1af35d",
+          "tail_probability": {
+            "denominator": 2,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 2,
+          "central_multiplicity": 4,
+          "classes": 24310,
+          "local_rank_max": 24309,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "32f3d69c0d20c6b1b38d28d0ba1385df2e587f1d28677001edf41480d6e14167",
+          "tail_probability": {
+            "denominator": 38,
+            "numerator": 9
+          }
+        },
+        {
+          "central_half_multiplicity": 3,
+          "central_multiplicity": 6,
+          "classes": 11440,
+          "local_rank_max": 11439,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "a3bd15ee554e9b8b85e52014dfb5164ccd14708230088cfc92e8b2df03b870bf",
+          "tail_probability": {
+            "denominator": 19,
+            "numerator": 2
+          }
+        },
+        {
+          "central_half_multiplicity": 4,
+          "central_multiplicity": 8,
+          "classes": 5005,
+          "local_rank_max": 5004,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "fe26ab18473996740bd765578c196e2ebabd9dfed7a45bc0e273dab92db2fe32",
+          "tail_probability": {
+            "denominator": 323,
+            "numerator": 14
+          }
+        },
+        {
+          "central_half_multiplicity": 5,
+          "central_multiplicity": 10,
+          "classes": 2002,
+          "local_rank_max": 2001,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "22b747bd0f67b90d79d99b4dda4eb5817cdb4533e04a151799f0aa0609481e47",
+          "tail_probability": {
+            "denominator": 1292,
+            "numerator": 21
+          }
+        },
+        {
+          "central_half_multiplicity": 6,
+          "central_multiplicity": 12,
+          "classes": 715,
+          "local_rank_max": 714,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "15a89e6ee1741b4ffafd3eddbc9f32f9b8ed12628b71d624ebaa96a28016913f",
+          "tail_probability": {
+            "denominator": 1292,
+            "numerator": 7
+          }
+        },
+        {
+          "central_half_multiplicity": 7,
+          "central_multiplicity": 14,
+          "classes": 220,
+          "local_rank_max": 219,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "bc9a9315d8e5388c22a89c314c257cc7233f859b42125aebe71e91ef617438e8",
+          "tail_probability": {
+            "denominator": 646,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 8,
+          "central_multiplicity": 16,
+          "classes": 55,
+          "local_rank_max": 54,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "b506a79a969b9349d5cf0a8b3b4702af7505ebd0fc7575f785e44cf463c68814",
+          "tail_probability": {
+            "denominator": 8398,
+            "numerator": 3
+          }
+        },
+        {
+          "central_half_multiplicity": 9,
+          "central_multiplicity": 18,
+          "classes": 10,
+          "local_rank_max": 9,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "af3989111d0f48b5ebd39eac15e1fab803e1e24dce2a8a2e8cbfb0c3a6b50fc8",
+          "tail_probability": {
+            "denominator": 16796,
+            "numerator": 1
+          }
+        },
+        {
+          "central_half_multiplicity": 10,
+          "central_multiplicity": 20,
+          "classes": 1,
+          "local_rank_max": 0,
+          "local_rank_min": 0,
+          "rank_shape_stream_sha256": "9a89dc2aac2229d31e4e77ae6ce10130c5a2e42a4a318845ee6cf5d46b7ac42d",
+          "tail_probability": {
+            "denominator": 184756,
+            "numerator": 1
+          }
+        }
+      ],
+      "strata_partition_global_image": true,
+      "stratum_counts": [
+        92378,
+        48620,
+        24310,
+        11440,
+        5005,
+        2002,
+        715,
+        220,
+        55,
+        10,
+        1
+      ],
+      "variance_central_multiplicity": {
+        "denominator": 121,
+        "numerator": 700
+      }
+    }
+  ],
+  "exact_stratum_law": "binom(2m-t-1,m-1)",
+  "exact_tail_law": "binom(2m-t,m)/binom(2m,m)",
+  "limit_law": "P(T=t) -> 2^(-t-1)",
+  "overall_passed": true,
+  "protocol_commit": "b9e4447eaae7a7484604199f3ec129b35d7896ec",
+  "schema": "theorica.height-two-complement-fixed-stratified/1",
+  "total_fixed_classes_checked": 246246
+}

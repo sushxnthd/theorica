@@ -1,0 +1,69 @@
+{
+  "case_stream_sha256": "f00fb5322a474a79382430658119024131385bff1bd0bfbe6b44ccabfbd3c64a",
+  "cases": [
+    {
+      "closed_form_fixed_shape_classes": 6,
+      "fixed_fraction_denominator": 35,
+      "fixed_fraction_numerator": 3,
+      "height": 2,
+      "parity_boundary": "central-binomial",
+      "q": 4,
+      "recurrence_fixed_shape_classes": 6,
+      "role": "regression",
+      "total_shape_classes": 70
+    },
+    {
+      "closed_form_fixed_shape_classes": 20,
+      "fixed_fraction_denominator": 231,
+      "fixed_fraction_numerator": 5,
+      "height": 2,
+      "parity_boundary": "central-binomial",
+      "q": 6,
+      "recurrence_fixed_shape_classes": 20,
+      "role": "regression",
+      "total_shape_classes": 924
+    },
+    {
+      "closed_form_fixed_shape_classes": 70,
+      "fixed_fraction_denominator": 1287,
+      "fixed_fraction_numerator": 7,
+      "height": 2,
+      "parity_boundary": "central-binomial",
+      "q": 8,
+      "recurrence_fixed_shape_classes": 70,
+      "role": "sealed-holdout",
+      "total_shape_classes": 12870
+    },
+    {
+      "closed_form_fixed_shape_classes": 0,
+      "fixed_fraction_denominator": 1,
+      "fixed_fraction_numerator": 0,
+      "height": 2,
+      "parity_boundary": "zero",
+      "q": 9,
+      "recurrence_fixed_shape_classes": 0,
+      "role": "sealed-holdout",
+      "total_shape_classes": 48620
+    },
+    {
+      "closed_form_fixed_shape_classes": 252,
+      "fixed_fraction_denominator": 46189,
+      "fixed_fraction_numerator": 63,
+      "height": 2,
+      "parity_boundary": "central-binomial",
+      "q": 10,
+      "recurrence_fixed_shape_classes": 252,
+      "role": "sealed-holdout",
+      "total_shape_classes": 184756
+    }
+  ],
+  "overall_passed": true,
+  "protocol_commit": "794efc52d4babe622283d09572c927af7a22cff1",
+  "schema": "theorica.height-two-complement-fixed-closed-form/1",
+  "theorem": {
+    "even_fraction_asymptotic": "sqrt(2)*2^(-q)",
+    "fixed_even_q": "binom(q,q/2)",
+    "fixed_odd_q": 0,
+    "total": "binom(2q,q)"
+  }
+}
