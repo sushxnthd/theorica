@@ -12,6 +12,19 @@ This ledger separates mathematical validity inside the frozen quotient from
 field-level significance and novelty. No acceptance or broad-impact claim is
 implied.
 
+## 2026-12-13 — residue-dependent radical second-pivot law
+
+| Gate | Status | Current evidence | Consequence / next decisive test |
+|---|---|---|---|
+| Significance | PASS for a sharper executable theorem | In the certified post-first-pivot chamber, the second pivot is `ceil(rho_c(m))` for one explicit quadratic root per residue class, with an exact integral-root tie/refusal condition.  The frozen `P=235,236,237` triple has the same first pivot `s=78` but unique second pivots `41,41,40`. | The first pivot alone is not a sufficient planning state for the next exchange step; residue information must be retained.  The compiled rule uses integer arithmetic and one integer square root without scanning supports. |
+| Competitive | UNKNOWN | The result is an exact conditional theorem and not a fitted heuristic, but equivalence to known parametric-LP sensitivity or exchange-pivot formulas has not been ruled out. | Conduct a focused primary-source comparison before claiming novelty; mathematical validity does not depend on that audit. |
+| Evidence | PASS for the frozen bounded claim | Protocol commit `a1945af6...0415` preceded all `P=232..240` LP traces.  Nine radical predictions matched nine unique global pivots; all envelope values matched; an independent zero-planner-import checker reconstructed 18 primal/dual certificates, 4,185 omitted violations, all discriminants, tie tests, and maxima.  Primary SHA-256 `88c11278...3b9a`; audit SHA-256 `aafec5ea...b834`. | Test whether the certified LP chamber itself persists under a separately frozen change in horizon or price family; do not extrapolate later pivots. |
+
+The radical law strictly strengthens the preceding difference-search result:
+it gives the pivot directly and refuses exactly on integral-root ties.  It
+does not revive the falsified transient staircase or establish a later-pivot
+iteration law.
+
 ## 2026-12-13 — exact second-pivot envelope and phase transition
 
 | Gate | Status | Current evidence | Consequence / next decisive test |
