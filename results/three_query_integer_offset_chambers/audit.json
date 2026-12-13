@@ -1,0 +1,11 @@
+{
+  "audit_stream_sha256": "9e37f4439c6bae7a7cf8cab411d5e3b49921259852b224afce0d791ff8edead7",
+  "cases_reconstructed": 150,
+  "certificates_reconstructed": 300,
+  "independent_checker_disagreements": 0,
+  "omitted_violations_reconstructed": 73800,
+  "primary_sha256": "c1259e365c5b254cb56debfe243914fc3f139553334d1952eca1cc384f0ce9f1",
+  "release_authorized": false,
+  "schema": "theorica.three-query-integer-offset-chambers-audit/1",
+  "status": "PASS_INDEPENDENT_INTEGER_OFFSET_CHAMBER_AUDIT"
+}

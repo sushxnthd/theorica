@@ -12,6 +12,18 @@ This ledger separates mathematical validity inside the frozen quotient from
 field-level significance and novelty. No acceptance or broad-impact claim is
 implied.
 
+## 2026-12-13 — 25-offset integer price chambers
+
+| Gate | Status | Current evidence | Consequence / next decisive test |
+|---|---|---|---|
+| Significance | PASS for a stronger executable mechanism | The prospectively sealed `P=247..252`, `k=-12..12` block has two exact plateaus separated by a singleton radical chamber. The upper plateau uses one residue-neighbour rule, the singleton uses the compiled quadratic root, and the lower plateau is `(2,3)`. The boundary jumps are macroscopic although adjacent price gaps are order `P^-2`. | A certified planner can dispatch in constant time on the price chamber rather than scan supports. Outside the sealed block it must recompute or refuse. |
+| Competitive | UNKNOWN | This is an exact prospective 25-offset parametric-LP chamber mechanism, but equivalence to known basis-stability and exchange-pivot results remains unaudited. | Derive a symbolic all-`P` chamber condition or smallest counterexample, then compare that theorem with primary parametric-LP literature before claiming novelty. |
+| Evidence | PASS for the frozen bounded claim | Protocol commit `66bac93f...ecd7` preceded all 150 traces. Every pivot was unique. A zero-primary-import checker reconstructed 300 exact primal/dual certificates, all 73,800 omitted violations, the radical formula, plateau equality, and both boundary discontinuities with zero disagreements. Primary SHA-256 `c1259e36...f0ce9f1`; audit SHA-256 `a9aede52...51d4a2`. | Run exact-head hosted validation and preserve the finite-block boundary. Do not relabel this as an all-`P` theorem. |
+
+The new result changes the action from further finite price probing to symbolic
+chamber analysis. Another bounded enlargement without an all-`P` proof or a
+counterexample would not materially strengthen the kernel.
+
 ## 2026-12-13 — adjacent-denominator price phase transition
 
 | Gate | Status | Current evidence | Consequence / next decisive test |
