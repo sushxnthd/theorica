@@ -1,5 +1,7 @@
 # THEORICA
 
+**[Open THEORICA · Choose the next experiment](https://sushxnthd.github.io/kernellum/tools/theorica/)** · [Offline browser tool](tools/workbench.html) · [Usage and checks](tools/WORKBENCH.md)
+
 **Autonomous Experimental Science**
 
 THEORICA studies whether an AI scientist can **invent quantitative theories, choose informative interventions, and eventually survive contact with a real laboratory**.
